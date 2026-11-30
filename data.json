@@ -1,44 +1,62 @@
 {
- "generated": "2026-11-30T14:10:06-05:00",
+ "generated": "2026-11-30T14:20:06-05:00",
  "errors": [],
  "quote": {
-  "price": 101.085,
+  "price": 100.315,
   "prev_close": 111.5,
-  "pct_vs_prev": -9.34,
-  "pct_vs_ipo": 21.79,
-  "pct_vs_day1_open": -9.34,
+  "pct_vs_prev": -10.03,
+  "pct_vs_ipo": 20.86,
+  "pct_vs_day1_open": -10.03,
   "day_high": 103.75,
   "day_low": 95.66,
   "high_52w": 115.1,
   "low_52w": 73.85,
-  "volume": 165249441,
-  "market_time": 1796065805,
+  "volume": 168835333,
+  "market_time": 1796066407,
   "currency": "USD",
-  "regular_close": 101.085,
+  "regular_close": 100.315,
   "extended": false,
   "day_open": null
  },
  "news": [
   {
-   "title": "Giant AI stock listings undercut key source of support for US stocks - Reuters",
-   "published": "Mon, 30 Nov 2026 06:02:00 GMT",
-   "source": "reuters.com",
-   "tier": 1,
+   "title": "Why Anthropic Stock Is Up Today - Yahoo Finance",
+   "published": "Mon, 30 Nov 2026 18:15:02 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3,
    "weight": {
-    "base": 1.0,
-    "recency": 0.827,
-    "corroboration": 1.0,
-    "track": 1.233,
-    "track_note": "8/9",
-    "corroborated_by": 0,
-    "effective": 1.0202
+    "base": 0.3,
+    "recency": 0.984,
+    "corroboration": 1.45,
+    "track": 1.228,
+    "track_note": "22/25",
+    "corroborated_by": 3,
+    "effective": 0.5259
    },
    "tone": {
-    "dir": -1,
+    "dir": 0,
     "bull": [],
-    "bear": [
-     "cut"
-    ]
+    "bear": []
+   }
+  },
+  {
+   "title": "Anthropic's stunning stock rebound is continuing - Yahoo Finance",
+   "published": "Mon, 30 Nov 2026 18:42:44 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.991,
+    "corroboration": 1.15,
+    "track": 1.228,
+    "track_note": "22/25",
+    "corroborated_by": 1,
+    "effective": 0.4199
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
    }
   },
   {
@@ -48,12 +66,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.659,
+    "recency": 0.657,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=1 样本不足",
     "corroborated_by": 0,
-    "effective": 0.3953
+    "effective": 0.3944
    },
    "tone": {
     "dir": 1,
@@ -64,18 +82,18 @@
    }
   },
   {
-   "title": "Anthropic's stunning stock rebound is continuing - Yahoo Finance",
-   "published": "Mon, 30 Nov 2026 10:53:02 GMT",
-   "source": "finance.yahoo.com",
+   "title": "Why is Anthropic stock surging today? - Investing.com",
+   "published": "Mon, 30 Nov 2026 14:52:46 GMT",
+   "source": "investing.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.887,
-    "corroboration": 1.15,
-    "track": 1.228,
-    "track_note": "22/25",
-    "corroborated_by": 1,
-    "effective": 0.3759
+    "recency": 0.938,
+    "corroboration": 1.3,
+    "track": 1.0,
+    "track_note": "n=0 样本不足",
+    "corroborated_by": 2,
+    "effective": 0.3657
    },
    "tone": {
     "dir": 0,
@@ -84,24 +102,22 @@
    }
   },
   {
-   "title": "Anthropic Just Broke a SpaceX Record. History Says the Stock Will Do This Next. - Yahoo Finance",
-   "published": "Mon, 30 Nov 2026 10:04:02 GMT",
-   "source": "finance.yahoo.com",
+   "title": "Anthropic Stock Today: This Put Option Pays Off Big If The Frontier AI Model Goes Under by 2029 - Investor's Business Daily",
+   "published": "Mon, 30 Nov 2026 18:24:00 GMT",
+   "source": "investors.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.877,
-    "corroboration": 1.15,
-    "track": 1.228,
-    "track_note": "22/25",
-    "corroborated_by": 1,
-    "effective": 0.3715
+    "recency": 0.987,
+    "corroboration": 1.0,
+    "track": 1.191,
+    "track_note": "9/11",
+    "corroborated_by": 0,
+    "effective": 0.3525
    },
    "tone": {
-    "dir": 1,
-    "bull": [
-     "record"
-    ],
+    "dir": 0,
+    "bull": [],
     "bear": []
    }
   },
@@ -112,12 +128,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.938,
+    "recency": 0.936,
     "corroboration": 1.0,
     "track": 1.228,
     "track_note": "22/25",
     "corroborated_by": 0,
-    "effective": 0.3457
+    "effective": 0.3448
    },
    "tone": {
     "dir": 1,
@@ -134,12 +150,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.796,
+    "recency": 0.794,
     "corroboration": 1.15,
     "track": 1.228,
     "track_note": "22/25",
     "corroborated_by": 1,
-    "effective": 0.3371
+    "effective": 0.3362
    },
    "tone": {
     "dir": 0,
@@ -148,22 +164,24 @@
    }
   },
   {
-   "title": "Why is Anthropic stock surging today? - Investing.com",
-   "published": "Mon, 30 Nov 2026 14:52:46 GMT",
-   "source": "investing.com",
+   "title": "Anthropic Just Broke a SpaceX Record. History Says the Stock Will Do This Next. - Yahoo Finance",
+   "published": "Mon, 30 Nov 2026 10:04:02 GMT",
+   "source": "finance.yahoo.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.94,
-    "corroboration": 1.15,
-    "track": 1.0,
-    "track_note": "n=0 样本不足",
-    "corroborated_by": 1,
-    "effective": 0.3243
+    "recency": 0.875,
+    "corroboration": 1.0,
+    "track": 1.228,
+    "track_note": "22/25",
+    "corroborated_by": 0,
+    "effective": 0.3222
    },
    "tone": {
-    "dir": 0,
-    "bull": [],
+    "dir": 1,
+    "bull": [
+     "record"
+    ],
     "bear": []
    }
   },
@@ -174,12 +192,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.855,
+    "recency": 0.853,
     "corroboration": 1.0,
     "track": 1.228,
     "track_note": "22/25",
     "corroborated_by": 0,
-    "effective": 0.315
+    "effective": 0.3143
    },
    "tone": {
     "dir": -1,
@@ -196,16 +214,60 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.865,
+    "recency": 0.862,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=1 样本不足",
     "corroborated_by": 1,
-    "effective": 0.2983
+    "effective": 0.2975
    },
    "tone": {
     "dir": 0,
     "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "Top Reasons Why Anthropic Stock Price is Rallying Today - CoinGape",
+   "published": "Mon, 30 Nov 2026 18:04:21 GMT",
+   "source": "coingape.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.982,
+    "corroboration": 1.0,
+    "track": 1.0,
+    "track_note": "n=0 样本不足",
+    "corroborated_by": 0,
+    "effective": 0.2946
+   },
+   "tone": {
+    "dir": 1,
+    "bull": [
+     "rally"
+    ],
+    "bear": []
+   }
+  },
+  {
+   "title": "ANT Stock Tops $115 For First Time Since IPO Day: Anthropic Is Reportedly Planning An Update Related To Post Quantum Security - TradingView",
+   "published": "Mon, 30 Nov 2026 17:37:57 GMT",
+   "source": "tradingview.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.976,
+    "corroboration": 1.0,
+    "track": 1.0,
+    "track_note": "n=3 样本不足",
+    "corroborated_by": 0,
+    "effective": 0.2927
+   },
+   "tone": {
+    "dir": 1,
+    "bull": [
+     "tops"
+    ],
     "bear": []
    }
   },
@@ -216,12 +278,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.959,
+    "recency": 0.957,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=3 样本不足",
     "corroborated_by": 0,
-    "effective": 0.2877
+    "effective": 0.287
    },
    "tone": {
     "dir": 0,
@@ -236,12 +298,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.958,
+    "recency": 0.955,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=4 样本不足",
     "corroborated_by": 0,
-    "effective": 0.2873
+    "effective": 0.2866
    },
    "tone": {
     "dir": 1,
@@ -258,12 +320,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.919,
+    "recency": 0.917,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=3 样本不足",
     "corroborated_by": 0,
-    "effective": 0.2757
+    "effective": 0.275
    },
    "tone": {
     "dir": 0,
@@ -278,12 +340,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.498,
+    "recency": 0.496,
     "corroboration": 1.15,
     "track": 1.228,
     "track_note": "22/25",
     "corroborated_by": 1,
-    "effective": 0.2108
+    "effective": 0.2103
    },
    "tone": {
     "dir": 0,
@@ -298,12 +360,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.392,
+    "recency": 0.391,
     "corroboration": 1.0,
     "track": 1.228,
     "track_note": "22/25",
     "corroborated_by": 0,
-    "effective": 0.1443
+    "effective": 0.1439
    },
    "tone": {
     "dir": 0,
@@ -318,12 +380,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.351,
+    "recency": 0.35,
     "corroboration": 1.0,
     "track": 1.228,
     "track_note": "22/25",
     "corroborated_by": 0,
-    "effective": 0.1293
+    "effective": 0.129
    },
    "tone": {
     "dir": 0,
@@ -338,12 +400,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.342,
+    "recency": 0.341,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=4 样本不足",
     "corroborated_by": 0,
-    "effective": 0.1025
+    "effective": 0.1023
    },
    "tone": {
     "dir": 0,
@@ -362,12 +424,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.337,
+    "recency": 0.336,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=2 样本不足",
     "corroborated_by": 0,
-    "effective": 0.101
+    "effective": 0.1008
    },
    "tone": {
     "dir": 0,
@@ -377,26 +439,6 @@
     "bear": [
      "slump"
     ]
-   }
-  },
-  {
-   "title": "Anthropic Stock (ANT) Forecast – Analysts See 60%+ Upside Despite Ongoing AI Trade Concerns - Yahoo Finance",
-   "published": "Thu, 26 Nov 2026 22:27:45 GMT",
-   "source": "finance.yahoo.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.262,
-    "corroboration": 1.0,
-    "track": 1.228,
-    "track_note": "22/25",
-    "corroborated_by": 0,
-    "effective": 0.0966
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
    }
   },
   {
@@ -411,34 +453,12 @@
     "track": 1.228,
     "track_note": "22/25",
     "corroborated_by": 0,
-    "effective": 0.093
+    "effective": 0.0928
    },
    "tone": {
     "dir": 0,
     "bull": [],
     "bear": []
-   }
-  },
-  {
-   "title": "Anthropic closes below $83 IPO price, but analysts are still largely positive - CNBC",
-   "published": "Tue, 24 Nov 2026 14:33:22 GMT",
-   "source": "cnbc.com",
-   "tier": 2,
-   "weight": {
-    "base": 0.6,
-    "recency": 0.117,
-    "corroboration": 1.0,
-    "track": 1.0,
-    "track_note": "n=2 样本不足",
-    "corroborated_by": 0,
-    "effective": 0.0702
-   },
-   "tone": {
-    "dir": -1,
-    "bull": [],
-    "bear": [
-     "below"
-    ]
    }
   },
   {
@@ -448,12 +468,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.164,
+    "recency": 0.163,
     "corroboration": 1.0,
     "track": 1.228,
     "track_note": "22/25",
     "corroborated_by": 0,
-    "effective": 0.0603
+    "effective": 0.0602
    },
    "tone": {
     "dir": -1,
@@ -471,7 +491,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.94,
+    "recency": 0.938,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -493,7 +513,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.334,
+    "recency": 0.333,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -513,7 +533,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.936,
+    "recency": 0.933,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -535,11 +555,11 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.982,
-    "corroboration": 1.15,
+    "recency": 0.98,
+    "corroboration": 1.3,
     "track": 1.0,
     "track_note": "n=0 样本不足",
-    "corroborated_by": 1,
+    "corroborated_by": 2,
     "effective": 0.0
    },
    "tone": {
@@ -555,7 +575,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.962,
+    "recency": 0.959,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -575,7 +595,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.792,
+    "recency": 0.79,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -595,7 +615,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.815,
+    "recency": 0.813,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -615,7 +635,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.848,
+    "recency": 0.846,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -627,28 +647,6 @@
     "bull": [],
     "bear": []
    }
-  },
-  {
-   "title": "Anthropic Just Broke a SpaceX Record. History Says the Stock Will Do This Next. - The Motley Fool",
-   "published": "Mon, 30 Nov 2026 09:44:02 GMT",
-   "source": "fool.com",
-   "tier": 4,
-   "weight": {
-    "base": 0.0,
-    "recency": 0.873,
-    "corroboration": 1.15,
-    "track": 1.0,
-    "track_note": "n=0 样本不足",
-    "corroborated_by": 1,
-    "effective": 0.0
-   },
-   "tone": {
-    "dir": 1,
-    "bull": [
-     "record"
-    ],
-    "bear": []
-   }
   }
  ],
  "macro": [
@@ -656,15 +654,15 @@
    "symbol": "^NDX",
    "label": "纳斯达克 100",
    "kind": "sector",
-   "price": 27105.15,
-   "pct": 8.3
+   "price": 27090.69,
+   "pct": 8.24
   },
   {
    "symbol": "NVDA",
    "label": "英伟达（AI 同业）",
    "kind": "peer",
-   "price": 150.725,
-   "pct": 20.07
+   "price": 150.585,
+   "pct": 19.96
   },
   {
    "symbol": "^TNX",
@@ -688,33 +686,21 @@
    "tier": 3
   },
   {
-   "title": "Nvidia Announces New Chip Export Controls Ahead Of Huang’s Congressional Hearings This Week - Forbes",
-   "published": "Mon, 30 Nov 2026 17:46:16 GMT",
-   "source": "forbes.com",
-   "tier": 2
-  },
-  {
    "title": "Now Jensen Huang says Nvidia will get tough on AI export controls - The Verge",
    "published": "Mon, 30 Nov 2026 15:03:11 GMT",
    "source": "theverge.com",
    "tier": 3
   },
   {
+   "title": "Nvidia Announces New Chip Export Controls Ahead Of Huang’s Congressional Hearings This Week - Forbes",
+   "published": "Mon, 30 Nov 2026 14:45:53 GMT",
+   "source": "forbes.com",
+   "tier": 2
+  },
+  {
    "title": "GOP, Trump on course to clash over chip export controls - The Hill",
    "published": "Sun, 29 Nov 2026 11:00:00 GMT",
    "source": "thehill.com",
-   "tier": 3
-  },
-  {
-   "title": "North Carolina joins 25 states in urging Congress for AI regulation - The Daily Tar Heel",
-   "published": "Mon, 30 Nov 2026 10:09:19 GMT",
-   "source": "dailytarheel.com",
-   "tier": 3
-  },
-  {
-   "title": "Nvidia overhauls AI chip export controls as Jensen Huang goes to Congress - Quartz",
-   "published": "Mon, 30 Nov 2026 18:22:30 GMT",
-   "source": "qz.com",
    "tier": 3
   },
   {
@@ -724,10 +710,28 @@
    "tier": 2
   },
   {
+   "title": "Nvidia tightens export controls on chips before Jensen Huang faces Congress - Washington Times",
+   "published": "Mon, 30 Nov 2026 18:18:40 GMT",
+   "source": "washingtontimes.com",
+   "tier": 3
+  },
+  {
+   "title": "Nvidia overhauls AI chip export controls as Jensen Huang goes to Congress - Quartz",
+   "published": "Mon, 30 Nov 2026 18:22:30 GMT",
+   "source": "qz.com",
+   "tier": 3
+  },
+  {
    "title": "Nvidia Strengthens Export Controls Before Congressional Grilling - Investor's Business Daily",
    "published": "Mon, 30 Nov 2026 16:45:00 GMT",
    "source": "investors.com",
    "tier": 3
+  },
+  {
+   "title": "Nvidia Enhances National Security, Export Control Compliance - Bloomberg",
+   "published": "Mon, 30 Nov 2026 15:57:30 GMT",
+   "source": "bloomberg.com",
+   "tier": 1
   },
   {
    "title": "Nvidia expands export controls ahead of Huang's Congress hearing | Daily Sabah - Daily Sabah",
@@ -746,12 +750,6 @@
    "published": "Mon, 30 Nov 2026 11:47:31 GMT",
    "source": "wublock.substack.com",
    "tier": 3
-  },
-  {
-   "title": "Bipartisan Desire to Regulate A.I. Faces Obstacles in Congress - The New York Times",
-   "published": "Thu, 26 Nov 2026 10:03:47 GMT",
-   "source": "nytimes.com",
-   "tier": 2
   },
   {
    "title": "Could Export Controls Slow Nvidia? - Yahoo Finance",
@@ -3624,9 +3622,13 @@
     [
      "2026-11-30T14:10-05:00",
      101.09
+    ],
+    [
+     "2026-11-30T14:20-05:00",
+     100.3
     ]
    ],
-   "total": 1328,
+   "total": 1331,
    "persisted": true
   },
   "1h": {
@@ -4797,7 +4799,7 @@
     ],
     [
      "2026-11-30T13:30-05:00",
-     101.065
+     100.19
     ],
     [
      "2026-11-30T13:30-05:00",
@@ -4818,9 +4820,13 @@
     [
      "2026-11-30T14:10-05:00",
      101.08
+    ],
+    [
+     "2026-11-30T14:20-05:00",
+     100.3
     ]
    ],
-   "total": 297,
+   "total": 298,
    "persisted": true
   },
   "1d": {
@@ -4851,7 +4857,7 @@
     ],
     [
      "2026-11-30T09:30-05:00",
-     101.09
+     100.3
     ]
    ],
    "total": 7,
@@ -4869,7 +4875,7 @@
     ],
     [
      "2026-11-30T00:00-05:00",
-     101.0819
+     100.28
     ]
    ],
    "total": 3,
@@ -4878,8 +4884,8 @@
   "1mo": {
    "points": [
     [
-     "2026-11-30T14:10-05:00",
-     101.0819
+     "2026-11-30T14:20-05:00",
+     100.28
     ]
    ],
    "total": 1,
@@ -5166,15 +5172,15 @@
  },
  "alerts": [
   {
-   "level": "low",
-   "code": "SMALL_DOWN",
-   "message": "小跌 -9.34%",
-   "action": "记录，不推送。"
+   "level": "info",
+   "code": "BIG_DOWN_MECHANICAL",
+   "message": "大跌 -10.03% 至 $100.315",
+   "action": "一二级信源无基本面消息 → 判定为机械性抛压（解禁/流动性）。这是你分批计划里可以提前执行下一批的条件。"
   },
   {
    "level": "info",
    "code": "BELOW_DAY1_OPEN",
-   "message": "低于首日开盘 $111.5（现 $101.085）",
+   "message": "低于首日开盘 $111.5（现 $100.315）",
    "action": "首日买家已浮亏。参考 SpaceX：这个状态持续了数月。"
   }
  ],
@@ -5182,8 +5188,8 @@
   "state": "MECHANICAL",
   "headline": "高位回落，暂无基本面坏消息",
   "evidence": [
-   "现价 $101.08：较发行价 $83 +21.8%，较首日开盘 $111.50 -9.3%",
-   "较上市后最高 $115.10 回撤 12.2%",
+   "现价 $100.31：较发行价 $83 +20.9%，较首日开盘 $111.50 -10.0%",
+   "较上市后最高 $115.10 回撤 12.8%",
    "一、二级信源基本面消息：无",
    "已解禁 315M 股，为 IPO 流通盘 980M 的 32%"
   ],
@@ -5209,25 +5215,25 @@
     "pending"
    ]
   ],
-  "buy_condition_met": false
+  "buy_condition_met": true
  },
- "tone_net": -0.0117,
+ "tone_net": 0.2624,
  "signals": {
   "short": {
    "name": "短线",
    "horizon": "数日内",
    "score": 0,
-   "net": 0,
+   "net": 1,
    "cap": 13,
-   "up": 3,
+   "up": 4,
    "down": 3,
-   "up_n": 2,
+   "up_n": 3,
    "down_n": 1,
-   "raw": 1,
+   "raw": 2,
    "note": "全部以当日开盘为参照，首日也成立。相对强弱把大盘波动和个股问题分开。",
    "positive": [
     {
-     "t": "日内跌幅 ≥4% 且无基本面消息（现 -9.34%，自当日开盘）",
+     "t": "日内跌幅 ≥4% 且无基本面消息（现 -10.03%，自当日开盘）",
      "on": true,
      "live": true,
      "w": 2,
@@ -5235,7 +5241,7 @@
      "id": "S_DROP"
     },
     {
-     "t": "跌幅主要来自大盘而非个股（ANT -9.3% vs 纳指100 +8.3%，相对强弱 -17.6）",
+     "t": "跌幅主要来自大盘而非个股（ANT -10.0% vs 纳指100 +8.2%，相对强弱 -18.3）",
      "on": false,
      "live": true,
      "w": 3,
@@ -5259,8 +5265,8 @@
      "id": "S_ABOVE_MID"
     },
     {
-     "t": "加权新闻口径为正（现 -0.01）",
-     "on": false,
+     "t": "加权新闻口径为正（现 +0.26）",
+     "on": true,
      "live": true,
      "w": 1,
      "why": "标题关键词匹配，连句子都没读懂，权重必须低",
@@ -5269,7 +5275,7 @@
    ],
    "negative": [
     {
-     "t": "日内涨幅 ≥4%（现 -9.34%，短线追高）",
+     "t": "日内涨幅 ≥4%（现 -10.03%，短线追高）",
      "on": false,
      "live": true,
      "w": 1,
@@ -5277,7 +5283,7 @@
      "id": "S_CHASE"
     },
     {
-     "t": "显著跑输大盘（相对强弱 -17.6，个股自身问题）",
+     "t": "显著跑输大盘（相对强弱 -18.3，个股自身问题）",
      "on": true,
      "live": true,
      "w": 3,
@@ -5309,7 +5315,7 @@
      "id": null
     },
     {
-     "t": "加权新闻口径为负（现 -0.01）",
+     "t": "加权新闻口径为负（现 +0.26）",
      "on": false,
      "live": true,
      "w": 1,
@@ -5317,15 +5323,15 @@
      "id": null
     }
    ],
-   "intraday_pct": -9.34,
-   "ndx_pct": 8.3,
-   "rel": -17.64,
+   "intraday_pct": -10.03,
+   "ndx_pct": 8.24,
+   "rel": -18.27,
    "tnx": 4.932,
    "live_refs": {
     "ipo": 83.0,
     "open": 111.5,
     "mid": 99.705,
-    "ndx": 8.3,
+    "ndx": 8.24,
     "small": 4.0,
     "high": 115.1,
     "bad": false
@@ -5335,13 +5341,13 @@
    "name": "长线",
    "horizon": "数月",
    "score": 0,
-   "net": -1,
+   "net": 1,
    "cap": 13,
    "up": 8,
-   "down": 9,
+   "down": 7,
    "up_n": 3,
-   "down_n": 4,
-   "raw": -1,
+   "down_n": 3,
+   "raw": 0,
    "note": "基于招股书里经审计的三年财报 + 2026 前九个月，不是占位符。注意：$104B 的净亏损几乎全部是可转债公允价值变动（非现金），IPO 后这些票据转股，该科目基本消失。真正描述生意的是经营利润和经营现金流两行。",
    "positive": [
     {
@@ -5361,7 +5367,7 @@
      "id": null
     },
     {
-     "t": "账上现金占市值 ≥15%（$232B，占 17%）",
+     "t": "账上现金占市值 ≥15%（$232B，占 18%）",
      "on": true,
      "live": false,
      "w": 2,
@@ -5420,7 +5426,7 @@
     },
     {
      "t": "市销率 30× 高于 30×",
-     "on": true,
+     "on": false,
      "live": false,
      "w": 2,
      "why": "估值偏贵，但 30× 这个门槛是惯例不是定律",
@@ -5442,12 +5448,12 @@
     "rev_annual": 44322666666.666664,
     "cash": 232351000000.0
    },
-   "ps": 30.2,
+   "ps": 30.0,
    "pending_shares": 10200000000,
    "op_margin": -3.8,
    "ocf": 6569,
-   "ev_sales": 24.9,
-   "cash_pct": 17.4,
+   "ev_sales": 24.7,
+   "cash_pct": 17.5,
    "compute_share": 56.6
   }
  },
@@ -5455,17 +5461,17 @@
   "name": "短线",
   "horizon": "数日内",
   "score": 0,
-  "net": 0,
+  "net": 1,
   "cap": 13,
-  "up": 3,
+  "up": 4,
   "down": 3,
-  "up_n": 2,
+  "up_n": 3,
   "down_n": 1,
-  "raw": 1,
+  "raw": 2,
   "note": "全部以当日开盘为参照，首日也成立。相对强弱把大盘波动和个股问题分开。",
   "positive": [
    {
-    "t": "日内跌幅 ≥4% 且无基本面消息（现 -9.34%，自当日开盘）",
+    "t": "日内跌幅 ≥4% 且无基本面消息（现 -10.03%，自当日开盘）",
     "on": true,
     "live": true,
     "w": 2,
@@ -5473,7 +5479,7 @@
     "id": "S_DROP"
    },
    {
-    "t": "跌幅主要来自大盘而非个股（ANT -9.3% vs 纳指100 +8.3%，相对强弱 -17.6）",
+    "t": "跌幅主要来自大盘而非个股（ANT -10.0% vs 纳指100 +8.2%，相对强弱 -18.3）",
     "on": false,
     "live": true,
     "w": 3,
@@ -5497,8 +5503,8 @@
     "id": "S_ABOVE_MID"
    },
    {
-    "t": "加权新闻口径为正（现 -0.01）",
-    "on": false,
+    "t": "加权新闻口径为正（现 +0.26）",
+    "on": true,
     "live": true,
     "w": 1,
     "why": "标题关键词匹配，连句子都没读懂，权重必须低",
@@ -5507,7 +5513,7 @@
   ],
   "negative": [
    {
-    "t": "日内涨幅 ≥4%（现 -9.34%，短线追高）",
+    "t": "日内涨幅 ≥4%（现 -10.03%，短线追高）",
     "on": false,
     "live": true,
     "w": 1,
@@ -5515,7 +5521,7 @@
     "id": "S_CHASE"
    },
    {
-    "t": "显著跑输大盘（相对强弱 -17.6，个股自身问题）",
+    "t": "显著跑输大盘（相对强弱 -18.3，个股自身问题）",
     "on": true,
     "live": true,
     "w": 3,
@@ -5547,7 +5553,7 @@
     "id": null
    },
    {
-    "t": "加权新闻口径为负（现 -0.01）",
+    "t": "加权新闻口径为负（现 +0.26）",
     "on": false,
     "live": true,
     "w": 1,
@@ -5555,15 +5561,15 @@
     "id": null
    }
   ],
-  "intraday_pct": -9.34,
-  "ndx_pct": 8.3,
-  "rel": -17.64,
+  "intraday_pct": -10.03,
+  "ndx_pct": 8.24,
+  "rel": -18.27,
   "tnx": 4.932,
   "live_refs": {
    "ipo": 83.0,
    "open": 111.5,
    "mid": 99.705,
-   "ndx": 8.3,
+   "ndx": 8.24,
    "small": 4.0,
    "high": 115.1,
    "bad": false
@@ -5663,10 +5669,10 @@
   },
   {
    "h": "2026-11-30 14:00",
-   "price": 101.085,
+   "price": 100.315,
    "state": "MECHANICAL",
    "score": 0,
-   "tone": -0.012
+   "tone": 0.262
   }
  ],
  "source_records": {
@@ -5792,7 +5798,7 @@
   "recency": "0.5 ^ (age_hours / 48)",
   "corroboration": "1 + 0.15 x (independent sources carrying the same story), capped 1.6x",
   "track_record": "0.7..1.3x from hit rate; frozen at 1.0 until n>=5. A 'hit' = this source published an item that was followed within 24h by a move of 4% or more. It measures surfacing market-moving information, not being right.",
-  "pending_observations": 5
+  "pending_observations": 10
  },
  "next_unlock": {
   "date": "2026-12-15",
