@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-03T12:10:05-05:00",
+ "generated": "2026-12-03T12:20:06-05:00",
  "errors": [],
  "quote": {
-  "price": 119.63,
+  "price": 118.485,
   "prev_close": 111.5,
-  "pct_vs_prev": 7.29,
-  "pct_vs_ipo": 44.13,
-  "pct_vs_day1_open": 7.29,
+  "pct_vs_prev": 6.26,
+  "pct_vs_ipo": 42.75,
+  "pct_vs_day1_open": 6.26,
   "day_high": 123.18,
   "day_low": 115.5,
   "high_52w": 123.18,
   "low_52w": 73.85,
-  "volume": 108527191,
-  "market_time": 1796317805,
+  "volume": 112269235,
+  "market_time": 1796318406,
   "currency": "USD",
-  "regular_close": 119.63,
+  "regular_close": 118.485,
   "extended": false,
   "day_open": null
  },
@@ -26,12 +26,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.995,
+    "recency": 0.992,
     "corroboration": 1.0,
     "track": 1.233,
     "track_note": "8/9",
     "corroborated_by": 0,
-    "effective": 1.2269
+    "effective": 1.224
    },
    "tone": {
     "dir": 0,
@@ -50,12 +50,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.933,
+    "recency": 0.93,
     "corroboration": 1.3,
     "track": 1.0,
     "track_note": "n=0 样本不足",
     "corroborated_by": 2,
-    "effective": 1.2123
+    "effective": 1.2094
    },
    "tone": {
     "dir": 0,
@@ -70,12 +70,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.943,
+    "recency": 0.94,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
     "corroborated_by": 1,
-    "effective": 1.0841
+    "effective": 1.0815
    },
    "tone": {
     "dir": 1,
@@ -92,12 +92,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.893,
+    "recency": 0.891,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
     "corroborated_by": 0,
-    "effective": 0.8934
+    "effective": 0.8913
    },
    "tone": {
     "dir": 1,
@@ -114,12 +114,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.967,
+    "recency": 0.964,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=2 样本不足",
     "corroborated_by": 0,
-    "effective": 0.58
+    "effective": 0.5786
    },
    "tone": {
     "dir": 1,
@@ -136,12 +136,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.933,
+    "recency": 0.93,
     "corroboration": 1.45,
     "track": 1.24,
     "track_note": "27/30",
     "corroborated_by": 3,
-    "effective": 0.503
+    "effective": 0.5018
    },
    "tone": {
     "dir": 0,
@@ -156,12 +156,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.902,
+    "recency": 0.9,
     "corroboration": 1.3,
     "track": 1.24,
     "track_note": "27/30",
     "corroborated_by": 2,
-    "effective": 0.4363
+    "effective": 0.4352
    },
    "tone": {
     "dir": 1,
@@ -178,12 +178,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.97,
+    "recency": 0.968,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=2 样本不足",
     "corroborated_by": 1,
-    "effective": 0.3348
+    "effective": 0.334
    },
    "tone": {
     "dir": 1,
@@ -200,12 +200,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.927,
+    "recency": 0.924,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=1 样本不足",
     "corroborated_by": 1,
-    "effective": 0.3197
+    "effective": 0.3189
    },
    "tone": {
     "dir": 0,
@@ -220,12 +220,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.682,
+    "recency": 0.681,
     "corroboration": 1.15,
     "track": 1.24,
     "track_note": "27/30",
     "corroborated_by": 1,
-    "effective": 0.2918
+    "effective": 0.2911
    },
    "tone": {
     "dir": 1,
@@ -242,12 +242,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.725,
+    "recency": 0.723,
     "corroboration": 1.0,
     "track": 1.24,
     "track_note": "27/30",
     "corroborated_by": 0,
-    "effective": 0.2697
+    "effective": 0.269
    },
    "tone": {
     "dir": 1,
@@ -264,12 +264,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.717,
+    "recency": 0.715,
     "corroboration": 1.0,
     "track": 1.24,
     "track_note": "27/30",
     "corroborated_by": 0,
-    "effective": 0.2666
+    "effective": 0.266
    },
    "tone": {
     "dir": -1,
@@ -286,12 +286,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.512,
+    "recency": 0.511,
     "corroboration": 1.3,
     "track": 1.24,
     "track_note": "27/30",
     "corroborated_by": 2,
-    "effective": 0.2477
+    "effective": 0.2471
    },
    "tone": {
     "dir": 0,
@@ -306,12 +306,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.387,
+    "recency": 0.386,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=3 样本不足",
     "corroborated_by": 0,
-    "effective": 0.2323
+    "effective": 0.2317
    },
    "tone": {
     "dir": 0,
@@ -326,12 +326,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.497,
+    "recency": 0.496,
     "corroboration": 1.0,
     "track": 1.24,
     "track_note": "27/30",
     "corroborated_by": 0,
-    "effective": 0.185
+    "effective": 0.1845
    },
    "tone": {
     "dir": 1,
@@ -348,12 +348,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.45,
+    "recency": 0.449,
     "corroboration": 1.0,
     "track": 1.24,
     "track_note": "27/30",
     "corroborated_by": 0,
-    "effective": 0.1675
+    "effective": 0.1671
    },
    "tone": {
     "dir": 1,
@@ -371,12 +371,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.498,
+    "recency": 0.496,
     "corroboration": 1.0,
     "track": 1.043,
     "track_note": "4/7",
     "corroborated_by": 0,
-    "effective": 0.1557
+    "effective": 0.1553
    },
    "tone": {
     "dir": 0,
@@ -391,12 +391,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.359,
+    "recency": 0.358,
     "corroboration": 1.15,
     "track": 1.24,
     "track_note": "27/30",
     "corroborated_by": 1,
-    "effective": 0.1536
+    "effective": 0.1533
    },
    "tone": {
     "dir": 0,
@@ -411,12 +411,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.24,
+    "recency": 0.239,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=1 样本不足",
     "corroborated_by": 0,
-    "effective": 0.1439
+    "effective": 0.1435
    },
    "tone": {
     "dir": 1,
@@ -433,12 +433,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.323,
+    "recency": 0.322,
     "corroboration": 1.15,
     "track": 1.24,
     "track_note": "27/30",
     "corroborated_by": 1,
-    "effective": 0.1381
+    "effective": 0.1378
    },
    "tone": {
     "dir": 0,
@@ -453,12 +453,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.436,
+    "recency": 0.435,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
     "corroborated_by": 0,
-    "effective": 0.1309
+    "effective": 0.1306
    },
    "tone": {
     "dir": 0,
@@ -473,12 +473,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.36,
+    "recency": 0.359,
     "corroboration": 1.0,
     "track": 1.162,
     "track_note": "10/13",
     "corroborated_by": 0,
-    "effective": 0.1254
+    "effective": 0.1251
    },
    "tone": {
     "dir": 0,
@@ -493,12 +493,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.349,
+    "recency": 0.348,
     "corroboration": 1.0,
     "track": 1.043,
     "track_note": "4/7",
     "corroborated_by": 0,
-    "effective": 0.109
+    "effective": 0.1088
    },
    "tone": {
     "dir": 1,
@@ -515,12 +515,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.315,
+    "recency": 0.314,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=1 样本不足",
     "corroborated_by": 1,
-    "effective": 0.1085
+    "effective": 0.1083
    },
    "tone": {
     "dir": 0,
@@ -535,7 +535,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.698,
+    "recency": 0.696,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -557,7 +557,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.729,
+    "recency": 0.727,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -577,7 +577,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.938,
+    "recency": 0.936,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -599,7 +599,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.928,
+    "recency": 0.926,
     "corroboration": 1.3,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -619,7 +619,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.51,
+    "recency": 0.508,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -639,7 +639,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.501,
+    "recency": 0.5,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -658,22 +658,22 @@
    "symbol": "^NDX",
    "label": "纳斯达克 100",
    "kind": "sector",
-   "price": 27690.73,
-   "pct": 6.31
+   "price": 27651.281,
+   "pct": 6.16
   },
   {
    "symbol": "NVDA",
    "label": "英伟达（AI 同业）",
    "kind": "peer",
-   "price": 151.98,
-   "pct": 1.8
+   "price": 150.92,
+   "pct": 1.09
   },
   {
    "symbol": "^TNX",
    "label": "美债 10 年期收益率",
    "kind": "rates",
-   "price": 5.097,
-   "pct": 5.14
+   "price": 5.093,
+   "pct": 5.05
   }
  ],
  "policy": [
@@ -681,6 +681,18 @@
    "title": "AI chips export controls: What are they and did Nvidia’s Jensen Huang violate the rules? - WRAL",
    "published": "Thu, 03 Dec 2026 15:35:29 GMT",
    "source": "wral.com",
+   "tier": 3
+  },
+  {
+   "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress - CNBC",
+   "published": "Mon, 30 Nov 2026 15:57:17 GMT",
+   "source": "cnbc.com",
+   "tier": 2
+  },
+  {
+   "title": "Nvidia imposes restrictions on foreign chip buyers as Anthropic CEO calls for export controls - NBC News",
+   "published": "Mon, 30 Nov 2026 16:14:27 GMT",
+   "source": "nbcnews.com",
    "tier": 3
   },
   {
@@ -714,6 +726,12 @@
    "tier": 3
   },
   {
+   "title": "Now Jensen Huang says Nvidia will get tough on AI export controls - The Verge",
+   "published": "Mon, 30 Nov 2026 15:03:11 GMT",
+   "source": "theverge.com",
+   "tier": 3
+  },
+  {
    "title": "Senator Cotton claims China accessed Nvidia’s H200 chips despite export controls - Crypto Briefing",
    "published": "Thu, 03 Dec 2026 13:36:32 GMT",
    "source": "cryptobriefing.com",
@@ -742,24 +760,6 @@
    "published": "Thu, 03 Dec 2026 16:40:23 GMT",
    "source": "newscord.org",
    "tier": 3
-  },
-  {
-   "title": "Nvidia CEO Jensen Huang to face Senate grilling over China chip exports, alleged spy ties - KOKI FOX 23",
-   "published": "Thu, 03 Dec 2026 13:37:47 GMT",
-   "source": "fox23.com",
-   "tier": 3
-  },
-  {
-   "title": "‘AI Diffusion’ 2.0: BIS Introduces New Export Controls on Advanced GPUs and Overseas Data Centers - Skadden, Arps, Slate, Meagher & Flom",
-   "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-   "source": "skadden.com",
-   "tier": 3
-  },
-  {
-   "title": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake - Al Jazeera",
-   "published": "Thu, 03 Dec 2026 08:59:57 GMT",
-   "source": "aljazeera.com",
-   "tier": 2
   }
  ],
  "filings": [
@@ -2976,11 +2976,15 @@
      120.0725
     ],
     [
-     "2026-12-03T12:10-05:00",
-     119.6001
+     "2026-12-03T12:15-05:00",
+     118.47
+    ],
+    [
+     "2026-12-03T12:20-05:00",
+     118.635
     ]
    ],
-   "total": 2007,
+   "total": 2010,
    "persisted": true
   },
   "1h": {
@@ -4859,7 +4863,7 @@
     ],
     [
      "2026-12-03T11:30-05:00",
-     119.72
+     118.47
     ],
     [
      "2026-12-03T11:30-05:00",
@@ -4880,9 +4884,13 @@
     [
      "2026-12-03T12:10-05:00",
      119.65
+    ],
+    [
+     "2026-12-03T12:20-05:00",
+     118.595
     ]
    ],
-   "total": 474,
+   "total": 475,
    "persisted": true
   },
   "1d": {
@@ -4925,7 +4933,7 @@
     ],
     [
      "2026-12-03T09:30-05:00",
-     119.65
+     118.635
     ]
    ],
    "total": 10,
@@ -4946,8 +4954,8 @@
      111.78
     ],
     [
-     "2026-12-03T12:10-05:00",
-     119.65
+     "2026-12-03T12:20-05:00",
+     118.595
     ]
    ],
    "total": 4,
@@ -4960,8 +4968,8 @@
      111.78
     ],
     [
-     "2026-12-03T12:10-05:00",
-     119.695
+     "2026-12-03T12:20-05:00",
+     118.5601
     ]
    ],
    "total": 2,
@@ -5250,7 +5258,7 @@
   {
    "level": "low",
    "code": "SMALL_UP",
-   "message": "小涨 +7.29%",
+   "message": "小涨 +6.26%",
    "action": "记录，不推送。"
   }
  ],
@@ -5258,7 +5266,7 @@
   "state": "ABOVE_OPEN",
   "headline": "站在首日开盘价上方",
   "evidence": [
-   "现价 $119.63：较发行价 $83 +44.1%，较首日开盘 $111.50 +7.3%",
+   "现价 $118.48：较发行价 $83 +42.8%，较首日开盘 $111.50 +6.3%",
    "一、二级信源基本面消息：无",
    "已解禁 315M 股，为 IPO 流通盘 980M 的 32%"
   ],
@@ -5292,17 +5300,17 @@
    "name": "短线",
    "horizon": "数日内",
    "score": 0,
-   "net": 1,
+   "net": 0,
    "cap": 13,
-   "up": 2,
+   "up": 1,
    "down": 1,
-   "up_n": 2,
+   "up_n": 1,
    "down_n": 1,
-   "raw": 1,
+   "raw": 0,
    "note": "全部以当日开盘为参照，首日也成立。相对强弱把大盘波动和个股问题分开。",
    "positive": [
     {
-     "t": "日内跌幅 ≥4% 且无基本面消息（现 +7.29%，自当日开盘）",
+     "t": "日内跌幅 ≥4% 且无基本面消息（现 +6.26%，自当日开盘）",
      "on": false,
      "live": true,
      "w": 2,
@@ -5310,7 +5318,7 @@
      "id": "S_DROP"
     },
     {
-     "t": "跌幅主要来自大盘而非个股（ANT +7.3% vs 纳指100 +6.3%，相对强弱 +1.0）",
+     "t": "跌幅主要来自大盘而非个股（ANT +6.3% vs 纳指100 +6.2%，相对强弱 +0.1）",
      "on": false,
      "live": true,
      "w": 3,
@@ -5327,7 +5335,7 @@
     },
     {
      "t": "现价站上当日中位价",
-     "on": true,
+     "on": false,
      "live": true,
      "w": 1,
      "why": "纯价格位置，没有任何信息含量，只是方向的粗略读数",
@@ -5344,7 +5352,7 @@
    ],
    "negative": [
     {
-     "t": "日内涨幅 ≥4%（现 +7.29%，短线追高）",
+     "t": "日内涨幅 ≥4%（现 +6.26%，短线追高）",
      "on": true,
      "live": true,
      "w": 1,
@@ -5352,7 +5360,7 @@
      "id": "S_CHASE"
     },
     {
-     "t": "显著跑输大盘（相对强弱 +1.0，个股自身问题）",
+     "t": "显著跑输大盘（相对强弱 +0.1，个股自身问题）",
      "on": false,
      "live": true,
      "w": 3,
@@ -5392,15 +5400,15 @@
      "id": null
     }
    ],
-   "intraday_pct": 7.29,
-   "ndx_pct": 6.31,
-   "rel": 0.98,
-   "tnx": 5.097,
+   "intraday_pct": 6.26,
+   "ndx_pct": 6.16,
+   "rel": 0.1,
+   "tnx": 5.093,
    "live_refs": {
     "ipo": 83.0,
     "open": 111.5,
     "mid": 119.34,
-    "ndx": 6.31,
+    "ndx": 6.16,
     "small": 4.0,
     "high": 123.18,
     "bad": false
@@ -5494,7 +5502,7 @@
      "id": null
     },
     {
-     "t": "市销率 36× 高于 30×",
+     "t": "市销率 35× 高于 30×",
      "on": true,
      "live": false,
      "w": 2,
@@ -5517,12 +5525,12 @@
     "rev_annual": 44322666666.666664,
     "cash": 232351000000.0
    },
-   "ps": 35.7,
+   "ps": 35.4,
    "pending_shares": 10200000000,
    "op_margin": -3.8,
    "ocf": 6569,
-   "ev_sales": 30.4,
-   "cash_pct": 14.7,
+   "ev_sales": 30.1,
+   "cash_pct": 14.8,
    "compute_share": 56.6
   }
  },
@@ -5530,17 +5538,17 @@
   "name": "短线",
   "horizon": "数日内",
   "score": 0,
-  "net": 1,
+  "net": 0,
   "cap": 13,
-  "up": 2,
+  "up": 1,
   "down": 1,
-  "up_n": 2,
+  "up_n": 1,
   "down_n": 1,
-  "raw": 1,
+  "raw": 0,
   "note": "全部以当日开盘为参照，首日也成立。相对强弱把大盘波动和个股问题分开。",
   "positive": [
    {
-    "t": "日内跌幅 ≥4% 且无基本面消息（现 +7.29%，自当日开盘）",
+    "t": "日内跌幅 ≥4% 且无基本面消息（现 +6.26%，自当日开盘）",
     "on": false,
     "live": true,
     "w": 2,
@@ -5548,7 +5556,7 @@
     "id": "S_DROP"
    },
    {
-    "t": "跌幅主要来自大盘而非个股（ANT +7.3% vs 纳指100 +6.3%，相对强弱 +1.0）",
+    "t": "跌幅主要来自大盘而非个股（ANT +6.3% vs 纳指100 +6.2%，相对强弱 +0.1）",
     "on": false,
     "live": true,
     "w": 3,
@@ -5565,7 +5573,7 @@
    },
    {
     "t": "现价站上当日中位价",
-    "on": true,
+    "on": false,
     "live": true,
     "w": 1,
     "why": "纯价格位置，没有任何信息含量，只是方向的粗略读数",
@@ -5582,7 +5590,7 @@
   ],
   "negative": [
    {
-    "t": "日内涨幅 ≥4%（现 +7.29%，短线追高）",
+    "t": "日内涨幅 ≥4%（现 +6.26%，短线追高）",
     "on": true,
     "live": true,
     "w": 1,
@@ -5590,7 +5598,7 @@
     "id": "S_CHASE"
    },
    {
-    "t": "显著跑输大盘（相对强弱 +1.0，个股自身问题）",
+    "t": "显著跑输大盘（相对强弱 +0.1，个股自身问题）",
     "on": false,
     "live": true,
     "w": 3,
@@ -5630,15 +5638,15 @@
     "id": null
    }
   ],
-  "intraday_pct": 7.29,
-  "ndx_pct": 6.31,
-  "rel": 0.98,
-  "tnx": 5.097,
+  "intraday_pct": 6.26,
+  "ndx_pct": 6.16,
+  "rel": 0.1,
+  "tnx": 5.093,
   "live_refs": {
    "ipo": 83.0,
    "open": 111.5,
    "mid": 119.34,
-   "ndx": 6.31,
+   "ndx": 6.16,
    "small": 4.0,
    "high": 123.18,
    "bad": false
@@ -5738,7 +5746,7 @@
   },
   {
    "h": "2026-12-03 12:00",
-   "price": 119.63,
+   "price": 118.485,
    "state": "ABOVE_OPEN",
    "score": 0,
    "tone": 0.454
