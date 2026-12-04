@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T18:02:01-05:00",
+ "generated": "2026-12-04T18:06:39-05:00",
  "config_created": "2026-11-21",
  "errors": [],
  "series": {
@@ -7700,16 +7700,16 @@
   },
   "BTC-USD": {
    "symbol": "BTC-USD",
-   "price": 45900.98,
-   "pct_1d": -13.0,
-   "pct_5d": -23.45,
-   "pct_20d": -28.42,
+   "price": 44701.69,
+   "pct_1d": -15.27,
+   "pct_5d": -25.45,
+   "pct_20d": -30.29,
    "high_6mo": 86602.9140625,
-   "drawdown_6mo": 47.0,
-   "ma20": 59883.25,
+   "drawdown_6mo": 48.38,
+   "ma20": 59823.28,
    "above_ma20": false,
    "high_52w": 97860.6,
-   "low_52w": 45720.42,
+   "low_52w": 45219.645,
    "spark": [
     [
      "2026-06-04",
@@ -8510,7 +8510,7 @@
   },
   {
    "title": "Trump backs Nvidia's Jensen Huang despite bipartisan grilling - Reuters",
-   "published": "Fri, 04 Dec 2026 20:16:52 GMT",
+   "published": "Fri, 04 Dec 2026 22:42:19 GMT",
    "tier": 2,
    "source": "reuters.com"
   },
@@ -8575,12 +8575,6 @@
    "source": "reuters.com"
   },
   {
-   "title": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
-   "published": "Fri, 04 Dec 2026 12:22:02 GMT",
-   "tier": 2,
-   "source": "reuters.com"
-  },
-  {
    "title": "Where Jim Cramer stands on Nvidia after another brutal week - CNBC",
    "published": "Fri, 04 Dec 2026 18:09:52 GMT",
    "tier": 2,
@@ -8597,6 +8591,12 @@
    "published": "Fri, 04 Dec 2026 22:28:00 GMT",
    "tier": 3,
    "source": "marketwatch.com"
+  },
+  {
+   "title": "Why Nvidia Stock Just Dropped Again - Yahoo Finance",
+   "published": "Fri, 04 Dec 2026 17:45:02 GMT",
+   "tier": 3,
+   "source": "finance.yahoo.com"
   },
   {
    "title": "Nvidia stock drops amid renewed AI trade jitters - Yahoo Finance",
@@ -9884,6 +9884,17 @@
   },
   "anchors": [
    {
+    "on": "2026-12-04",
+    "domain": "AI产业",
+    "what": "英伟达12月4日公告推迟申报季度10-Q报告，披露公司财务内部控制存在重大缺陷(material weaknesses)，并撤回此前的保证陈述；股价当日跌近8%，收于黄仁勋复任CEO以来最低点；公司称预计12月9日前补交，涉及约3900亿美元供应承诺",
+    "changed": "英伟达治理风险从传闻升级为SEC备案层面的正式披露，提高F13(AI裁员/capex削减)概率，并拖累危机指数信用分项F15往上",
+    "feeds": [
+     "F13",
+     "F15"
+    ],
+    "added": "2026-12-04"
+   },
+   {
     "on": "2026-12-01",
     "domain": "地缘",
     "what": "伊朗革命卫队海军称三艘油轮12月1日在霍尔木兹海峡试图离开时触雷起火爆炸，地点在穆桑达姆以东、阿曼哈萨卜港以北附近；路透社确认报道",
@@ -10028,16 +10039,6 @@
     "changed": "AI 一级市场定价和二级市场承接力的直接读数。",
     "feeds": [
      "F14"
-    ]
-   },
-   {
-    "on": "2026-11-13",
-    "domain": "联储",
-    "what": "Warsh 五个月内：取消前瞻指引、改会议日程、成立缩表工作组，建议 2027 年初上会；市场讨论「反向扭转操作」（主动卖长债）",
-    "changed": "长久期论点多了一条非通胀的证伪路径：主动卖长债会直接抬 30Y。",
-    "feeds": [
-     "F09",
-     "F16"
     ]
    }
   ],
