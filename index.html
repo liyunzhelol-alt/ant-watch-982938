@@ -525,6 +525,9 @@
   <h2>二阶指标 <span style="text-transform:none;letter-spacing:0">— 比任何单一数字都重要</span></h2>
   <div class="mgrid" id="m-derived"></div>
 
+  <h2>狂热度 <span style="text-transform:none;letter-spacing:0">— 擦鞋童理论：阶梯测恐慌，这块测贪婪</span></h2>
+  <div class="card" id="m-euph">加载中…</div>
+
   <h2>预先写定的计划 <span style="text-transform:none;letter-spacing:0">— 行情发生前定好，事后不调参</span></h2>
   <div class="card" id="m-camp"></div>
 
@@ -1276,6 +1279,22 @@ fetch("macro.json?t="+Date.now()).then(r=>r.json()).then(d=>{
     <div class="k"><span>${x.label}</span></div>
     <div class="v">${mnum(x.value)}<s>${x.unit}</s></div>
     <div class="s" style="margin-top:5px;line-height:1.5">${x.note}</div></div>`).join("");
+
+  const eu=d.euphoria||{};
+  if(eu.value==null){
+    mel("m-euph").innerHTML=`<div class="s" style="color:var(--dim)">本次取数失败：${(eu.errors||[]).join("；")||"macro.json 里没有 euphoria 字段（刷新脚本未更新）"}</div>`;
+  }else{
+    const col={up:"var(--calm)",warn:"var(--warn)",down:"var(--hot)"}[eu.band?eu.band.color:"up"]||"var(--dim)";
+    mel("m-euph").innerHTML=`<div style="display:flex;gap:16px;align-items:center;margin-bottom:8px">
+        <div style="font-size:40px;font-weight:700;color:${col};line-height:1">${mnum(eu.value,1)}</div>
+        <div><div style="font-weight:600">${eu.band?eu.band.label:""} · ${eu.n_hot} 个分项 ≥ 6</div>
+        <div class="s" style="color:var(--dim);font-size:12.5px;line-height:1.5">${eu.band?eu.band.what:""}</div></div></div>
+      <div class="mgrid">${eu.components.map(c=>`<div class="mm">
+        <div class="k"><span>${c.label}</span><span class="mtag ${c.score>=6?"on":""}">${mnum(c.score,1)}/10</span></div>
+        <div class="v">${mnum(c.value,2)}<s>${c.unit}</s></div>
+        <div class="s" style="margin-top:5px;line-height:1.5">${c.date} · ${c.note}</div></div>`).join("")}</div>
+      <div class="note" style="margin-top:10px">报警线：≥4 警戒（不开新股票仓）；≥6 或三个分项同时 ≥6 = 擦鞋童（股票新增减半，长久期与黄金不变，不做空）。阈值写定于 2026-12-03，不事后调。${(eu.errors||[]).length?" 取数失败："+eu.errors.join("；"):""}</div>`;
+  }
 
   const c=d.campaign;
   const mflag=(o,lab)=>`<div class="mtr"><span class="mdot ${o.armed?"on":""}"></span>
