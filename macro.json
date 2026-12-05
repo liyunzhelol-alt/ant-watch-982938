@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T18:07:15-05:00",
+ "generated": "2026-12-04T20:06:44-05:00",
  "config_created": "2026-11-21",
  "errors": [],
  "series": {
@@ -7427,13 +7427,13 @@
   "GLD": {
    "symbol": "GLD",
    "price": 346.91,
-   "pct_1d": 1.19,
-   "pct_5d": 3.74,
-   "pct_20d": -7.61,
+   "pct_1d": 3.43,
+   "pct_5d": 5.94,
+   "pct_20d": -6.87,
    "high_6mo": 428.07000732421875,
    "drawdown_6mo": 18.96,
-   "ma20": 345.49,
-   "above_ma20": true,
+   "ma20": 346.92,
+   "above_ma20": false,
    "high_52w": 509.7,
    "low_52w": 313.96,
    "spark": [
@@ -7688,10 +7688,6 @@
     [
      "2026-12-02",
      84.65
-    ],
-    [
-     "2026-12-04",
-     87.55
     ]
    ],
    "label": "黄金 GLD",
@@ -7700,384 +7696,384 @@
   },
   "BTC-USD": {
    "symbol": "BTC-USD",
-   "price": 43407.94,
-   "pct_1d": -17.73,
-   "pct_5d": -27.6,
-   "pct_20d": -32.31,
+   "price": 43885.83,
+   "pct_1d": -16.82,
+   "pct_5d": -26.81,
+   "pct_20d": -31.57,
    "high_6mo": 86602.9140625,
-   "drawdown_6mo": 49.88,
-   "ma20": 59758.6,
+   "drawdown_6mo": 49.33,
+   "ma20": 59782.49,
    "above_ma20": false,
    "high_52w": 97860.6,
-   "low_52w": 45219.645,
+   "low_52w": 43887.69,
    "spark": [
     [
-     "2026-06-04",
+     "2026-06-05",
      100.0
     ],
     [
-     "2026-06-06",
-     95.4
+     "2026-06-07",
+     103.8
     ],
     [
-     "2026-06-08",
-     98.89
+     "2026-06-09",
+     101.18
     ],
     [
-     "2026-06-10",
-     96.31
+     "2026-06-11",
+     104.33
     ],
     [
-     "2026-06-12",
-     99.6
+     "2026-06-13",
+     105.74
     ],
     [
-     "2026-06-14",
-     102.99
+     "2026-06-15",
+     108.81
     ],
     [
-     "2026-06-16",
-     102.82
+     "2026-06-17",
+     105.74
     ],
     [
-     "2026-06-18",
-     98.58
+     "2026-06-19",
+     104.3
     ],
     [
-     "2026-06-20",
-     100.69
+     "2026-06-21",
+     103.8
     ],
     [
-     "2026-06-22",
-     100.24
+     "2026-06-23",
+     102.86
     ],
     [
-     "2026-06-24",
-     95.6
+     "2026-06-25",
+     98.03
     ],
     [
-     "2026-06-26",
-     94.07
+     "2026-06-27",
+     98.39
     ],
     [
-     "2026-06-28",
-     93.31
+     "2026-06-29",
+     98.71
     ],
     [
-     "2026-06-30",
-     91.78
+     "2026-07-01",
+     98.49
     ],
     [
-     "2026-07-02",
-     96.37
+     "2026-07-03",
+     102.66
     ],
     [
-     "2026-07-04",
-     98.88
+     "2026-07-05",
+     104.31
     ],
     [
-     "2026-07-06",
-     100.3
+     "2026-07-07",
+     103.9
     ],
     [
-     "2026-07-08",
-     97.58
+     "2026-07-09",
+     103.73
     ],
     [
-     "2026-07-10",
-     100.51
+     "2026-07-11",
+     104.73
     ],
     [
-     "2026-07-12",
-     99.93
+     "2026-07-13",
+     102.16
     ],
     [
-     "2026-07-14",
-     101.81
+     "2026-07-15",
+     106.22
     ],
     [
-     "2026-07-16",
-     99.98
+     "2026-07-17",
+     104.89
     ],
     [
-     "2026-07-18",
-     101.56
+     "2026-07-19",
+     106.19
     ],
     [
-     "2026-07-20",
-     102.24
+     "2026-07-21",
+     109.16
     ],
     [
-     "2026-07-22",
-     103.6
+     "2026-07-23",
+     106.77
     ],
     [
-     "2026-07-24",
-     100.47
+     "2026-07-25",
+     105.56
     ],
     [
-     "2026-07-26",
-     102.41
+     "2026-07-27",
+     104.6
     ],
     [
-     "2026-07-28",
-     100.11
+     "2026-07-29",
+     104.9
     ],
     [
-     "2026-07-30",
-     101.45
+     "2026-07-31",
+     103.1
     ],
     [
-     "2026-08-01",
-     98.37
+     "2026-08-02",
+     104.2
     ],
     [
-     "2026-08-03",
-     99.47
+     "2026-08-04",
+     105.14
     ],
     [
-     "2026-08-05",
-     101.25
+     "2026-08-06",
+     105.48
     ],
     [
-     "2026-08-07",
-     101.69
+     "2026-08-08",
+     106.54
     ],
     [
-     "2026-08-09",
-     101.64
+     "2026-08-10",
+     104.9
     ],
     [
-     "2026-08-11",
-     99.61
+     "2026-08-12",
+     104.07
     ],
     [
-     "2026-08-13",
-     99.37
+     "2026-08-14",
+     103.37
     ],
     [
-     "2026-08-15",
-     98.78
+     "2026-08-16",
+     103.11
     ],
     [
-     "2026-08-17",
-     101.1
+     "2026-08-18",
+     106.17
     ],
     [
-     "2026-08-19",
-     108.57
+     "2026-08-20",
+     119.88
     ],
     [
-     "2026-08-21",
-     122.78
+     "2026-08-22",
+     126.53
     ],
     [
-     "2026-08-23",
-     121.87
+     "2026-08-24",
+     129.61
     ],
     [
-     "2026-08-25",
-     123.14
+     "2026-08-26",
+     129.72
     ],
     [
-     "2026-08-27",
-     125.79
+     "2026-08-28",
+     127.75
     ],
     [
-     "2026-08-29",
-     122.64
+     "2026-08-30",
+     127.49
     ],
     [
-     "2026-08-31",
-     123.11
+     "2026-09-01",
+     127.05
     ],
     [
-     "2026-09-02",
-     121.16
+     "2026-09-03",
+     133.4
     ],
     [
-     "2026-09-04",
-     124.87
+     "2026-09-05",
+     131.02
     ],
     [
-     "2026-09-06",
-     125.94
+     "2026-09-07",
+     129.86
     ],
     [
-     "2026-09-08",
-     122.94
+     "2026-09-09",
+     128.46
     ],
     [
-     "2026-09-10",
-     120.01
+     "2026-09-11",
+     126.68
     ],
     [
-     "2026-09-12",
-     121.11
+     "2026-09-13",
+     126.12
     ],
     [
-     "2026-09-14",
-     122.51
+     "2026-09-15",
+     124.11
     ],
     [
-     "2026-09-16",
-     119.35
+     "2026-09-17",
+     125.41
     ],
     [
-     "2026-09-18",
-     126.8
+     "2026-09-19",
+     133.34
     ],
     [
-     "2026-09-20",
-     127.18
+     "2026-09-21",
+     142.15
     ],
     [
-     "2026-09-22",
-     135.06
+     "2026-09-23",
+     138.51
     ],
     [
-     "2026-09-24",
-     132.25
+     "2026-09-25",
+     137.94
     ],
     [
-     "2026-09-26",
-     132.3
+     "2026-09-27",
+     138.63
     ],
     [
-     "2026-09-28",
-     130.88
+     "2026-09-29",
+     137.26
     ],
     [
-     "2026-09-30",
-     130.96
+     "2026-10-01",
+     139.28
     ],
     [
-     "2026-10-02",
-     132.44
+     "2026-10-03",
+     139.13
     ],
     [
-     "2026-10-04",
-     135.55
+     "2026-10-05",
+     140.81
     ],
     [
-     "2026-10-06",
-     134.1
+     "2026-10-07",
+     136.69
     ],
     [
-     "2026-10-08",
-     128.02
+     "2026-10-09",
+     135.49
     ],
     [
-     "2026-10-10",
-     129.95
+     "2026-10-11",
+     137.35
     ],
     [
-     "2026-10-12",
-     128.15
+     "2026-10-13",
+     136.39
     ],
     [
-     "2026-10-14",
-     127.84
+     "2026-10-15",
+     134.83
     ],
     [
-     "2026-10-16",
-     127.74
+     "2026-10-17",
+     133.58
     ],
     [
-     "2026-10-18",
-     128.55
+     "2026-10-19",
+     134.36
     ],
     [
-     "2026-10-20",
-     130.0
+     "2026-10-21",
+     137.9
     ],
     [
-     "2026-10-22",
-     127.44
+     "2026-10-23",
+     133.08
     ],
     [
-     "2026-10-24",
-     126.63
+     "2026-10-25",
+     131.35
     ],
     [
-     "2026-10-26",
-     125.4
+     "2026-10-27",
+     132.64
     ],
     [
-     "2026-10-28",
-     127.38
+     "2026-10-29",
+     127.66
     ],
     [
-     "2026-10-30",
-     121.0
+     "2026-10-31",
+     127.1
     ],
     [
-     "2026-11-01",
-     122.64
+     "2026-11-02",
+     125.86
     ],
     [
-     "2026-11-03",
-     121.23
+     "2026-11-04",
+     131.98
     ],
     [
-     "2026-11-05",
-     119.03
+     "2026-11-06",
+     124.33
     ],
     [
-     "2026-11-07",
-     118.72
+     "2026-11-08",
+     122.43
     ],
     [
-     "2026-11-09",
-     117.9
+     "2026-11-10",
+     121.01
     ],
     [
-     "2026-11-11",
-     115.93
+     "2026-11-12",
+     117.1
     ],
     [
-     "2026-11-13",
-     106.97
+     "2026-11-14",
+     105.26
     ],
     [
-     "2026-11-15",
-     102.36
+     "2026-11-16",
+     106.46
     ],
     [
-     "2026-11-17",
-     101.71
+     "2026-11-18",
+     103.39
     ],
     [
-     "2026-11-19",
-     97.02
+     "2026-11-20",
+     96.51
     ],
     [
-     "2026-11-21",
-     94.19
+     "2026-11-22",
+     100.39
     ],
     [
-     "2026-11-23",
-     95.94
+     "2026-11-24",
+     98.07
     ],
     [
-     "2026-11-25",
-     94.63
+     "2026-11-26",
+     99.3
     ],
     [
-     "2026-11-27",
-     93.83
+     "2026-11-28",
+     97.37
     ],
     [
-     "2026-11-29",
-     93.98
+     "2026-11-30",
+     97.72
     ],
     [
-     "2026-12-01",
-     93.45
+     "2026-12-02",
+     96.63
     ],
     [
-     "2026-12-03",
-     82.7
+     "2026-12-05",
+     72.04
     ]
    ],
    "label": "比特币",
@@ -8122,11 +8118,11 @@
    "symbol": "HYG",
    "price": 76.35,
    "pct_1d": 0.03,
-   "pct_5d": -0.34,
-   "pct_20d": -1.2,
+   "pct_5d": -0.22,
+   "pct_20d": -1.51,
    "high_6mo": 80.04000091552734,
    "drawdown_6mo": 4.61,
-   "ma20": 76.7,
+   "ma20": 76.75,
    "above_ma20": false,
    "high_52w": 81.24,
    "low_52w": 76.12,
@@ -8138,12 +8134,12 @@
   "LQD": {
    "symbol": "LQD",
    "price": 103.24,
-   "pct_1d": 0.26,
-   "pct_5d": -0.73,
-   "pct_20d": -1.36,
+   "pct_1d": 0.32,
+   "pct_5d": -1.01,
+   "pct_20d": -1.21,
    "high_6mo": 109.69999694824219,
    "drawdown_6mo": 5.89,
-   "ma20": 103.52,
+   "ma20": 103.59,
    "above_ma20": false,
    "high_52w": 111.93,
    "low_52w": 101.2,
@@ -8155,12 +8151,12 @@
   "TLT": {
    "symbol": "TLT",
    "price": 80.51,
-   "pct_1d": 0.8,
-   "pct_5d": -0.94,
-   "pct_20d": -1.73,
+   "pct_1d": 0.89,
+   "pct_5d": -2.1,
+   "pct_20d": -1.53,
    "high_6mo": 87.44999694824219,
    "drawdown_6mo": 7.94,
-   "ma20": 80.7,
+   "ma20": 80.77,
    "above_ma20": false,
    "high_52w": 90.86,
    "low_52w": 76.43,
@@ -8416,10 +8412,6 @@
     [
      "2026-12-02",
      93.82
-    ],
-    [
-     "2026-12-04",
-     94.65
     ]
    ],
    "label": "20+ 年美债 TLT",
@@ -8446,9 +8438,9 @@
   "USDCAD=X": {
    "symbol": "USDCAD=X",
    "price": 1.4234,
-   "pct_1d": 0.01,
-   "pct_5d": -0.08,
-   "pct_20d": 1.55,
+   "pct_1d": -0.27,
+   "pct_5d": -0.13,
+   "pct_20d": 0.82,
    "high_6mo": 1.4365299940109253,
    "drawdown_6mo": 0.91,
    "ma20": 1.43,
@@ -8463,12 +8455,12 @@
   "XLU": {
    "symbol": "XLU",
    "price": 44.41,
-   "pct_1d": -0.54,
-   "pct_5d": 1.55,
-   "pct_20d": 2.56,
+   "pct_1d": -0.2,
+   "pct_5d": 1.83,
+   "pct_20d": 1.83,
    "high_6mo": 46.290000915527344,
    "drawdown_6mo": 4.06,
-   "ma20": 43.71,
+   "ma20": 43.65,
    "above_ma20": true,
    "high_52w": 47.8,
    "low_52w": 39.03,
@@ -8480,12 +8472,12 @@
   "XLY": {
    "symbol": "XLY",
    "price": 119.95,
-   "pct_1d": -0.68,
-   "pct_5d": -0.02,
-   "pct_20d": 1.96,
+   "pct_1d": -1.16,
+   "pct_5d": 2.09,
+   "pct_20d": -1.95,
    "high_6mo": 122.33000183105469,
    "drawdown_6mo": 1.95,
-   "ma20": 118.99,
+   "ma20": 118.87,
    "above_ma20": true,
    "high_52w": 125.01,
    "low_52w": 105.19,
@@ -8497,16 +8489,22 @@
  },
  "news": [
   {
+   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls - WSJ",
+   "published": "Fri, 04 Dec 2026 22:52:00 GMT",
+   "tier": 2,
+   "source": "wsj.com"
+  },
+  {
    "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer - CNBC",
    "published": "Fri, 04 Dec 2026 21:50:39 GMT",
    "tier": 2,
    "source": "cnbc.com"
   },
   {
-   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls - WSJ",
-   "published": "Fri, 04 Dec 2026 22:03:00 GMT",
+   "title": "Iranian president says Iran is ready for dialogue with US - Reuters",
+   "published": "Sat, 05 Dec 2026 00:09:20 GMT",
    "tier": 2,
-   "source": "wsj.com"
+   "source": "reuters.com"
   },
   {
    "title": "Trump backs Nvidia's Jensen Huang despite bipartisan grilling - Reuters",
@@ -8521,32 +8519,26 @@
    "source": "cnbc.com"
   },
   {
+   "title": "Nvidia delays quarterly filing as board probes CEO Huang, export-control practices - Reuters",
+   "published": "Fri, 04 Dec 2026 23:13:23 GMT",
+   "tier": 2,
+   "source": "reuters.com"
+  },
+  {
+   "title": "Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat - WSJ",
+   "published": "Sat, 05 Dec 2026 00:03:00 GMT",
+   "tier": 2,
+   "source": "wsj.com"
+  },
+  {
+   "title": "Pressure mounts on Lutnick ahead of US hearing on Nvidia, China chips - Reuters",
+   "published": "Fri, 04 Dec 2026 20:26:10 GMT",
+   "tier": 2,
+   "source": "reuters.com"
+  },
+  {
    "title": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails - Reuters",
    "published": "Fri, 04 Dec 2026 18:02:38 GMT",
-   "tier": 2,
-   "source": "reuters.com"
-  },
-  {
-   "title": "Iranian president says Iran is ready for dialogue with US - Reuters",
-   "published": "Fri, 04 Dec 2026 17:17:57 GMT",
-   "tier": 2,
-   "source": "reuters.com"
-  },
-  {
-   "title": "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Reuters",
-   "published": "Fri, 04 Dec 2026 21:33:24 GMT",
-   "tier": 2,
-   "source": "reuters.com"
-  },
-  {
-   "title": "Nvidia faces only more scrutiny after CEO Jensen Huang’s bruising week in Washington - AP News",
-   "published": "Fri, 04 Dec 2026 18:21:00 GMT",
-   "tier": 2,
-   "source": "apnews.com"
-  },
-  {
-   "title": "Nvidia likely to delay its quarterly financial report, Semafor reports - Reuters",
-   "published": "Fri, 04 Dec 2026 16:13:49 GMT",
    "tier": 2,
    "source": "reuters.com"
   },
@@ -8557,28 +8549,34 @@
    "source": "cnbc.com"
   },
   {
-   "title": "Trump Defends Nvidia’s Jensen Huang After Rocky Senate Hearing - WSJ",
-   "published": "Fri, 04 Dec 2026 17:10:00 GMT",
+   "title": "Nvidia faces only more scrutiny after CEO Jensen Huang’s bruising week in Washington - AP News",
+   "published": "Fri, 04 Dec 2026 18:21:00 GMT",
    "tier": 2,
-   "source": "wsj.com"
+   "source": "apnews.com"
   },
   {
-   "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal - Reuters",
-   "published": "Fri, 04 Dec 2026 08:37:29 GMT",
+   "title": "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Reuters",
+   "published": "Fri, 04 Dec 2026 21:33:24 GMT",
    "tier": 2,
    "source": "reuters.com"
   },
   {
-   "title": "Under fire in Washington, Nvidia's Huang finds sympathy in China - Reuters",
-   "published": "Fri, 04 Dec 2026 14:01:37 GMT",
+   "title": "Nvidia to Delay SEC Report in Wake of Jensen Huang Scandal - Bloomberg.com",
+   "published": "Fri, 04 Dec 2026 23:07:04 GMT",
+   "tier": 2,
+   "source": "bloomberg.com"
+  },
+  {
+   "title": "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
+   "published": "Sat, 05 Dec 2026 00:19:36 GMT",
    "tier": 2,
    "source": "reuters.com"
   },
   {
-   "title": "Where Jim Cramer stands on Nvidia after another brutal week - CNBC",
-   "published": "Fri, 04 Dec 2026 18:09:52 GMT",
-   "tier": 2,
-   "source": "cnbc.com"
+   "title": "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know? - Yahoo Finance",
+   "published": "Fri, 04 Dec 2026 23:29:19 GMT",
+   "tier": 3,
+   "source": "finance.yahoo.com"
   },
   {
    "title": "Nvidia is 2026's worst chip stock as Micron races ahead - Yahoo Finance",
@@ -8587,20 +8585,14 @@
    "source": "finance.yahoo.com"
   },
   {
-   "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols - MarketWatch",
-   "published": "Fri, 04 Dec 2026 22:28:00 GMT",
+   "title": "Nvidia Stock Drops Further on 10-Q Delay. The Huang 2.0 Era Is Looking Chaotic. - Barron's",
+   "published": "Fri, 04 Dec 2026 22:55:00 GMT",
    "tier": 3,
-   "source": "marketwatch.com"
+   "source": "barrons.com"
   },
   {
-   "title": "Why Nvidia Stock Just Dropped Again - Yahoo Finance",
-   "published": "Fri, 04 Dec 2026 17:45:02 GMT",
-   "tier": 3,
-   "source": "finance.yahoo.com"
-  },
-  {
-   "title": "Nvidia stock drops amid renewed AI trade jitters - Yahoo Finance",
-   "published": "Fri, 04 Dec 2026 14:54:28 GMT",
+   "title": "NVIDIA delays quarterly filing amid Huang probe and control failures - Yahoo Finance",
+   "published": "Fri, 04 Dec 2026 22:27:36 GMT",
    "tier": 3,
    "source": "finance.yahoo.com"
   }
@@ -8792,7 +8784,7 @@
    "note": "回撤本身不是信用事件，别混为一谈。"
   },
   "defensive_rotation": {
-   "value": 0.6,
+   "value": 3.78,
    "label": "防御轮动 (XLU−XLY, 20日)",
    "unit": "pp",
    "note": "正值 = 资金在往防御资产躲。"
@@ -9177,9 +9169,9 @@
    {
     "id": "spec_rel",
     "label": "投机胃口 (ARKK−SPY, 60日)",
-    "value": -9.4,
+    "value": -8.7,
     "unit": "pp",
-    "date": "2026-12-04",
+    "date": "2026-12-03",
     "score": 0.0,
     "note": "无盈利成长股跑赢大盘的幅度。散户追热门时这个差值先放大。"
    }
@@ -9886,6 +9878,18 @@
    {
     "on": "2026-12-04",
     "domain": "AI产业",
+    "what": "黄仁勋再次辞任Nvidia CEO，参议院作证后承认未披露与一名被指有中国情报背景女性的婚外情，其政府安全许可在辞任后被撤销；特朗普政府正施压Nvidia董事会让他第三次复任（纽约时报、彭博等多家一级信源12月4日报道）",
+    "changed": "此前11/23黄仁勋复任被市场解读为治理风险解除，F12/F13（云厂商削减capex、AI裁员）概率曾因此下调；此次二次辞任且安全许可被撤销，说明治理风险并未解决且升级为国家安全问题，应重新上调F12/F13概率，并拖累危机指数市场分项F15",
+    "feeds": [
+     "F12",
+     "F13",
+     "F15"
+    ],
+    "added": "2026-12-04"
+   },
+   {
+    "on": "2026-12-04",
+    "domain": "AI产业",
     "what": "英伟达12月4日公告推迟申报季度10-Q报告，披露公司财务内部控制存在重大缺陷(material weaknesses)，并撤回此前的保证陈述；股价当日跌近8%，收于黄仁勋复任CEO以来最低点；公司称预计12月9日前补交，涉及约3900亿美元供应承诺",
     "changed": "英伟达治理风险从传闻升级为SEC备案层面的正式披露，提高F13(AI裁员/capex削减)概率，并拖累危机指数信用分项F15往上",
     "feeds": [
@@ -10030,15 +10034,6 @@
     "changed": "我早先把「再延期」当基线，现在要下调。1/10 是硬日期。",
     "feeds": [
      "F07"
-    ]
-   },
-   {
-    "on": "2026-11-19",
-    "domain": "市场",
-    "what": "Anthropic（ANT）上市，发行价 $83，首日开 $111.5，次日收 $88.91（-20%）",
-    "changed": "AI 一级市场定价和二级市场承接力的直接读数。",
-    "feeds": [
-     "F14"
     ]
    }
   ],
