@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T16:20:05-05:00",
+ "generated": "2026-12-08T16:30:05-05:00",
  "errors": [],
  "quote": {
   "price": 116.8,
@@ -26,12 +26,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.933,
+    "recency": 0.931,
     "corroboration": 1.0,
     "track": 1.24,
     "track_note": "9/10",
     "corroborated_by": 0,
-    "effective": 1.1569
+    "effective": 1.1542
    },
    "tone": {
     "dir": 0,
@@ -46,12 +46,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.441,
+    "recency": 0.44,
     "corroboration": 1.0,
     "track": 1.06,
     "track_note": "6/10",
     "corroborated_by": 0,
-    "effective": 0.4671
+    "effective": 0.4659
    },
    "tone": {
     "dir": 0,
@@ -66,32 +66,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.851,
+    "recency": 0.849,
     "corroboration": 1.15,
     "track": 1.229,
     "track_note": "37/42",
     "corroborated_by": 1,
-    "effective": 0.3606
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
-   "title": "Prediction: This Will Be Anthropic’s Stock Price at the End of 2027 - Yahoo Finance",
-   "published": "Mon, 07 Dec 2026 12:31:02 GMT",
-   "source": "finance.yahoo.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.623,
-    "corroboration": 1.45,
-    "track": 1.229,
-    "track_note": "37/42",
-    "corroborated_by": 3,
-    "effective": 0.3327
+    "effective": 0.3597
    },
    "tone": {
     "dir": 0,
@@ -106,12 +86,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.883,
+    "recency": 0.881,
     "corroboration": 1.0,
     "track": 1.229,
     "track_note": "37/42",
     "corroborated_by": 0,
-    "effective": 0.3254
+    "effective": 0.3246
    },
    "tone": {
     "dir": 1,
@@ -128,12 +108,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.87,
+    "recency": 0.868,
     "corroboration": 1.0,
     "track": 1.229,
     "track_note": "37/42",
     "corroborated_by": 0,
-    "effective": 0.3206
+    "effective": 0.3199
    },
    "tone": {
     "dir": 1,
@@ -150,12 +130,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.661,
+    "recency": 0.659,
     "corroboration": 1.3,
     "track": 1.229,
     "track_note": "37/42",
     "corroborated_by": 2,
-    "effective": 0.3167
+    "effective": 0.3159
    },
    "tone": {
     "dir": -1,
@@ -172,12 +152,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.81,
+    "recency": 0.808,
     "corroboration": 1.0,
     "track": 1.225,
     "track_note": "7/8",
     "corroborated_by": 0,
-    "effective": 0.2976
+    "effective": 0.2969
    },
    "tone": {
     "dir": -1,
@@ -188,18 +168,38 @@
    }
   },
   {
+   "title": "Wall Street Analysts Set Anthropic Stock Price for 2027 - Coinpedia",
+   "published": "Tue, 08 Dec 2026 20:15:50 GMT",
+   "source": "coinpedia.org",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.982,
+    "corroboration": 1.0,
+    "track": 1.0,
+    "track_note": "n=1 样本不足",
+    "corroborated_by": 0,
+    "effective": 0.2947
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
    "title": "Anthropic Stock (ANT) Drops Nearly 4% on a Call to Delay the Addition of ANT to Major Indices - TipRanks",
    "published": "Tue, 08 Dec 2026 15:07:17 GMT",
    "source": "tipranks.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.914,
+    "recency": 0.912,
     "corroboration": 1.0,
     "track": 1.06,
     "track_note": "3/5",
     "corroborated_by": 0,
-    "effective": 0.2907
+    "effective": 0.29
    },
    "tone": {
     "dir": -1,
@@ -210,38 +210,18 @@
    }
   },
   {
-   "title": "Anthropic, PBC Class A Common Stock (ANT) stock price, news, quote and history - Yahoo Finance Singapore",
-   "published": "Mon, 07 Dec 2026 16:02:06 GMT",
-   "source": "sg.finance.yahoo.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.655,
-    "corroboration": 1.3,
-    "track": 1.0,
-    "track_note": "n=1 样本不足",
-    "corroborated_by": 2,
-    "effective": 0.2555
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
    "title": "Retail investors just cut their Nvidia buying in half, Anthropic by 70% - Yahoo Finance",
    "published": "Mon, 07 Dec 2026 14:27:04 GMT",
    "source": "finance.yahoo.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.64,
+    "recency": 0.639,
     "corroboration": 1.0,
     "track": 1.229,
     "track_note": "37/42",
     "corroborated_by": 0,
-    "effective": 0.236
+    "effective": 0.2354
    },
    "tone": {
     "dir": -1,
@@ -258,12 +238,32 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.636,
+    "recency": 0.635,
     "corroboration": 1.0,
     "track": 1.229,
     "track_note": "37/42",
     "corroborated_by": 0,
-    "effective": 0.2345
+    "effective": 0.234
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "Anthropic, PBC Class A Common Stock (ANT) stock price, news, quote and history - Yahoo Finance Singapore",
+   "published": "Mon, 07 Dec 2026 16:02:06 GMT",
+   "source": "sg.finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.653,
+    "corroboration": 1.15,
+    "track": 1.0,
+    "track_note": "n=1 样本不足",
+    "corroborated_by": 1,
+    "effective": 0.2254
    },
    "tone": {
     "dir": 0,
@@ -278,12 +278,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.17,
+    "recency": 0.169,
     "corroboration": 1.15,
     "track": 1.06,
     "track_note": "6/10",
     "corroborated_by": 1,
-    "effective": 0.2071
+    "effective": 0.2066
    },
    "tone": {
     "dir": 1,
@@ -301,12 +301,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.486,
+    "recency": 0.485,
     "corroboration": 1.15,
     "track": 1.229,
     "track_note": "37/42",
     "corroborated_by": 1,
-    "effective": 0.2061
+    "effective": 0.2056
    },
    "tone": {
     "dir": -1,
@@ -323,12 +323,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.657,
+    "recency": 0.656,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "5/10",
     "corroborated_by": 0,
-    "effective": 0.1971
+    "effective": 0.1967
    },
    "tone": {
     "dir": -1,
@@ -345,12 +345,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.483,
+    "recency": 0.482,
     "corroboration": 1.3,
     "track": 1.0,
     "track_note": "n=1 样本不足",
     "corroborated_by": 2,
-    "effective": 0.1885
+    "effective": 0.188
    },
    "tone": {
     "dir": 0,
@@ -370,7 +370,7 @@
     "track": 1.229,
     "track_note": "37/42",
     "corroborated_by": 0,
-    "effective": 0.0844
+    "effective": 0.0842
    },
    "tone": {
     "dir": -1,
@@ -387,12 +387,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.17,
+    "recency": 0.169,
     "corroboration": 1.3,
     "track": 1.229,
     "track_note": "37/42",
     "corroborated_by": 2,
-    "effective": 0.0814
+    "effective": 0.0812
    },
    "tone": {
     "dir": 1,
@@ -410,12 +410,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.201,
+    "recency": 0.2,
     "corroboration": 1.0,
     "track": 1.229,
     "track_note": "37/42",
     "corroborated_by": 0,
-    "effective": 0.0739
+    "effective": 0.0737
    },
    "tone": {
     "dir": 0,
@@ -439,7 +439,7 @@
     "track": 1.229,
     "track_note": "37/42",
     "corroborated_by": 0,
-    "effective": 0.0627
+    "effective": 0.0625
    },
    "tone": {
     "dir": 1,
@@ -462,34 +462,12 @@
     "track": 1.229,
     "track_note": "37/42",
     "corroborated_by": 0,
-    "effective": 0.0524
+    "effective": 0.0522
    },
    "tone": {
     "dir": 0,
     "bull": [],
     "bear": []
-   }
-  },
-  {
-   "title": "Anthropic Stock (ANT) Forecast: Baird Assigns a Buy Rating Despite Certain Risks - Yahoo Finance",
-   "published": "Wed, 02 Dec 2026 19:30:00 GMT",
-   "source": "finance.yahoo.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.122,
-    "corroboration": 1.0,
-    "track": 1.229,
-    "track_note": "37/42",
-    "corroborated_by": 0,
-    "effective": 0.0449
-   },
-   "tone": {
-    "dir": -1,
-    "bull": [],
-    "bear": [
-     "risk"
-    ]
    }
   },
   {
@@ -499,7 +477,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.897,
+    "recency": 0.895,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -519,7 +497,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.475,
+    "recency": 0.474,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -539,7 +517,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.964,
+    "recency": 0.961,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -559,7 +537,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.952,
+    "recency": 0.95,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -581,11 +559,11 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.62,
-    "corroboration": 1.15,
+    "recency": 0.618,
+    "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
-    "corroborated_by": 1,
+    "corroborated_by": 0,
     "effective": 0.0
    },
    "tone": {
@@ -601,7 +579,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.646,
+    "recency": 0.645,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -621,7 +599,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.658,
+    "recency": 0.656,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -643,11 +621,31 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.847,
+    "recency": 0.845,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
     "corroborated_by": 1,
+    "effective": 0.0
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "A $12.7 Billion Reason to Buy Anthropic Stock Now - Barchart.com",
+   "published": "Tue, 08 Dec 2026 13:16:21 GMT",
+   "source": "barchart.com",
+   "tier": 4,
+   "weight": {
+    "base": 0.0,
+    "recency": 0.888,
+    "corroboration": 1.0,
+    "track": 1.0,
+    "track_note": "n=0 样本不足",
+    "corroborated_by": 0,
     "effective": 0.0
    },
    "tone": {
@@ -682,6 +680,12 @@
  ],
  "policy": [
   {
+   "title": "Inside Nvidia's \"secret agreement\" with Beijing, hidden from the U.S. until last week - CBS News",
+   "published": "Mon, 07 Dec 2026 16:22:00 GMT",
+   "source": "cbsnews.com",
+   "tier": 2
+  },
+  {
    "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation - CNBC",
    "published": "Tue, 08 Dec 2026 12:00:01 GMT",
    "source": "cnbc.com",
@@ -700,12 +704,6 @@
    "tier": 1
   },
   {
-   "title": "Taiwan mulling tighter export controls for chips - Taipei Times",
-   "published": "Sun, 06 Dec 2026 16:00:00 GMT",
-   "source": "taipeitimes.com",
-   "tier": 3
-  },
-  {
    "title": "US tightens AI chip export controls, pressuring Southeast Asia air freight in 2027 - digitimes",
    "published": "Tue, 08 Dec 2026 17:34:00 GMT",
    "source": "digitimes.com",
@@ -715,6 +713,12 @@
    "title": "Smuggling of Nvidia Chips by Megaspeed Puts U.S. Export Controls Under New Pressure, Expert Says - Yahoo Finance",
    "published": "Tue, 08 Dec 2026 19:58:52 GMT",
    "source": "finance.yahoo.com",
+   "tier": 3
+  },
+  {
+   "title": "Taiwan mulling tighter export controls for chips - Taipei Times",
+   "published": "Sun, 06 Dec 2026 16:00:00 GMT",
+   "source": "taipeitimes.com",
    "tier": 3
   },
   {
@@ -742,21 +746,15 @@
    "tier": 3
   },
   {
-   "title": "East Texas U.S. Rep. Nathaniel Moran becomes leading figure in Congress on AI regulation - Longview News-Journal",
-   "published": "Tue, 08 Dec 2026 11:44:25 GMT",
-   "source": "news-journal.com",
-   "tier": 3
-  },
-  {
-   "title": "‘AI Diffusion’ 2.0: BIS Introduces New Export Controls on Advanced GPUs and Overseas Data Centers - Skadden, Arps, Slate, Meagher & Flom",
-   "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-   "source": "skadden.com",
-   "tier": 3
-  },
-  {
    "title": "How export controls on Nvidia chips are supposed to work to protect US national security - The Conversation",
    "published": "Tue, 01 Dec 2026 19:47:12 GMT",
    "source": "theconversation.com",
+   "tier": 3
+  },
+  {
+   "title": "East Texas U.S. Rep. Nathaniel Moran becomes leading figure in Congress on AI regulation - Longview News-Journal",
+   "published": "Tue, 08 Dec 2026 11:44:25 GMT",
+   "source": "news-journal.com",
    "tier": 3
   },
   {
@@ -3205,10 +3203,14 @@
     ],
     [
      "2026-12-08T16:20-05:00",
-     115.6
+     115.649
+    ],
+    [
+     "2026-12-08T16:29-05:00",
+     115.84
     ]
    ],
-   "total": 2791,
+   "total": 2794,
    "persisted": true
   },
   "1h": {
@@ -5963,7 +5965,7 @@
     ],
     [
      "2026-12-08T16:00-05:00",
-     115.69
+     115.8983
     ],
     [
      "2026-12-08T16:10-05:00",
@@ -5972,9 +5974,13 @@
     [
      "2026-12-08T16:20-05:00",
      115.6
+    ],
+    [
+     "2026-12-08T16:29-05:00",
+     115.84
     ]
    ],
-   "total": 690,
+   "total": 691,
    "persisted": true
   },
   "1d": {
@@ -6395,7 +6401,7 @@
   ],
   "buy_condition_met": false
  },
- "tone_net": -0.1167,
+ "tone_net": -0.1111,
  "signals": {
   "short": {
    "name": "短线",
@@ -6443,7 +6449,7 @@
      "id": "S_ABOVE_MID"
     },
     {
-     "t": "加权新闻口径为正（现 -0.12）",
+     "t": "加权新闻口径为正（现 -0.11）",
      "on": false,
      "live": true,
      "w": 1,
@@ -6493,7 +6499,7 @@
      "id": null
     },
     {
-     "t": "加权新闻口径为负（现 -0.12）",
+     "t": "加权新闻口径为负（现 -0.11）",
      "on": false,
      "live": true,
      "w": 1,
@@ -6681,7 +6687,7 @@
     "id": "S_ABOVE_MID"
    },
    {
-    "t": "加权新闻口径为正（现 -0.12）",
+    "t": "加权新闻口径为正（现 -0.11）",
     "on": false,
     "live": true,
     "w": 1,
@@ -6731,7 +6737,7 @@
     "id": null
    },
    {
-    "t": "加权新闻口径为负（现 -0.12）",
+    "t": "加权新闻口径为负（现 -0.11）",
     "on": false,
     "live": true,
     "w": 1,
@@ -6850,7 +6856,7 @@
    "price": 116.8,
    "state": "ABOVE_OPEN",
    "score": 0,
-   "tone": -0.117
+   "tone": -0.111
   }
  ],
  "source_records": {
@@ -7000,7 +7006,7 @@
   "recency": "0.5 ^ (age_hours / 48)",
   "corroboration": "1 + 0.15 x (independent sources carrying the same story), capped 1.6x",
   "track_record": "0.7..1.3x from hit rate; frozen at 1.0 until n>=5. A 'hit' = this source published an item that was followed within 24h by a move of 4% or more. It measures surfacing market-moving information, not being right.",
-  "pending_observations": 4
+  "pending_observations": 5
  },
  "next_unlock": {
   "date": "2026-12-15",
