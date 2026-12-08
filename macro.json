@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T14:08:27-05:00",
+ "generated": "2026-12-08T14:08:40-05:00",
  "config_created": "2026-11-21",
  "errors": [],
  "series": {
@@ -7098,13 +7098,13 @@
   },
   "^GSPC": {
    "symbol": "^GSPC",
-   "price": 7255.96,
+   "price": 7255.62,
    "pct_1d": 0.46,
-   "pct_5d": -2.0,
-   "pct_20d": -3.89,
+   "pct_5d": -2.01,
+   "pct_20d": -3.9,
    "high_6mo": 7818.93017578125,
    "drawdown_6mo": 7.2,
-   "ma20": 7335.58,
+   "ma20": 7335.56,
    "above_ma20": false,
    "high_52w": 7844.52,
    "low_52w": 6316.91,
@@ -7372,13 +7372,13 @@
   },
   "^NDX": {
    "symbol": "^NDX",
-   "price": 26682.49,
+   "price": 26681.746,
    "pct_1d": 0.86,
    "pct_5d": -3.06,
    "pct_20d": -4.39,
    "high_6mo": 31224.470703125,
    "drawdown_6mo": 14.55,
-   "ma20": 27027.13,
+   "ma20": 27027.09,
    "above_ma20": false,
    "high_52w": 31361.37,
    "low_52w": 22841.42,
@@ -7389,13 +7389,13 @@
   },
   "^RUT": {
    "symbol": "^RUT",
-   "price": 2713.0605,
-   "pct_1d": -0.45,
-   "pct_5d": -1.92,
-   "pct_20d": -4.5,
+   "price": 2713.1553,
+   "pct_1d": -0.44,
+   "pct_5d": -1.91,
+   "pct_20d": -4.49,
    "high_6mo": 3068.419921875,
    "drawdown_6mo": 11.58,
-   "ma20": 2737.53,
+   "ma20": 2737.54,
    "above_ma20": false,
    "high_52w": 3069.71,
    "low_52w": 2404.99,
@@ -7406,8 +7406,8 @@
   },
   "GLD": {
    "symbol": "GLD",
-   "price": 345.25,
-   "pct_1d": -0.33,
+   "price": 345.255,
+   "pct_1d": -0.32,
    "pct_5d": 4.43,
    "pct_20d": -9.03,
    "high_6mo": 428.07000732421875,
@@ -7680,13 +7680,13 @@
   },
   "BTC-USD": {
    "symbol": "BTC-USD",
-   "price": 47592.54,
-   "pct_1d": 0.4,
-   "pct_5d": -9.8,
-   "pct_20d": -24.44,
+   "price": 47580.74,
+   "pct_1d": 0.37,
+   "pct_5d": -9.82,
+   "pct_20d": -24.46,
    "high_6mo": 86602.9140625,
-   "drawdown_6mo": 45.05,
-   "ma20": 56175.17,
+   "drawdown_6mo": 45.06,
+   "ma20": 56174.58,
    "above_ma20": false,
    "high_52w": 97860.6,
    "low_52w": 40863.93,
@@ -8083,12 +8083,12 @@
   },
   "CL=F": {
    "symbol": "CL=F",
-   "price": 81.88,
-   "pct_1d": 0.36,
-   "pct_5d": -5.24,
-   "pct_20d": -5.72,
+   "price": 81.89,
+   "pct_1d": 0.37,
+   "pct_5d": -5.23,
+   "pct_20d": -5.71,
    "high_6mo": 105.83000183105469,
-   "drawdown_6mo": 22.63,
+   "drawdown_6mo": 22.62,
    "ma20": 84.39,
    "above_ma20": false,
    "high_52w": 119.48,
@@ -8117,9 +8117,9 @@
   },
   "LQD": {
    "symbol": "LQD",
-   "price": 103.415,
-   "pct_1d": 0.2,
-   "pct_5d": 0.55,
+   "price": 103.41,
+   "pct_1d": 0.19,
+   "pct_5d": 0.54,
    "pct_20d": -1.2,
    "high_6mo": 109.69999694824219,
    "drawdown_6mo": 5.73,
@@ -8408,12 +8408,12 @@
   },
   "DX-Y.NYB": {
    "symbol": "DX-Y.NYB",
-   "price": 104.739,
-   "pct_1d": 0.09,
+   "price": 104.741,
+   "pct_1d": 0.1,
    "pct_5d": 0.02,
    "pct_20d": 3.04,
    "high_6mo": 105.04000091552734,
-   "drawdown_6mo": 0.29,
+   "drawdown_6mo": 0.28,
    "ma20": 103.97,
    "above_ma20": true,
    "high_52w": 105.31,
@@ -8425,12 +8425,12 @@
   },
   "USDCAD=X": {
    "symbol": "USDCAD=X",
-   "price": 1.4249,
-   "pct_1d": 0.13,
-   "pct_5d": -0.23,
-   "pct_20d": 0.92,
+   "price": 1.425,
+   "pct_1d": 0.14,
+   "pct_5d": -0.22,
+   "pct_20d": 0.93,
    "high_6mo": 1.4365299940109253,
-   "drawdown_6mo": 0.81,
+   "drawdown_6mo": 0.8,
    "ma20": 1.43,
    "above_ma20": false,
    "high_52w": 1.4374,
@@ -8442,12 +8442,12 @@
   },
   "XLU": {
    "symbol": "XLU",
-   "price": 43.755,
-   "pct_1d": -0.92,
-   "pct_5d": -0.31,
-   "pct_20d": -0.08,
+   "price": 43.745,
+   "pct_1d": -0.94,
+   "pct_5d": -0.33,
+   "pct_20d": -0.1,
    "high_6mo": 46.290000915527344,
-   "drawdown_6mo": 5.48,
+   "drawdown_6mo": 5.5,
    "ma20": 43.76,
    "above_ma20": false,
    "high_52w": 47.8,
@@ -8459,12 +8459,12 @@
   },
   "XLY": {
    "symbol": "XLY",
-   "price": 117.02,
-   "pct_1d": -0.26,
-   "pct_5d": -3.62,
-   "pct_20d": -3.3,
+   "price": 117.035,
+   "pct_1d": -0.25,
+   "pct_5d": -3.6,
+   "pct_20d": -3.28,
    "high_6mo": 122.33000183105469,
-   "drawdown_6mo": 4.34,
+   "drawdown_6mo": 4.33,
    "ma20": 118.78,
    "above_ma20": false,
    "high_52w": 125.01,
@@ -8519,22 +8519,16 @@
    "source": "reuters.com"
   },
   {
-   "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - AP News",
-   "published": "Tue, 08 Dec 2026 18:22:00 GMT",
+   "title": "Peterson: Why this could be the last boring Fed meeting - CNBC",
+   "published": "Tue, 08 Dec 2026 10:00:01 GMT",
    "tier": 2,
-   "source": "apnews.com"
+   "source": "cnbc.com"
   },
   {
    "title": "Takeaways from Nvidia lawyer's testimony on China chip sales - Reuters",
    "published": "Tue, 08 Dec 2026 15:40:03 GMT",
    "tier": 2,
    "source": "reuters.com"
-  },
-  {
-   "title": "Peterson: Why this could be the last boring Fed meeting - CNBC",
-   "published": "Tue, 08 Dec 2026 10:00:01 GMT",
-   "tier": 2,
-   "source": "cnbc.com"
   },
   {
    "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang - CNBC",
@@ -8555,10 +8549,10 @@
    "source": "reuters.com"
   },
   {
-   "title": "Will Warsh Backstop the Market? - WSJ",
-   "published": "Tue, 08 Dec 2026 10:52:00 GMT",
+   "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - AP News",
+   "published": "Tue, 08 Dec 2026 18:22:00 GMT",
    "tier": 2,
-   "source": "wsj.com"
+   "source": "apnews.com"
   },
   {
    "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro - CNBC",
@@ -8567,22 +8561,28 @@
    "source": "cnbc.com"
   },
   {
+   "title": "Will Warsh Backstop the Market? - WSJ",
+   "published": "Tue, 08 Dec 2026 10:52:00 GMT",
+   "tier": 2,
+   "source": "wsj.com"
+  },
+  {
    "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran - CNBC",
    "published": "Tue, 08 Dec 2026 07:53:49 GMT",
    "tier": 2,
    "source": "cnbc.com"
   },
   {
-   "title": "Why Nvidia Stock Is Finding Overnight Trading as a New Catalyst - Barron's",
-   "published": "Tue, 08 Dec 2026 18:12:00 GMT",
-   "tier": 3,
-   "source": "barrons.com"
-  },
-  {
    "title": "Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound - Yahoo Finance",
    "published": "Tue, 08 Dec 2026 15:42:44 GMT",
    "tier": 3,
    "source": "finance.yahoo.com"
+  },
+  {
+   "title": "Why Nvidia Stock Is Finding Overnight Trading as a New Catalyst - Barron's",
+   "published": "Tue, 08 Dec 2026 18:12:00 GMT",
+   "tier": 3,
+   "source": "barrons.com"
   }
  ],
  "charts": [
@@ -8772,7 +8772,7 @@
    "note": "回撤本身不是信用事件，别混为一谈。"
   },
   "defensive_rotation": {
-   "value": 3.22,
+   "value": 3.18,
    "label": "防御轮动 (XLU−XLY, 20日)",
    "unit": "pp",
    "note": "正值 = 资金在往防御资产躲。"
@@ -9148,7 +9148,7 @@
    {
     "id": "spx_ma200",
     "label": "标普距 200 日均线",
-    "value": -1.56,
+    "value": -1.57,
     "unit": "%",
     "date": "2026-12-08",
     "score": 0.0,
@@ -9169,13 +9169,13 @@
  },
  "alerts": [
   {
-   "level": "high",
+   "level": "info",
    "code": "VIX_CALM",
    "message": "VIX 回到 21.75（≤25.0）",
    "action": "强制抛售阶段结束的预先约定信号 → 黄金可以开始建仓（需连续 3 日确认）。"
   },
   {
-   "level": "high",
+   "level": "info",
    "code": "POLICY_STALE",
    "message": "政策与人为分项已 17 天未复核（上次 2026-11-21）",
    "action": "这一项是主观判断，过期就失效。复核后把新分数和理由写回 config.json。"
