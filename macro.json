@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T18:00:12-05:00",
+ "generated": "2026-12-09T14:07:28-05:00",
  "config_created": "2026-11-21",
  "errors": [],
  "series": {
@@ -10,17 +10,17 @@
    "group": "credit",
    "key": true,
    "dir": "up_is_stress",
-   "value": 3.63,
-   "date": "2026-12-07",
-   "n": 784,
-   "pctile_full": 95.4,
-   "pctile_1y": 98.1,
-   "z_1y": 2.6,
+   "value": 3.6,
+   "date": "2026-12-08",
+   "n": 785,
+   "pctile_full": 94.9,
+   "pctile_1y": 97.3,
+   "z_1y": 2.45,
    "min_1y": 2.6,
    "max_1y": 3.77,
-   "chg_1": 0.08,
-   "chg_5": 0.03,
-   "chg_20": 0.29,
+   "chg_1": -0.03,
+   "chg_5": 0.09,
+   "chg_20": 0.3,
    "hist_min": 2.59,
    "hist_max": 4.61,
    "spark": [
@@ -809,8 +809,8 @@
      3.48
     ],
     [
-     "2026-12-07",
-     3.63
+     "2026-12-08",
+     3.6
     ]
    ]
   },
@@ -821,17 +821,17 @@
    "group": "credit",
    "key": false,
    "dir": "up_is_stress",
-   "value": 13.64,
-   "date": "2026-12-07",
-   "n": 784,
-   "pctile_full": 99.1,
-   "pctile_1y": 97.3,
-   "z_1y": 2.21,
+   "value": 13.59,
+   "date": "2026-12-08",
+   "n": 785,
+   "pctile_full": 98.9,
+   "pctile_1y": 96.6,
+   "z_1y": 2.15,
    "min_1y": 8.38,
    "max_1y": 14.17,
-   "chg_1": 0.06,
-   "chg_5": -0.07,
-   "chg_20": 0.53,
+   "chg_1": -0.05,
+   "chg_5": 0.06,
+   "chg_20": 0.28,
    "hist_min": 6.9,
    "hist_max": 14.17,
    "spark": [
@@ -1620,8 +1620,8 @@
      13.46
     ],
     [
-     "2026-12-07",
-     13.64
+     "2026-12-08",
+     13.59
     ]
    ]
   },
@@ -1632,15 +1632,15 @@
    "group": "credit",
    "key": true,
    "dir": "up_is_stress",
-   "value": 0.96,
-   "date": "2026-12-07",
-   "n": 783,
-   "pctile_full": 84.3,
-   "pctile_1y": 97.7,
-   "z_1y": 2.4,
+   "value": 0.95,
+   "date": "2026-12-08",
+   "n": 784,
+   "pctile_full": 80.9,
+   "pctile_1y": 96.9,
+   "z_1y": 2.21,
    "min_1y": 0.73,
    "max_1y": 0.99,
-   "chg_1": 0.02,
+   "chg_1": -0.01,
    "chg_5": 0.0,
    "chg_20": 0.05,
    "hist_min": 0.73,
@@ -2431,8 +2431,8 @@
      0.93
     ],
     [
-     "2026-12-07",
-     0.96
+     "2026-12-08",
+     0.95
     ]
    ]
   },
@@ -2443,15 +2443,15 @@
    "group": "credit",
    "key": false,
    "dir": "up_is_stress",
-   "value": 1.21,
-   "date": "2026-12-07",
-   "n": 784,
-   "pctile_full": 86.0,
-   "pctile_1y": 98.1,
-   "z_1y": 2.58,
+   "value": 1.2,
+   "date": "2026-12-08",
+   "n": 785,
+   "pctile_full": 85.0,
+   "pctile_1y": 97.3,
+   "z_1y": 2.41,
    "min_1y": 0.92,
    "max_1y": 1.24,
-   "chg_1": 0.03,
+   "chg_1": -0.01,
    "chg_5": 0.0,
    "chg_20": 0.08,
    "hist_min": 0.92,
@@ -2479,10 +2479,6 @@
    "hist_min": 162000.0,
    "hist_max": 6137000.0,
    "spark": [
-    [
-     "2023-12-09",
-     203000.0
-    ],
     [
      "2023-12-16",
      209000.0
@@ -3126,10 +3122,6 @@
    "hist_min": 179000.0,
    "hist_max": 5288250.0,
    "spark": [
-    [
-     "2023-12-09",
-     211000.0
-    ],
     [
      "2023-12-16",
      210000.0
@@ -3781,19 +3773,19 @@
    "group": "stress",
    "key": true,
    "dir": "up_is_stress",
-   "value": -0.407,
-   "date": "2026-11-27",
-   "n": 2917,
-   "pctile_full": 48.4,
+   "value": -0.422,
+   "date": "2026-12-04",
+   "n": 2918,
+   "pctile_full": 47.1,
    "pctile_1y": 100.0,
-   "z_1y": 2.69,
+   "z_1y": 2.19,
    "min_1y": -0.568,
-   "max_1y": -0.407,
-   "chg_1": 0.013,
-   "chg_5": 0.059,
-   "chg_20": 0.113,
+   "max_1y": -0.422,
+   "chg_1": 0.001,
+   "chg_5": 0.028,
+   "chg_20": 0.104,
    "hist_min": -1.096,
-   "hist_max": 5.229,
+   "hist_max": 5.23,
    "spark": null
   },
   "STLFSI4": {
@@ -3803,19 +3795,19 @@
    "group": "stress",
    "key": true,
    "dir": "up_is_stress",
-   "value": -0.143,
-   "date": "2026-11-27",
-   "n": 1718,
-   "pctile_full": 56.2,
-   "pctile_1y": 98.0,
-   "z_1y": 2.32,
-   "min_1y": -0.947,
+   "value": -0.4519,
+   "date": "2026-12-04",
+   "n": 1719,
+   "pctile_full": 30.9,
+   "pctile_1y": 80.8,
+   "z_1y": 0.8,
+   "min_1y": -0.9466,
    "max_1y": -0.0694,
-   "chg_1": -0.0736,
-   "chg_5": 0.4402,
-   "chg_20": 0.7386,
-   "hist_min": -1.126,
-   "hist_max": 9.682,
+   "chg_1": -0.31,
+   "chg_5": 0.0687,
+   "chg_20": 0.2461,
+   "hist_min": -1.1264,
+   "hist_max": 9.6827,
    "spark": null
   },
   "DGS30": {
@@ -3830,7 +3822,7 @@
    "n": 12447,
    "pctile_full": 49.5,
    "pctile_1y": 88.4,
-   "z_1y": 1.25,
+   "z_1y": 1.24,
    "min_1y": 4.64,
    "max_1y": 5.67,
    "chg_1": 0.0,
@@ -5380,7 +5372,7 @@
    "n": 12625,
    "pctile_full": 52.5,
    "pctile_1y": 92.4,
-   "z_1y": 1.56,
+   "z_1y": 1.55,
    "min_1y": 3.38,
    "max_1y": 4.92,
    "chg_1": 0.0,
@@ -5402,7 +5394,7 @@
    "n": 12626,
    "pctile_full": 24.5,
    "pctile_1y": 0.4,
-   "z_1y": -2.1,
+   "z_1y": -2.09,
    "min_1y": 0.18,
    "max_1y": 0.74,
    "chg_1": -0.04,
@@ -6198,7 +6190,7 @@
    "date": "2026-12-08",
    "n": 5987,
    "pctile_full": 29.1,
-   "pctile_1y": 17.9,
+   "pctile_1y": 18.0,
    "z_1y": -1.21,
    "min_1y": 2.05,
    "max_1y": 2.36,
@@ -6221,7 +6213,7 @@
    "n": 5986,
    "pctile_full": 99.5,
    "pctile_1y": 94.8,
-   "z_1y": 1.82,
+   "z_1y": 1.81,
    "min_1y": 1.72,
    "max_1y": 2.95,
    "chg_1": -0.01,
@@ -6992,16 +6984,16 @@
    "key": false,
    "dir": "neutral",
    "value": 3.91,
-   "date": "2026-12-07",
-   "n": 2167,
+   "date": "2026-12-08",
+   "n": 2168,
    "pctile_full": 64.8,
-   "pctile_1y": 90.8,
-   "z_1y": 1.7,
+   "pctile_1y": 91.2,
+   "z_1y": 1.71,
    "min_1y": 3.5,
    "max_1y": 4.03,
    "chg_1": 0.0,
-   "chg_5": -0.12,
-   "chg_20": -0.01,
+   "chg_5": -0.11,
+   "chg_20": 0.02,
    "hist_min": 0.01,
    "hist_max": 5.4,
    "spark": null
@@ -7018,7 +7010,7 @@
    "n": 1960,
    "pctile_full": 46.4,
    "pctile_1y": 100.0,
-   "z_1y": 1.79,
+   "z_1y": 1.8,
    "min_1y": 3.65,
    "max_1y": 3.9,
    "chg_1": 0.0,
@@ -7039,7 +7031,7 @@
    "date": "2026-12-08",
    "n": 3383,
    "pctile_full": 10.3,
-   "pctile_1y": 31.6,
+   "pctile_1y": 31.7,
    "z_1y": -0.3,
    "min_1y": 0.03,
    "max_1y": 105.993,
@@ -7076,13 +7068,13 @@
  "quotes": {
   "^VIX": {
    "symbol": "^VIX",
-   "price": 21.83,
-   "pct_1d": -6.15,
-   "pct_5d": 13.34,
-   "pct_20d": 12.18,
+   "price": 21.47,
+   "pct_1d": -1.65,
+   "pct_5d": 16.81,
+   "pct_20d": 22.76,
    "high_6mo": 35.88999938964844,
-   "drawdown_6mo": 39.18,
-   "ma20": 23.47,
+   "drawdown_6mo": 40.18,
+   "ma20": 23.67,
    "above_ma20": false,
    "high_52w": 40.03,
    "low_52w": 13.38,
@@ -7093,13 +7085,13 @@
   },
   "^MOVE": {
    "symbol": "^MOVE",
-   "price": 93.5121,
-   "pct_1d": -0.78,
-   "pct_5d": 3.27,
-   "pct_20d": 0.8,
+   "price": 90.6607,
+   "pct_1d": -3.05,
+   "pct_5d": 1.38,
+   "pct_20d": 5.44,
    "high_6mo": 113.5999984741211,
-   "drawdown_6mo": 17.68,
-   "ma20": 95.86,
+   "drawdown_6mo": 20.19,
+   "ma20": 96.09,
    "above_ma20": false,
    "high_52w": 115.02,
    "low_52w": 55.77,
@@ -7110,13 +7102,13 @@
   },
   "^GSPC": {
    "symbol": "^GSPC",
-   "price": 7257.08,
-   "pct_1d": 0.48,
-   "pct_5d": -1.99,
-   "pct_20d": -3.88,
+   "price": 7205.94,
+   "pct_1d": -0.7,
+   "pct_5d": -2.64,
+   "pct_20d": -4.19,
    "high_6mo": 7818.93017578125,
-   "drawdown_6mo": 7.19,
-   "ma20": 7335.64,
+   "drawdown_6mo": 7.84,
+   "ma20": 7319.89,
    "above_ma20": false,
    "high_52w": 7844.52,
    "low_52w": 6316.91,
@@ -7384,13 +7376,13 @@
   },
   "^NDX": {
    "symbol": "^NDX",
-   "price": 26691.377,
-   "pct_1d": 0.9,
-   "pct_5d": -3.02,
-   "pct_20d": -4.36,
+   "price": 26609.172,
+   "pct_1d": -0.31,
+   "pct_5d": -2.77,
+   "pct_20d": -4.08,
    "high_6mo": 31224.470703125,
-   "drawdown_6mo": 14.52,
-   "ma20": 27027.57,
+   "drawdown_6mo": 14.78,
+   "ma20": 26970.99,
    "above_ma20": false,
    "high_52w": 31361.37,
    "low_52w": 22841.42,
@@ -7401,13 +7393,13 @@
   },
   "^RUT": {
    "symbol": "^RUT",
-   "price": 2716.4946,
-   "pct_1d": -0.32,
-   "pct_5d": -1.79,
-   "pct_20d": -4.38,
+   "price": 2726.1316,
+   "pct_1d": 0.35,
+   "pct_5d": -1.98,
+   "pct_20d": -3.38,
    "high_6mo": 3068.419921875,
-   "drawdown_6mo": 11.47,
-   "ma20": 2737.7,
+   "drawdown_6mo": 11.16,
+   "ma20": 2732.94,
    "above_ma20": false,
    "high_52w": 3069.71,
    "low_52w": 2404.99,
@@ -7418,13 +7410,13 @@
   },
   "GLD": {
    "symbol": "GLD",
-   "price": 344.61,
-   "pct_1d": -0.51,
-   "pct_5d": 4.23,
-   "pct_20d": -9.2,
+   "price": 342.37,
+   "pct_1d": -0.65,
+   "pct_5d": 2.08,
+   "pct_20d": -7.31,
    "high_6mo": 428.07000732421875,
-   "drawdown_6mo": 19.5,
-   "ma20": 342.44,
+   "drawdown_6mo": 20.02,
+   "ma20": 341.09,
    "above_ma20": true,
    "high_52w": 509.7,
    "low_52w": 313.96,
@@ -7692,384 +7684,384 @@
   },
   "BTC-USD": {
    "symbol": "BTC-USD",
-   "price": 47515.74,
-   "pct_1d": 0.24,
-   "pct_5d": -9.94,
-   "pct_20d": -24.56,
+   "price": 49704.64,
+   "pct_1d": 5.09,
+   "pct_5d": 9.58,
+   "pct_20d": -19.7,
    "high_6mo": 86602.9140625,
-   "drawdown_6mo": 45.13,
-   "ma20": 56171.33,
+   "drawdown_6mo": 42.61,
+   "ma20": 55550.56,
    "above_ma20": false,
    "high_52w": 97860.6,
    "low_52w": 40863.93,
    "spark": [
     [
-     "2026-06-08",
+     "2026-06-09",
      100.0
     ],
     [
-     "2026-06-10",
-     97.4
+     "2026-06-11",
+     103.11
     ],
     [
-     "2026-06-12",
-     100.72
+     "2026-06-13",
+     104.51
     ],
     [
-     "2026-06-14",
-     104.15
+     "2026-06-15",
+     107.54
     ],
     [
-     "2026-06-16",
-     103.98
+     "2026-06-17",
+     104.5
     ],
     [
-     "2026-06-18",
-     99.69
+     "2026-06-19",
+     103.08
     ],
     [
-     "2026-06-20",
-     101.82
-    ],
-    [
-     "2026-06-22",
-     101.37
-    ],
-    [
-     "2026-06-24",
-     96.68
-    ],
-    [
-     "2026-06-26",
-     95.13
-    ],
-    [
-     "2026-06-28",
-     94.36
-    ],
-    [
-     "2026-06-30",
-     92.82
-    ],
-    [
-     "2026-07-02",
-     97.46
-    ],
-    [
-     "2026-07-04",
-     100.0
-    ],
-    [
-     "2026-07-06",
-     101.43
-    ],
-    [
-     "2026-07-08",
-     98.68
-    ],
-    [
-     "2026-07-10",
-     101.64
-    ],
-    [
-     "2026-07-12",
-     101.06
-    ],
-    [
-     "2026-07-14",
-     102.96
-    ],
-    [
-     "2026-07-16",
-     101.11
-    ],
-    [
-     "2026-07-18",
-     102.7
-    ],
-    [
-     "2026-07-20",
-     103.39
-    ],
-    [
-     "2026-07-22",
-     104.77
-    ],
-    [
-     "2026-07-24",
-     101.6
-    ],
-    [
-     "2026-07-26",
-     103.57
-    ],
-    [
-     "2026-07-28",
-     101.24
-    ],
-    [
-     "2026-07-30",
+     "2026-06-21",
      102.59
     ],
     [
-     "2026-08-01",
-     99.48
+     "2026-06-23",
+     101.66
     ],
     [
-     "2026-08-03",
-     100.59
+     "2026-06-25",
+     96.88
     ],
     [
-     "2026-08-05",
-     102.39
+     "2026-06-27",
+     97.24
     ],
     [
-     "2026-08-07",
-     102.84
+     "2026-06-29",
+     97.56
     ],
     [
-     "2026-08-09",
-     102.78
+     "2026-07-01",
+     97.34
     ],
     [
-     "2026-08-11",
-     100.73
+     "2026-07-03",
+     101.46
     ],
     [
-     "2026-08-13",
-     100.49
+     "2026-07-05",
+     103.09
     ],
     [
-     "2026-08-15",
-     99.89
+     "2026-07-07",
+     102.68
     ],
     [
-     "2026-08-17",
-     102.24
+     "2026-07-09",
+     102.51
     ],
     [
-     "2026-08-19",
-     109.79
+     "2026-07-11",
+     103.5
     ],
     [
-     "2026-08-21",
-     124.16
+     "2026-07-13",
+     100.97
     ],
     [
-     "2026-08-23",
-     123.24
+     "2026-07-15",
+     104.98
     ],
     [
-     "2026-08-25",
-     124.53
+     "2026-07-17",
+     103.66
     ],
     [
-     "2026-08-27",
-     127.21
+     "2026-07-19",
+     104.94
     ],
     [
-     "2026-08-29",
-     124.02
+     "2026-07-21",
+     107.89
     ],
     [
-     "2026-08-31",
-     124.5
+     "2026-07-23",
+     105.52
     ],
     [
-     "2026-09-02",
-     122.52
+     "2026-07-25",
+     104.33
     ],
     [
-     "2026-09-04",
-     126.28
+     "2026-07-27",
+     103.38
     ],
     [
-     "2026-09-06",
-     127.36
+     "2026-07-29",
+     103.67
     ],
     [
-     "2026-09-08",
-     124.33
+     "2026-07-31",
+     101.9
     ],
     [
-     "2026-09-10",
-     121.36
+     "2026-08-02",
+     102.98
     ],
     [
-     "2026-09-12",
-     122.48
+     "2026-08-04",
+     103.91
     ],
     [
-     "2026-09-14",
-     123.89
+     "2026-08-06",
+     104.25
     ],
     [
-     "2026-09-16",
-     120.7
+     "2026-08-08",
+     105.29
     ],
     [
-     "2026-09-18",
-     128.23
+     "2026-08-10",
+     103.68
     ],
     [
-     "2026-09-20",
-     128.61
+     "2026-08-12",
+     102.85
     ],
     [
-     "2026-09-22",
-     136.58
+     "2026-08-14",
+     102.16
     ],
     [
-     "2026-09-24",
-     133.74
+     "2026-08-16",
+     101.91
     ],
     [
-     "2026-09-26",
-     133.79
+     "2026-08-18",
+     104.93
     ],
     [
-     "2026-09-28",
-     132.35
+     "2026-08-20",
+     118.48
     ],
     [
-     "2026-09-30",
-     132.43
+     "2026-08-22",
+     125.05
     ],
     [
-     "2026-10-02",
-     133.93
+     "2026-08-24",
+     128.1
     ],
     [
-     "2026-10-04",
-     137.07
+     "2026-08-26",
+     128.2
     ],
     [
-     "2026-10-06",
-     135.61
+     "2026-08-28",
+     126.26
     ],
     [
-     "2026-10-08",
-     129.46
+     "2026-08-30",
+     125.99
     ],
     [
-     "2026-10-10",
-     131.42
+     "2026-09-01",
+     125.57
     ],
     [
-     "2026-10-12",
-     129.6
+     "2026-09-03",
+     131.84
     ],
     [
-     "2026-10-14",
-     129.28
+     "2026-09-05",
+     129.49
     ],
     [
-     "2026-10-16",
-     129.18
+     "2026-09-07",
+     128.34
     ],
     [
-     "2026-10-18",
-     130.0
+     "2026-09-09",
+     126.95
     ],
     [
-     "2026-10-20",
-     131.46
+     "2026-09-11",
+     125.19
     ],
     [
-     "2026-10-22",
-     128.88
+     "2026-09-13",
+     124.65
     ],
     [
-     "2026-10-24",
-     128.06
+     "2026-09-15",
+     122.66
     ],
     [
-     "2026-10-26",
-     126.81
+     "2026-09-17",
+     123.94
     ],
     [
-     "2026-10-28",
-     128.81
+     "2026-09-19",
+     131.78
     ],
     [
-     "2026-10-30",
-     122.36
+     "2026-09-21",
+     140.49
     ],
     [
-     "2026-11-01",
-     124.03
+     "2026-09-23",
+     136.89
     ],
     [
-     "2026-11-03",
-     122.59
+     "2026-09-25",
+     136.32
     ],
     [
-     "2026-11-05",
-     120.37
+     "2026-09-27",
+     137.01
     ],
     [
-     "2026-11-07",
-     120.06
+     "2026-09-29",
+     135.65
     ],
     [
-     "2026-11-09",
-     119.23
+     "2026-10-01",
+     137.65
     ],
     [
-     "2026-11-11",
-     117.24
+     "2026-10-03",
+     137.51
     ],
     [
-     "2026-11-13",
-     108.18
+     "2026-10-05",
+     139.17
     ],
     [
-     "2026-11-15",
-     103.51
+     "2026-10-07",
+     135.09
     ],
     [
-     "2026-11-17",
-     102.86
+     "2026-10-09",
+     133.91
     ],
     [
-     "2026-11-19",
-     98.12
+     "2026-10-11",
+     135.75
     ],
     [
-     "2026-11-21",
-     95.25
+     "2026-10-13",
+     134.8
     ],
     [
-     "2026-11-23",
-     97.02
+     "2026-10-15",
+     133.25
     ],
     [
-     "2026-11-25",
-     95.7
+     "2026-10-17",
+     132.02
     ],
     [
-     "2026-11-27",
-     94.89
+     "2026-10-19",
+     132.78
     ],
     [
-     "2026-11-29",
-     95.04
+     "2026-10-21",
+     136.29
     ],
     [
-     "2026-12-01",
-     94.5
+     "2026-10-23",
+     131.52
     ],
     [
-     "2026-12-03",
-     83.63
+     "2026-10-25",
+     129.82
     ],
     [
-     "2026-12-05",
-     68.19
+     "2026-10-27",
+     131.08
     ],
     [
-     "2026-12-07",
-     75.14
+     "2026-10-29",
+     126.17
+    ],
+    [
+     "2026-10-31",
+     125.62
+    ],
+    [
+     "2026-11-02",
+     124.39
+    ],
+    [
+     "2026-11-04",
+     130.44
+    ],
+    [
+     "2026-11-06",
+     122.88
+    ],
+    [
+     "2026-11-08",
+     120.99
+    ],
+    [
+     "2026-11-10",
+     119.59
+    ],
+    [
+     "2026-11-12",
+     115.73
+    ],
+    [
+     "2026-11-14",
+     104.03
+    ],
+    [
+     "2026-11-16",
+     105.21
+    ],
+    [
+     "2026-11-18",
+     102.18
+    ],
+    [
+     "2026-11-20",
+     95.39
+    ],
+    [
+     "2026-11-22",
+     99.22
+    ],
+    [
+     "2026-11-24",
+     96.92
+    ],
+    [
+     "2026-11-26",
+     98.14
+    ],
+    [
+     "2026-11-28",
+     96.23
+    ],
+    [
+     "2026-11-30",
+     96.58
+    ],
+    [
+     "2026-12-02",
+     95.5
+    ],
+    [
+     "2026-12-04",
+     73.58
+    ],
+    [
+     "2026-12-06",
+     75.29
+    ],
+    [
+     "2026-12-08",
+     76.73
     ]
    ],
    "label": "比特币",
@@ -8078,13 +8070,13 @@
   },
   "HG=F": {
    "symbol": "HG=F",
-   "price": 5.581,
-   "pct_1d": 2.05,
-   "pct_5d": 1.4,
-   "pct_20d": -11.81,
+   "price": 5.6555,
+   "pct_1d": 2.78,
+   "pct_5d": 1.19,
+   "pct_20d": -9.07,
    "high_6mo": 6.803500175476074,
-   "drawdown_6mo": 17.97,
-   "ma20": 5.71,
+   "drawdown_6mo": 16.87,
+   "ma20": 5.67,
    "above_ma20": false,
    "high_52w": 6.83,
    "low_52w": 5.21,
@@ -8095,13 +8087,13 @@
   },
   "CL=F": {
    "symbol": "CL=F",
-   "price": 82.28,
-   "pct_1d": 0.85,
-   "pct_5d": -4.78,
-   "pct_20d": -5.26,
+   "price": 82.39,
+   "pct_1d": 0.12,
+   "pct_5d": -5.29,
+   "pct_20d": -4.24,
    "high_6mo": 105.83000183105469,
-   "drawdown_6mo": 22.25,
-   "ma20": 84.41,
+   "drawdown_6mo": 22.15,
+   "ma20": 84.23,
    "above_ma20": false,
    "high_52w": 119.48,
    "low_52w": 54.98,
@@ -8112,13 +8104,13 @@
   },
   "HYG": {
    "symbol": "HYG",
-   "price": 76.21,
-   "pct_1d": 0.07,
-   "pct_5d": -0.04,
-   "pct_20d": -1.68,
+   "price": 76.195,
+   "pct_1d": -0.02,
+   "pct_5d": -0.18,
+   "pct_20d": -1.28,
    "high_6mo": 80.04000091552734,
-   "drawdown_6mo": 4.79,
-   "ma20": 76.58,
+   "drawdown_6mo": 4.8,
+   "ma20": 76.53,
    "above_ma20": false,
    "high_52w": 81.24,
    "low_52w": 76.12,
@@ -8129,14 +8121,14 @@
   },
   "LQD": {
    "symbol": "LQD",
-   "price": 103.23,
-   "pct_1d": 0.02,
-   "pct_5d": 0.37,
-   "pct_20d": -1.38,
+   "price": 103.415,
+   "pct_1d": 0.18,
+   "pct_5d": 0.49,
+   "pct_20d": -0.45,
    "high_6mo": 109.69999694824219,
-   "drawdown_6mo": 5.9,
-   "ma20": 103.38,
-   "above_ma20": false,
+   "drawdown_6mo": 5.73,
+   "ma20": 103.35,
+   "above_ma20": true,
    "high_52w": 111.93,
    "low_52w": 101.2,
    "spark": null,
@@ -8146,14 +8138,14 @@
   },
   "TLT": {
    "symbol": "TLT",
-   "price": 80.38,
-   "pct_1d": -0.31,
-   "pct_5d": 0.63,
-   "pct_20d": -1.93,
+   "price": 80.835,
+   "pct_1d": 0.57,
+   "pct_5d": 1.3,
+   "pct_20d": -0.06,
    "high_6mo": 87.44999694824219,
-   "drawdown_6mo": 8.08,
-   "ma20": 80.56,
-   "above_ma20": false,
+   "drawdown_6mo": 7.56,
+   "ma20": 80.55,
+   "above_ma20": true,
    "high_52w": 90.86,
    "low_52w": 76.43,
    "spark": [
@@ -8420,13 +8412,13 @@
   },
   "DX-Y.NYB": {
    "symbol": "DX-Y.NYB",
-   "price": 104.737,
-   "pct_1d": 0.09,
-   "pct_5d": 0.02,
-   "pct_20d": 3.04,
+   "price": 104.739,
+   "pct_1d": -0.0,
+   "pct_5d": -0.1,
+   "pct_20d": 2.45,
    "high_6mo": 105.04000091552734,
    "drawdown_6mo": 0.29,
-   "ma20": 103.97,
+   "ma20": 104.1,
    "above_ma20": true,
    "high_52w": 105.31,
    "low_52w": 95.55,
@@ -8437,14 +8429,14 @@
   },
   "USDCAD=X": {
    "symbol": "USDCAD=X",
-   "price": 1.425,
-   "pct_1d": 0.14,
-   "pct_5d": -0.22,
-   "pct_20d": 0.93,
+   "price": 1.4336,
+   "pct_1d": 0.6,
+   "pct_5d": 0.44,
+   "pct_20d": 1.06,
    "high_6mo": 1.4365299940109253,
-   "drawdown_6mo": 0.8,
+   "drawdown_6mo": 0.2,
    "ma20": 1.43,
-   "above_ma20": false,
+   "above_ma20": true,
    "high_52w": 1.4374,
    "low_52w": 1.3484,
    "spark": null,
@@ -8454,13 +8446,13 @@
   },
   "XLU": {
    "symbol": "XLU",
-   "price": 43.72,
-   "pct_1d": -1.0,
-   "pct_5d": -0.39,
-   "pct_20d": -0.16,
+   "price": 43.35,
+   "pct_1d": -0.85,
+   "pct_5d": -2.58,
+   "pct_20d": -0.87,
    "high_6mo": 46.290000915527344,
-   "drawdown_6mo": 5.55,
-   "ma20": 43.76,
+   "drawdown_6mo": 6.35,
+   "ma20": 43.74,
    "above_ma20": false,
    "high_52w": 47.8,
    "low_52w": 39.03,
@@ -8471,13 +8463,13 @@
   },
   "XLY": {
    "symbol": "XLY",
-   "price": 117.19,
-   "pct_1d": -0.12,
-   "pct_5d": -3.48,
-   "pct_20d": -3.16,
+   "price": 116.04,
+   "pct_1d": -0.98,
+   "pct_5d": -4.38,
+   "pct_20d": -4.14,
    "high_6mo": 122.33000183105469,
-   "drawdown_6mo": 4.2,
-   "ma20": 118.78,
+   "drawdown_6mo": 5.14,
+   "ma20": 118.53,
    "above_ma20": false,
    "high_52w": 125.01,
    "low_52w": 105.19,
@@ -8489,110 +8481,110 @@
  },
  "news": [
   {
-   "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - AP News",
-   "published": "Tue, 08 Dec 2026 21:56:00 GMT",
-   "tier": 2,
-   "source": "apnews.com"
-  },
-  {
-   "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure - CNBC",
-   "published": "Tue, 08 Dec 2026 16:09:45 GMT",
-   "tier": 2,
-   "source": "cnbc.com"
-  },
-  {
-   "title": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters",
-   "published": "Tue, 08 Dec 2026 20:54:29 GMT",
-   "tier": 2,
-   "source": "reuters.com"
-  },
-  {
-   "title": "Nvidia Shares Rise as Investors Embrace Extended Trading - WSJ",
-   "published": "Tue, 08 Dec 2026 15:05:41 GMT",
-   "tier": 2,
-   "source": "wsj.com"
-  },
-  {
-   "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China - CNBC",
-   "published": "Tue, 08 Dec 2026 16:28:32 GMT",
+   "title": "Nvidia prioritized growth over governance. Now it's paying the price - CNBC",
+   "published": "Wed, 09 Dec 2026 18:00:35 GMT",
    "tier": 2,
    "source": "cnbc.com"
   },
   {
    "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China - Reuters",
-   "published": "Tue, 08 Dec 2026 22:10:09 GMT",
+   "published": "Wed, 09 Dec 2026 14:45:53 GMT",
    "tier": 2,
    "source": "reuters.com"
   },
   {
-   "title": "Congress scrambles to avoid government shutdown looming days away - CNBC",
-   "published": "Tue, 08 Dec 2026 21:38:30 GMT",
+   "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+   "published": "Wed, 09 Dec 2026 02:55:00 GMT",
    "tier": 2,
    "source": "cnbc.com"
   },
   {
-   "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal - CNBC",
-   "published": "Tue, 08 Dec 2026 21:17:10 GMT",
-   "tier": 2,
-   "source": "cnbc.com"
-  },
-  {
-   "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang - CNBC",
-   "published": "Tue, 08 Dec 2026 11:00:01 GMT",
-   "tier": 2,
-   "source": "cnbc.com"
-  },
-  {
-   "title": "Peterson: Why this could be the last boring Fed meeting - CNBC",
-   "published": "Tue, 08 Dec 2026 10:00:01 GMT",
-   "tier": 2,
-   "source": "cnbc.com"
-  },
-  {
-   "title": "Exclusive | Hegseth Drafts Order to Halt Ukraine Aid, Pull Troops From Europe in Event of Shutdown - WSJ",
-   "published": "Mon, 07 Dec 2026 23:19:00 GMT",
-   "tier": 2,
-   "source": "wsj.com"
-  },
-  {
-   "title": "Nvidia directors mull further delay in filing earnings report, Semafor says - Reuters",
-   "published": "Tue, 08 Dec 2026 11:22:26 GMT",
+   "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds - Reuters",
+   "published": "Wed, 09 Dec 2026 12:20:38 GMT",
    "tier": 2,
    "source": "reuters.com"
   },
   {
-   "title": "Will Warsh Backstop the Market? - WSJ",
-   "published": "Tue, 08 Dec 2026 10:52:00 GMT",
-   "tier": 2,
-   "source": "wsj.com"
-  },
-  {
-   "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran - CNBC",
-   "published": "Tue, 08 Dec 2026 07:53:49 GMT",
+   "title": "Liesman: Fed's Warsh is set to defy Trump on rates…again - CNBC",
+   "published": "Wed, 09 Dec 2026 13:05:01 GMT",
    "tier": 2,
    "source": "cnbc.com"
   },
   {
-   "title": "Megaspeed Ally Worked to Divert Chips to China, DOJ Alleges. Nvidia Stock Falls. - Barron's",
-   "published": "Tue, 08 Dec 2026 21:23:00 GMT",
+   "title": "US House tees up vote to avert shutdown, but Senate pursues a different approach - Reuters",
+   "published": "Wed, 09 Dec 2026 17:09:41 GMT",
+   "tier": 2,
+   "source": "reuters.com"
+  },
+  {
+   "title": "House, Senate tee up dueling proposals to avert government shutdown - CNBC",
+   "published": "Wed, 09 Dec 2026 17:55:15 GMT",
+   "tier": 2,
+   "source": "cnbc.com"
+  },
+  {
+   "title": "Iran orders nationwide shutdown amid flu surge and fuel shortages - CNBC",
+   "published": "Wed, 09 Dec 2026 14:06:17 GMT",
+   "tier": 2,
+   "source": "cnbc.com"
+  },
+  {
+   "title": "Options traders see historic earnings move for this Nvidia-linked giant - CNBC",
+   "published": "Wed, 09 Dec 2026 12:21:29 GMT",
+   "tier": 2,
+   "source": "cnbc.com"
+  },
+  {
+   "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions - CNBC",
+   "published": "Wed, 09 Dec 2026 06:24:15 GMT",
+   "tier": 2,
+   "source": "cnbc.com"
+  },
+  {
+   "title": "Boeing says layoffs will not impact 737 MAX production - Reuters",
+   "published": "Wed, 09 Dec 2026 18:38:53 GMT",
+   "tier": 2,
+   "source": "reuters.com"
+  },
+  {
+   "title": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now - Reuters",
+   "published": "Wed, 09 Dec 2026 11:31:55 GMT",
+   "tier": 2,
+   "source": "reuters.com"
+  },
+  {
+   "title": "Fed poised to unveil rate hike, updated policymakers' projections - Reuters",
+   "published": "Wed, 09 Dec 2026 16:59:44 GMT",
+   "tier": 2,
+   "source": "reuters.com"
+  },
+  {
+   "title": "Nvidia’s 10-Q and Huang Baggage Are ‘Distractions,’ Why the Stock Will Still Double - Barron's",
+   "published": "Wed, 09 Dec 2026 17:45:00 GMT",
    "tier": 3,
    "source": "barrons.com"
   },
   {
-   "title": "Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound - Yahoo Finance",
-   "published": "Tue, 08 Dec 2026 19:45:34 GMT",
+   "title": "Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report - Yahoo Finance",
+   "published": "Wed, 09 Dec 2026 15:02:05 GMT",
    "tier": 3,
    "source": "finance.yahoo.com"
   },
   {
-   "title": "Nvidia’s Delayed 10-Q Threatens Its $200 Billion Buyback Plan and Raises Legal Risks - Barron's",
-   "published": "Tue, 08 Dec 2026 20:35:00 GMT",
+   "title": "Nvidia now has espionage-thriller levels of risk — which is exactly what Wall Street hates most - Yahoo Finance",
+   "published": "Wed, 09 Dec 2026 11:00:00 GMT",
    "tier": 3,
-   "source": "barrons.com"
+   "source": "finance.yahoo.com"
   },
   {
-   "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case - Yahoo Finance",
-   "published": "Tue, 08 Dec 2026 17:45:33 GMT",
+   "title": "Nvidia Stocks Rise 1.25% as Delayed 10-Q Deadline Arrives With Controls Under Review - Yahoo Finance",
+   "published": "Wed, 09 Dec 2026 17:47:22 GMT",
+   "tier": 3,
+   "source": "finance.yahoo.com"
+  },
+  {
+   "title": "Nvidia's legal headache may only be beginning: Expert - Yahoo Finance",
+   "published": "Wed, 09 Dec 2026 10:26:57 GMT",
    "tier": 3,
    "source": "finance.yahoo.com"
   }
@@ -8754,13 +8746,13 @@
  ],
  "derived": {
   "ccc_minus_hy": {
-   "value": 10.01,
+   "value": 9.99,
    "label": "CCC 减 HY 离散度",
    "unit": "%",
    "note": "只有最差借款人在疼时这个数会先走阔。广泛传染时反而收窄。"
   },
   "hy_minus_ig": {
-   "value": 2.67,
+   "value": 2.65,
    "label": "HY 减 IG",
    "unit": "%",
    "note": "信用风险是否从垃圾级向投资级扩散。"
@@ -8778,13 +8770,13 @@
    "note": "名义减通胀预期。>2% 属限制性，压增长。"
   },
   "spx_drawdown": {
-   "value": 7.19,
+   "value": 7.84,
    "label": "标普距半年高点回撤",
    "unit": "%",
    "note": "回撤本身不是信用事件，别混为一谈。"
   },
   "defensive_rotation": {
-   "value": 3.0,
+   "value": 3.27,
    "label": "防御轮动 (XLU−XLY, 20日)",
    "unit": "pp",
    "note": "正值 = 资金在往防御资产躲。"
@@ -8797,7 +8789,7 @@
   "action": "这是估值/仓位事件，不是信用事件。可以建长久期第一档。不要抄股票底，不要碰 CCC/高收益债。",
   "test": "HY OAS 3.5-5.0，CCC 利差走阔，claims4w < 250k，NFCI 仍 < 0",
   "why": [
-   "HY 3.63% 已离开平静区，但 claims 194,000、NFCI -0.407 仍未配合"
+   "HY 3.6% 已离开平静区，但 claims 194,000、NFCI -0.422 仍未配合"
   ],
   "next": {
    "stage": 2,
@@ -8834,9 +8826,9 @@
   "changed_from": null
  },
  "index": {
-  "value": 2.2,
-  "mean": 2.0,
-  "max_hard": 2.52,
+  "value": 2.0,
+  "mean": 1.83,
+  "max_hard": 2.13,
   "band": {
    "from": 2.0,
    "to": 4.0,
@@ -8860,47 +8852,27 @@
      "AI 资本开支与少数几家公司的治理高度绑定：黄仁勋 11/12 辞任、11/23 在「美国政府高层意见」和特朗普通话之后被董事会一致复任，NVDA 单日 +31%。单点人事风险没有消失，只是从「辞任」变成了「谁能让他回来」——这家公司的治理现在明确带政治变量"
     ],
     "updated": "2026-11-21",
-    "age_days": 17,
+    "age_days": 18,
     "stale": true,
     "inputs": []
-   },
-   {
-    "id": "conditions",
-    "label": "金融条件",
-    "weight": 0.15,
-    "score": 2.52,
-    "manual": false,
-    "note": "联储自己用的综合口径。转正之前，任何「流动性枯竭」的说法都没有证据。",
-    "inputs": [
-     {
-      "label": "NFCI",
-      "value": -0.407,
-      "score": 1.2866666666666668
-     },
-     {
-      "label": "STLFSI4",
-      "value": -0.143,
-      "score": 2.5233333333333334
-     }
-    ]
    },
    {
     "id": "credit",
     "label": "信用",
     "weight": 0.3,
-    "score": 2.17,
+    "score": 2.13,
     "manual": false,
     "note": "危机的主干道。取 HY 与 IG 两个评分的较大值——风险爬进投资级比垃圾级走阔更严重。",
     "inputs": [
      {
       "label": "HY OAS",
-      "value": 3.63,
-      "score": 2.1733333333333333
+      "value": 3.6,
+      "score": 2.1333333333333333
      },
      {
       "label": "IG OAS",
-      "value": 0.96,
-      "score": 1.5999999999999996
+      "value": 0.95,
+      "score": 1.4999999999999993
      }
     ]
    },
@@ -8908,19 +8880,39 @@
     "id": "market",
     "label": "市场应激",
     "weight": 0.15,
-    "score": 1.95,
+    "score": 1.85,
     "manual": false,
     "note": "反应最快、噪音也最大。单独高位只说明在去杠杆，不说明有危机。",
     "inputs": [
      {
       "label": "VIX",
-      "value": 21.83,
-      "score": 1.9514285714285708
+      "value": 21.47,
+      "score": 1.8485714285714283
      },
      {
       "label": "标普回撤",
-      "value": 7.19,
-      "score": 0.8760000000000001
+      "value": 7.84,
+      "score": 1.136
+     }
+    ]
+   },
+   {
+    "id": "conditions",
+    "label": "金融条件",
+    "weight": 0.15,
+    "score": 1.57,
+    "manual": false,
+    "note": "联储自己用的综合口径。转正之前，任何「流动性枯竭」的说法都没有证据。",
+    "inputs": [
+     {
+      "label": "NFCI",
+      "value": -0.422,
+      "score": 1.1866666666666668
+     },
+     {
+      "label": "STLFSI4",
+      "value": -0.4519,
+      "score": 1.5660000000000003
      }
     ]
    },
@@ -8956,7 +8948,7 @@
    }
   ],
   "driver": "信用",
-  "formula": "0.6×加权平均(2.0) + 0.4×硬数据最大分项(2.52)",
+  "formula": "0.6×加权平均(1.83) + 0.4×硬数据最大分项(2.13)",
   "bands": [
    {
     "from": 0.0,
@@ -9123,7 +9115,7 @@
    "test": "VIX <= 25 连续 3 个交易日",
    "note": "黄金这轮跌是追保强制抛售，不是逻辑破了。但强制抛售会持续到最后一个杠杆账户被清完 - 等去杠杆停了再进，不猜底。",
    "armed": true,
-   "vix": 21.83
+   "vix": 21.47
   }
  },
  "euphoria": {
@@ -9160,18 +9152,18 @@
    {
     "id": "spx_ma200",
     "label": "标普距 200 日均线",
-    "value": -1.54,
+    "value": -2.25,
     "unit": "%",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "score": 0.0,
     "note": "价格跑得比趋势线远多少。>10% 是历史上追高最密集的区域。"
    },
    {
     "id": "spec_rel",
     "label": "投机胃口 (ARKK−SPY, 60日)",
-    "value": -11.4,
+    "value": -9.4,
     "unit": "pp",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "score": 0.0,
     "note": "无盈利成长股跑赢大盘的幅度。散户追热门时这个差值先放大。"
    }
@@ -9181,15 +9173,15 @@
  },
  "alerts": [
   {
-   "level": "info",
+   "level": "high",
    "code": "VIX_CALM",
-   "message": "VIX 回到 21.83（≤25.0）",
+   "message": "VIX 回到 21.47（≤25.0）",
    "action": "强制抛售阶段结束的预先约定信号 → 黄金可以开始建仓（需连续 3 日确认）。"
   },
   {
-   "level": "info",
+   "level": "high",
    "code": "POLICY_STALE",
-   "message": "政策与人为分项已 17 天未复核（上次 2026-11-21）",
+   "message": "政策与人为分项已 18 天未复核（上次 2026-11-21）",
    "action": "这一项是主观判断，过期就失效。复核后把新分数和理由写回 config.json。"
   }
  ],
@@ -9361,6 +9353,18 @@
    "dgs30": 5.37,
    "vix": 21.83,
    "spx_dd": 7.19
+  },
+  {
+   "date": "2026-12-09",
+   "stage": 1,
+   "index": 2.0,
+   "hy": 3.6,
+   "ig": 0.95,
+   "claims4w": 194000.0,
+   "nfci": -0.422,
+   "dgs30": 5.37,
+   "vix": 21.47,
+   "spx_dd": 7.84
   }
  ],
  "scenario": {
@@ -9463,7 +9467,7 @@
     "baseline": "危机指数 3.4/10。压力 100% 集中在 CCC（13.61%）与波动率（VIX 35.9），信用 2.03、就业 0.39、金融条件 −0.478 全部正常。",
     "impact": "这是后面所有对照的基准线。",
     "branches": [],
-    "days_away": -17,
+    "days_away": -18,
     "status": "past"
    },
    {
@@ -9492,7 +9496,7 @@
       "path": "B"
      }
     ],
-    "days_away": -4,
+    "days_away": -5,
     "status": "past",
     "probe_value": 194000.0,
     "probe_date": "2026-11-28"
@@ -9548,10 +9552,14 @@
       "path": "C"
      }
     ],
-    "days_away": 1,
-    "status": "future",
+    "days_away": 0,
+    "status": "today",
     "probe_value": 5.37,
-    "probe_date": "2026-12-07"
+    "probe_date": "2026-12-07",
+    "resolved": {
+     "value": 5.37,
+     "text": "符合预期 → 无动作，继续等"
+    }
    },
    {
     "id": "cpi-oct",
@@ -9599,7 +9607,7 @@
       "path": "B"
      }
     ],
-    "days_away": 2,
+    "days_away": 1,
     "status": "future",
     "probe_value": 2.13,
     "probe_date": "2026-12-08"
@@ -9619,7 +9627,7 @@
      "label": "10 年实际利率"
     },
     "branches": [],
-    "days_away": 15,
+    "days_away": 14,
     "status": "future",
     "probe_value": 2.89,
     "probe_date": "2026-12-07"
@@ -9650,7 +9658,7 @@
       "path": "A"
      }
     ],
-    "days_away": 33,
+    "days_away": 32,
     "status": "future"
    },
    {
@@ -9668,7 +9676,7 @@
      "label": "30 年美债收益率"
     },
     "branches": [],
-    "days_away": 50,
+    "days_away": 49,
     "status": "future",
     "probe_value": 5.37,
     "probe_date": "2026-12-07"
@@ -9704,10 +9712,10 @@
       "path": "D"
      }
     ],
-    "days_away": 51,
+    "days_away": 50,
     "status": "future",
-    "probe_value": 10.01,
-    "probe_date": "2026-12-08"
+    "probe_value": 9.99,
+    "probe_date": "2026-12-09"
    },
    {
     "id": "fomc-mar",
@@ -9724,7 +9732,7 @@
      "label": "30 年美债收益率"
     },
     "branches": [],
-    "days_away": 99,
+    "days_away": 98,
     "status": "future",
     "probe_value": 5.37,
     "probe_date": "2026-12-07"
@@ -9764,10 +9772,10 @@
      ]
     },
     "branches": [],
-    "days_away": 143,
+    "days_away": 142,
     "status": "future",
-    "probe_value": 3.63,
-    "probe_date": "2026-12-07"
+    "probe_value": 3.6,
+    "probe_date": "2026-12-08"
    },
    {
     "id": "labor-break",
@@ -9804,7 +9812,7 @@
      ]
     },
     "branches": [],
-    "days_away": 204,
+    "days_away": 203,
     "status": "future",
     "probe_value": 194000.0,
     "probe_date": "2026-11-28"
@@ -9824,7 +9832,7 @@
      "label": "30 年美债收益率"
     },
     "branches": [],
-    "days_away": 281,
+    "days_away": 280,
     "status": "future",
     "probe_value": 5.37,
     "probe_date": "2026-12-07"
@@ -9893,11 +9901,15 @@
    [
     "2026-12-08",
     2.2
+   ],
+   [
+    "2026-12-09",
+    2.0
    ]
   ],
-  "baseline_now": 3.4,
-  "drift": -1.2,
-  "generated_for": "2026-12-08"
+  "baseline_now": 3.6,
+  "drift": -1.6,
+  "generated_for": "2026-12-09"
  },
  "forecast": {
   "created": "2026-11-22",
@@ -9913,6 +9925,19 @@
    "overdue": 0
   },
   "anchors": [
+   {
+    "on": "2026-12-09",
+    "domain": "政治",
+    "what": "众院12/9以压倒性跨党派票数通过短期CR,拨款延至2027年3月19日,仅退伍军人事务与军事建设部门获全年拨款,未见350亿美元国防追加项或伊朗战争权限制条款,法案已送参院,联邦资金12/11午夜到期",
+    "changed": "F01(短期CR非全年,偏向hit)/F17(未见国防追加项,偏向hit)/F22(未见伊朗授权条款,偏向hit)方向均加强;但参院尚未通过,F30仍悬而未决",
+    "feeds": [
+     "F01",
+     "F17",
+     "F22",
+     "F30"
+    ],
+    "added": "2026-12-09"
+   },
    {
     "on": "2026-12-08",
     "domain": "政治",
@@ -10083,17 +10108,6 @@
      "F22"
     ],
     "added": "2026-12-06"
-   },
-   {
-    "on": "2026-12-04",
-    "domain": "政治",
-    "what": "国会试图把12月11日拨款截止日作为筹码来约束对伊朗的战争权限，外交关系委员会及华盛顿时报均报道停摆谈判与暂停对伊军事行动挂钩",
-    "changed": "F01 F17的拨款结果现与伊朗战争政策强关联，可能出现拨款案附带战争权限限制条款，提高谈判复杂度和僵局风险",
-    "feeds": [
-     "F01",
-     "F17"
-    ],
-    "added": "2026-12-06"
    }
   ],
   "open": [
@@ -10107,7 +10121,7 @@
     "why": "定价 95%+，Warsh 公开说通胀方向不对。这条是校准用的「容易题」。",
     "watch": "14:00 声明。",
     "status": "open",
-    "days_left": 1,
+    "days_left": 0,
     "overdue": false
    },
    {
@@ -10120,7 +10134,7 @@
     "why": "6 月时 18 人里 9 人已看 2026 加息；通胀高于目标 65 个月。",
     "watch": "SEP 表格。",
     "status": "open",
-    "days_left": 1,
+    "days_left": 0,
     "overdue": false
    },
    {
@@ -10133,7 +10147,7 @@
     "why": "模拟来源：MiroFish 领导人博弈。Warsh 目标函数是建立独立于白宫的鹰派定位，被攻击反而更强硬；特朗普对自己提名的人加息会归因对手。模拟给 65%，升级为实质换人或修法低于 15%。我原判未单列此项。",
     "watch": "特朗普社媒；白宫记者会；联储声明",
     "status": "open",
-    "days_left": 4,
+    "days_left": 3,
     "overdue": false
    },
    {
@@ -10146,7 +10160,7 @@
     "why": "跛脚鸭共和党没动力在交权前打一场停摆仗；民主党也想把战场留到 1 月。",
     "watch": "12/8 当周众院日程；若出现「全年拨款包」则本条偏向 miss（结果更好）。",
     "status": "open",
-    "days_left": 5,
+    "days_left": 4,
     "overdue": false
    },
    {
@@ -10159,7 +10173,7 @@
     "why": "多名共和党参议员已公开警告该追加项会拖累CR谈判；跛脚鸭多数党更可能选择干净的短期CR以避免停摆，把追加项留给后续单独的协调案。",
     "watch": "国会记录/最终拨款法案文本；追加项以任何形式（哪怕打折）写入最终文本都判miss。",
     "status": "open",
-    "days_left": 5,
+    "days_left": 4,
     "overdue": false
    },
    {
@@ -10172,7 +10186,7 @@
     "why": "民主党正把CR谈判当作限制对伊战争的杠杆,但历史上此类战争权条款很少真正写入最终拨款文本,多半被谈掉或留作单独决议",
     "watch": "",
     "status": "open",
-    "days_left": 5,
+    "days_left": 4,
     "overdue": false
    },
    {
@@ -10185,7 +10199,7 @@
     "why": "部分民主党人已提出将限制伊朗战争拨款作为停摆谈判条件之一,但这类资金限制条款能否写入最终文本仍不确定",
     "watch": "",
     "status": "open",
-    "days_left": 5,
+    "days_left": 4,
     "overdue": false
    },
    {
@@ -10198,7 +10212,7 @@
     "why": "11/21 报道「下令后 2-4 天可发起」+ 特朗普公开说伊朗不要协议；中期败选后他转向外交舞台。",
     "watch": "Brent 单日 +8% 是最快的确认。",
     "status": "open",
-    "days_left": 7,
+    "days_left": 6,
     "overdue": false
    },
    {
@@ -10211,7 +10225,7 @@
     "why": "目前霍尔木兹海峡已有油轮起火报道,但尚未看到主要航运或保险机构正式宣布暂停/改道,升级到这一步需要更明确的持续性威胁",
     "watch": "",
     "status": "open",
-    "days_left": 12,
+    "days_left": 11,
     "overdue": false
    },
    {
@@ -10224,7 +10238,7 @@
     "why": "G20迈阿密峰会12/14召开，中方对华24%关税休战1/10到期，双边会晤与否是贸易谈判走向的早期信号",
     "watch": "",
     "status": "open",
-    "days_left": 13,
+    "days_left": 12,
     "overdue": false
    },
    {
@@ -10237,7 +10251,7 @@
     "why": "伊方四项条件（解封锁、撤制裁、停打击、黎巴嫩全面停火）与美方立场相距太远。",
     "watch": "白宫或德黑兰的签署仪式。",
     "status": "open",
-    "days_left": 23,
+    "days_left": 22,
     "overdue": false
    },
    {
@@ -10250,7 +10264,7 @@
     "why": "现在 197,750，全史 2% 分位；从收紧到裁员历史上要 12-18 个月。",
     "watch": "每周四 08:30 ICSA。",
     "status": "open",
-    "days_left": 23,
+    "days_left": 22,
     "overdue": false
    },
    {
@@ -10263,7 +10277,7 @@
     "why": "现在约 $80；即使 F05 发生，4 月以来市场对「有限打击」已脱敏。",
     "watch": "与 F05 联动：F05 hit 而本条仍 hit = 市场已不把伊朗当通胀变量。",
     "status": "open",
-    "days_left": 23,
+    "days_left": 22,
     "overdue": false
    },
    {
@@ -10276,7 +10290,7 @@
     "why": "「AI 裁员恐惧」在民调里持续；年底是企业做 2027 预算的窗口。",
     "watch": "layoffs.fyi + 8-K。",
     "status": "open",
-    "days_left": 23,
+    "days_left": 22,
     "overdue": false
    },
    {
@@ -10289,7 +10303,7 @@
     "why": "现价 $88.91，上市第二天 -20%；SpaceX 先例是 33 天内跌破发行价。但 ANT 自由流通盘结构不同。",
     "watch": "ant-watch 的 BELOW_IPO 规则会自动触发。",
     "status": "open",
-    "days_left": 23,
+    "days_left": 22,
     "overdue": false
    },
    {
@@ -10302,7 +10316,7 @@
     "why": "信用 2.03、就业 0.39、NFCI 为负；只有波动率一项高。一个月内信用不会从 3.5 走到 5。",
     "watch": "本页顶部的指数。这条是对我自己阶梯的校准。",
     "status": "open",
-    "days_left": 23,
+    "days_left": 22,
     "overdue": false
    },
    {
@@ -10315,7 +10329,7 @@
     "why": "模拟来源：MiroFish。习近平和普京都在等特朗普更急，深圳 APEC 无协议后特朗普最可能路径是先高调威胁再临时延长（60%），真恢复 25%，实质迷你协议 15%。分歧：模拟隐含 24% 关税不恢复概率约 75%，高于我 F07 的 55%。",
     "watch": "USTR 公告；特朗普社媒；商务部回应",
     "status": "open",
-    "days_left": 33,
+    "days_left": 32,
     "overdue": false
    },
    {
@@ -10328,7 +10342,7 @@
     "why": "深圳无协议但也无翻脸，双方都没有在 1 月升级的动机；但「无宣布」本身是下调理由，所以只给 55%。",
     "watch": "12 月下旬商务部公告。",
     "status": "open",
-    "days_left": 34,
+    "days_left": 33,
     "overdue": false
    },
    {
@@ -10341,7 +10355,7 @@
     "why": "40/41 公投是对 AI 产业的直接打击，行政令是特朗普在失去国会后唯一的工具。",
     "watch": "白宫 EO 列表；能源部/内政部联合声明。",
     "status": "open",
-    "days_left": 38,
+    "days_left": 37,
     "overdue": false
    },
    {
@@ -10354,7 +10368,7 @@
     "why": "CFR和华盛顿时报本周报道国会正试图用12/11拨款截止日作为筹码约束对伊战争，但目前仅为谈判立场，尚未有正式决议或法案文本",
     "watch": "国会战争权力决议草案；拨款法案文本；参众两院投票记录",
     "status": "open",
-    "days_left": 38,
+    "days_left": 37,
     "overdue": false
    },
    {
@@ -10367,7 +10381,7 @@
     "why": "本周安纳多卢通讯社报道内塔尼亚胡推动对伊朗发起新打击，而特朗普表态倾向战略耐心，双方立场出现分歧，但尚未发生以色列单方面行动",
     "watch": "以色列国防部声明；白宫对以色列行动的公开反应；内塔尼亚胡公开讲话",
     "status": "open",
-    "days_left": 38,
+    "days_left": 37,
     "overdue": false
    },
    {
@@ -10380,7 +10394,7 @@
     "why": "特朗普已在FOMC会前公开要求巨大降息并抨击加息决定,若12/9真的加息,按其过往模式升级到人事层面攻击的可能性不低",
     "watch": "",
     "status": "open",
-    "days_left": 38,
+    "days_left": 37,
     "overdue": false
    },
    {
@@ -10393,7 +10407,7 @@
     "why": "Eisenkot在12月初宣称已组成可能取代内塔尼亚胡的政府,但以色列议会投票和联合政府组建常有变数",
     "watch": "",
     "status": "open",
-    "days_left": 38,
+    "days_left": 37,
     "overdue": false
    },
    {
@@ -10406,7 +10420,7 @@
     "why": "特朗普披露噤声期通话施压Warsh后,联储其他理事是否会打破惯例公开表态是一个悬而未决的新问题",
     "watch": "",
     "status": "open",
-    "days_left": 38,
+    "days_left": 37,
     "overdue": false
    },
    {
@@ -10419,7 +10433,7 @@
     "why": "中期选举后公开承诺的「前 100 小时」清单里有这条。",
     "watch": "法案编号出现即判 hit。",
     "status": "open",
-    "days_left": 40,
+    "days_left": 39,
     "overdue": false
    },
    {
@@ -10432,7 +10446,7 @@
     "why": "11/22特朗普公开说谈判若持续失败,新年后会打；但他此前多次放话又推迟，且该窗口与F05(12/15前)部分重叠，不宜给太高概率。",
     "watch": "与F05判定标准一致：Brent单日+8%，或白宫/国防部正式确认军事行动。",
     "status": "open",
-    "days_left": 40,
+    "days_left": 39,
     "overdue": false
    },
    {
@@ -10445,7 +10459,7 @@
     "why": "模拟来源：MiroFish。Warsh 的鹰派定位是历史定位级目标函数，特朗普攻击构成负反馈反而强化鹰派；模拟认为 1 月 FOMC 是趋势确认点而不是逆转点。分歧：模拟认为 30Y 1/31 前冲 5.75% 概率 65%，我 F16 只给 40%，这是模拟与我最大的分歧，F16 不改，留作对照。",
     "watch": "FOMC 声明；Warsh 记者会；2 年期收益率",
     "status": "open",
-    "days_left": 51,
+    "days_left": 50,
     "overdue": false
    },
    {
@@ -10458,7 +10472,7 @@
     "why": "Amazon 俄亥俄 $170 亿已存疑；40/41 公投结果会在 Q4 董事会上变成决定。",
     "watch": "财报电话会 + 地方媒体。这条直接喂路线 A。",
     "status": "open",
-    "days_left": 54,
+    "days_left": 53,
     "overdue": false
    },
    {
@@ -10471,7 +10485,7 @@
     "why": "鹰派点阵图 + 缩表讨论往上推；但增长担忧往下拉。接近抛硬币。",
     "watch": "DGS30。",
     "status": "open",
-    "days_left": 54,
+    "days_left": 53,
     "overdue": false
    },
    {
@@ -10484,7 +10498,7 @@
     "why": "模拟来源：MiroFish。11/23 施压 Nvidia 董事会复任黄仁勋得手，给特朗普建立了公开施压企业有效的行为模板；但云厂商砍资本开支是 5% 以上长端利率下的信用约束决策，施压难改结果。模拟 50%。与 F12 互补：F12 看砍不砍，S03 看白宫是否介入。",
     "watch": "特朗普社媒；云厂商财报电话会；1/15 数据中心行政令",
     "status": "open",
-    "days_left": 54,
+    "days_left": 53,
     "overdue": false
    },
    {
@@ -10497,7 +10511,7 @@
     "why": "模拟来源：MiroFish。模拟把阶段 1 到阶段 2 的开关定义为赎回门控或 BDC 下调估值，而不是违约率；CCC 利差已在三年高位。模拟未给数值，我按方向定 40%。分歧：这与 F15（危机指数 12/31 前不上穿 4.0，70%）有张力，若 S04 发生 F15 大概率失守。",
     "watch": "BDC 季报与 8-K；Blue Owl/Ares/Blackstone 赎回公告；HY/CCC 利差",
     "status": "open",
-    "days_left": 54,
+    "days_left": 53,
     "overdue": false
    },
    {
@@ -10510,7 +10524,7 @@
     "why": "本周霍尔木兹海峡已出现多艘油轮被水雷/袭击事件，冲突烈度上升，但尚无任何一方做出正式关闭或禁航声明；基线概率设定为中低",
     "watch": "霍尔木兹海峡航运保险费率；美国海军声明；伊朗官方声明",
     "status": "open",
-    "days_left": 54,
+    "days_left": 53,
     "overdue": false
    },
    {
@@ -10523,7 +10537,7 @@
     "why": "内塔尼亚胡因未获美方支持暂缓对伊打击，埃森科特公开挑战并与特朗普通话，以色列国内政局不稳升高",
     "watch": "",
     "status": "open",
-    "days_left": 54,
+    "days_left": 53,
     "overdue": false
    },
    {
@@ -10536,7 +10550,7 @@
     "why": "特朗普自曝噤声期通话施压降息，打破联储沟通惯例，国会监督反应为可证伪的后续观察点",
     "watch": "",
     "status": "open",
-    "days_left": 54,
+    "days_left": 53,
     "overdue": false
    },
    {
@@ -10549,7 +10563,7 @@
     "why": "模拟来源：MiroFish。民主党既定工具是收回关税授权，首张传票针对伊朗只有约 30%。与 F03（针对特朗普家族企业）不重复：F03 看对象，S05 看主题。",
     "watch": "众院监督委员会公告；众院外交/筹款委员会",
     "status": "open",
-    "days_left": 55,
+    "days_left": 54,
     "overdue": false
    },
    {
@@ -10562,7 +10576,7 @@
     "why": "Garcia 已点名三项目标；新多数党惯例是开局快打。",
     "watch": "任何正式 subpoena 公告。",
     "status": "open",
-    "days_left": 56,
+    "days_left": 55,
     "overdue": false
    },
    {
@@ -10575,7 +10589,7 @@
     "why": "Warsh 的工作组建议年初上会；但主动卖长债会撞上房贷利率，政治阻力大。",
     "watch": "1/27 和 3/17 声明中的 balance sheet 段落。这条若 hit，长久期论点要重新定价。",
     "status": "open",
-    "days_left": 99,
+    "days_left": 98,
     "overdue": false
    }
   ],
