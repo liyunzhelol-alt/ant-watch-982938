@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:06:38-05:00",
+ "generated": "2026-12-09T16:06:56-05:00",
  "config_created": "2026-11-21",
  "errors": [],
  "series": {
@@ -7068,12 +7068,12 @@
  "quotes": {
   "^VIX": {
    "symbol": "^VIX",
-   "price": 21.22,
-   "pct_1d": -2.79,
-   "pct_5d": 15.45,
-   "pct_20d": 21.33,
+   "price": 21.15,
+   "pct_1d": -3.11,
+   "pct_5d": 15.07,
+   "pct_20d": 20.93,
    "high_6mo": 35.88999938964844,
-   "drawdown_6mo": 40.87,
+   "drawdown_6mo": 41.07,
    "ma20": 23.66,
    "above_ma20": false,
    "high_52w": 40.03,
@@ -7393,13 +7393,13 @@
   },
   "^RUT": {
    "symbol": "^RUT",
-   "price": 2726.3545,
-   "pct_1d": 0.36,
-   "pct_5d": -1.97,
-   "pct_20d": -3.37,
+   "price": 2726.103,
+   "pct_1d": 0.35,
+   "pct_5d": -1.98,
+   "pct_20d": -3.38,
    "high_6mo": 3068.419921875,
-   "drawdown_6mo": 11.15,
-   "ma20": 2732.95,
+   "drawdown_6mo": 11.16,
+   "ma20": 2732.94,
    "above_ma20": false,
    "high_52w": 3069.71,
    "low_52w": 2404.99,
@@ -7684,13 +7684,13 @@
   },
   "BTC-USD": {
    "symbol": "BTC-USD",
-   "price": 50148.53,
-   "pct_1d": 6.03,
-   "pct_5d": 10.56,
-   "pct_20d": -18.99,
+   "price": 50184.6,
+   "pct_1d": 6.1,
+   "pct_5d": 10.64,
+   "pct_20d": -18.93,
    "high_6mo": 86602.9140625,
-   "drawdown_6mo": 42.09,
-   "ma20": 55572.76,
+   "drawdown_6mo": 42.05,
+   "ma20": 55574.56,
    "above_ma20": false,
    "high_52w": 97860.6,
    "low_52w": 40863.93,
@@ -8070,12 +8070,12 @@
   },
   "HG=F": {
    "symbol": "HG=F",
-   "price": 5.68,
-   "pct_1d": 3.23,
-   "pct_5d": 1.63,
-   "pct_20d": -8.67,
+   "price": 5.678,
+   "pct_1d": 3.19,
+   "pct_5d": 1.59,
+   "pct_20d": -8.71,
    "high_6mo": 6.803500175476074,
-   "drawdown_6mo": 16.51,
+   "drawdown_6mo": 16.54,
    "ma20": 5.68,
    "above_ma20": true,
    "high_52w": 6.83,
@@ -8087,12 +8087,12 @@
   },
   "CL=F": {
    "symbol": "CL=F",
-   "price": 82.08,
-   "pct_1d": -0.26,
-   "pct_5d": -5.64,
-   "pct_20d": -4.6,
+   "price": 82.07,
+   "pct_1d": -0.27,
+   "pct_5d": -5.66,
+   "pct_20d": -4.61,
    "high_6mo": 105.83000183105469,
-   "drawdown_6mo": 22.44,
+   "drawdown_6mo": 22.45,
    "ma20": 84.21,
    "above_ma20": false,
    "high_52w": 119.48,
@@ -8412,12 +8412,12 @@
   },
   "DX-Y.NYB": {
    "symbol": "DX-Y.NYB",
-   "price": 104.606,
+   "price": 104.603,
    "pct_1d": -0.13,
-   "pct_5d": -0.22,
+   "pct_5d": -0.23,
    "pct_20d": 2.32,
    "high_6mo": 105.04000091552734,
-   "drawdown_6mo": 0.41,
+   "drawdown_6mo": 0.42,
    "ma20": 104.09,
    "above_ma20": true,
    "high_52w": 105.31,
@@ -8429,12 +8429,12 @@
   },
   "USDCAD=X": {
    "symbol": "USDCAD=X",
-   "price": 1.4298,
-   "pct_1d": 0.33,
-   "pct_5d": 0.17,
-   "pct_20d": 0.79,
+   "price": 1.4295,
+   "pct_1d": 0.31,
+   "pct_5d": 0.15,
+   "pct_20d": 0.77,
    "high_6mo": 1.4365299940109253,
-   "drawdown_6mo": 0.47,
+   "drawdown_6mo": 0.49,
    "ma20": 1.43,
    "above_ma20": true,
    "high_52w": 1.4374,
@@ -8880,14 +8880,14 @@
     "id": "market",
     "label": "市场应激",
     "weight": 0.15,
-    "score": 1.78,
+    "score": 1.76,
     "manual": false,
     "note": "反应最快、噪音也最大。单独高位只说明在去杠杆，不说明有危机。",
     "inputs": [
      {
       "label": "VIX",
-      "value": 21.22,
-      "score": 1.777142857142857
+      "value": 21.15,
+      "score": 1.7571428571428567
      },
      {
       "label": "标普回撤",
@@ -9115,7 +9115,7 @@
    "test": "VIX <= 25 连续 3 个交易日",
    "note": "黄金这轮跌是追保强制抛售，不是逻辑破了。但强制抛售会持续到最后一个杠杆账户被清完 - 等去杠杆停了再进，不猜底。",
    "armed": true,
-   "vix": 21.22
+   "vix": 21.15
   }
  },
  "euphoria": {
@@ -9175,7 +9175,7 @@
   {
    "level": "info",
    "code": "VIX_CALM",
-   "message": "VIX 回到 21.22（≤25.0）",
+   "message": "VIX 回到 21.15（≤25.0）",
    "action": "强制抛售阶段结束的预先约定信号 → 黄金可以开始建仓（需连续 3 日确认）。"
   },
   {
@@ -9363,7 +9363,7 @@
    "claims4w": 194000.0,
    "nfci": -0.422,
    "dgs30": 5.37,
-   "vix": 21.22,
+   "vix": 21.15,
    "spx_dd": 7.17
   }
  ],
