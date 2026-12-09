@@ -1,7 +1,9 @@
 {
- "generated": "2026-12-09T18:00:30-05:00",
+ "generated": "2026-12-09T18:02:03-05:00",
  "config_created": "2026-11-21",
- "errors": [],
+ "errors": [
+  "news: HTTPError HTTP Error 429: Too Many Requests"
+ ],
  "series": {
   "BAMLH0A0HYM2": {
    "id": "BAMLH0A0HYM2",
@@ -7684,13 +7686,13 @@
   },
   "BTC-USD": {
    "symbol": "BTC-USD",
-   "price": 50359.69,
-   "pct_1d": 6.47,
-   "pct_5d": 11.03,
-   "pct_20d": -18.65,
+   "price": 50336.09,
+   "pct_1d": 6.42,
+   "pct_5d": 10.97,
+   "pct_20d": -18.68,
    "high_6mo": 86602.9140625,
-   "drawdown_6mo": 41.85,
-   "ma20": 55583.31,
+   "drawdown_6mo": 41.88,
+   "ma20": 55582.13,
    "above_ma20": false,
    "high_52w": 97860.6,
    "low_52w": 40863.93,
@@ -8412,7 +8414,7 @@
   },
   "DX-Y.NYB": {
    "symbol": "DX-Y.NYB",
-   "price": 104.58,
+   "price": 104.579,
    "pct_1d": -0.15,
    "pct_5d": -0.25,
    "pct_20d": 2.3,
@@ -8429,12 +8431,12 @@
   },
   "USDCAD=X": {
    "symbol": "USDCAD=X",
-   "price": 1.4287,
-   "pct_1d": 0.25,
-   "pct_5d": 0.1,
-   "pct_20d": 0.71,
+   "price": 1.4291,
+   "pct_1d": 0.28,
+   "pct_5d": 0.13,
+   "pct_20d": 0.74,
    "high_6mo": 1.4365299940109253,
-   "drawdown_6mo": 0.55,
+   "drawdown_6mo": 0.52,
    "ma20": 1.43,
    "above_ma20": true,
    "high_52w": 1.4374,
@@ -8479,116 +8481,7 @@
    "key": false
   }
  },
- "news": [
-  {
-   "title": "Major U.S. Stock Indexes Fall; Fed’s Warsh Defends Rate Increase - WSJ",
-   "published": "Wed, 09 Dec 2026 20:26:00 GMT",
-   "tier": 2,
-   "source": "wsj.com"
-  },
-  {
-   "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
-   "published": "Wed, 09 Dec 2026 02:55:00 GMT",
-   "tier": 2,
-   "source": "cnbc.com"
-  },
-  {
-   "title": "Nvidia files delayed quarterly report as governance, China chip scrutiny mounts - Reuters",
-   "published": "Wed, 09 Dec 2026 22:13:54 GMT",
-   "tier": 2,
-   "source": "reuters.com"
-  },
-  {
-   "title": "Nvidia prioritized growth over governance. Now it's paying the price - CNBC",
-   "published": "Wed, 09 Dec 2026 18:00:35 GMT",
-   "tier": 2,
-   "source": "cnbc.com"
-  },
-  {
-   "title": "Nvidia Files Its Delayed Quarterly Financial Report - WSJ",
-   "published": "Wed, 09 Dec 2026 22:01:00 GMT",
-   "tier": 2,
-   "source": "wsj.com"
-  },
-  {
-   "title": "Nvidia says most data posted by hacking group came from third-party supplier - Reuters",
-   "published": "Wed, 09 Dec 2026 21:36:39 GMT",
-   "tier": 2,
-   "source": "reuters.com"
-  },
-  {
-   "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again - CNBC",
-   "published": "Wed, 09 Dec 2026 13:05:01 GMT",
-   "tier": 2,
-   "source": "cnbc.com"
-  },
-  {
-   "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others - CNBC",
-   "published": "Wed, 09 Dec 2026 21:42:59 GMT",
-   "tier": 2,
-   "source": "cnbc.com"
-  },
-  {
-   "title": "House advances government shutdown patch, as Senate mulls dueling proposal - CNBC",
-   "published": "Wed, 09 Dec 2026 17:55:15 GMT",
-   "tier": 2,
-   "source": "cnbc.com"
-  },
-  {
-   "title": "Nvidia Files Latest Quarterly Report Before Final SEC Deadline - Bloomberg",
-   "published": "Wed, 09 Dec 2026 21:44:32 GMT",
-   "tier": 2,
-   "source": "bloomberg.com"
-  },
-  {
-   "title": "US House votes to avert shutdown as Senate struggles to align on strategy - Reuters",
-   "published": "Wed, 09 Dec 2026 20:24:27 GMT",
-   "tier": 2,
-   "source": "reuters.com"
-  },
-  {
-   "title": "Nvidia 10Q: Not restating Q3 earnings - CNBC",
-   "published": "Wed, 09 Dec 2026 22:34:43 GMT",
-   "tier": 2,
-   "source": "cnbc.com"
-  },
-  {
-   "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds - Reuters",
-   "published": "Wed, 09 Dec 2026 12:20:38 GMT",
-   "tier": 2,
-   "source": "reuters.com"
-  },
-  {
-   "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference - CNBC",
-   "published": "Wed, 09 Dec 2026 21:42:42 GMT",
-   "tier": 2,
-   "source": "cnbc.com"
-  },
-  {
-   "title": "Options traders see historic earnings move for this Nvidia-linked giant - CNBC",
-   "published": "Wed, 09 Dec 2026 12:21:29 GMT",
-   "tier": 2,
-   "source": "cnbc.com"
-  },
-  {
-   "title": "Iran orders nationwide shutdown amid flu surge and fuel shortages - CNBC",
-   "published": "Wed, 09 Dec 2026 14:06:17 GMT",
-   "tier": 2,
-   "source": "cnbc.com"
-  },
-  {
-   "title": "Fed raises rates by quarter percentage point, sees multiple hikes next year - Reuters",
-   "published": "Wed, 09 Dec 2026 21:34:05 GMT",
-   "tier": 2,
-   "source": "reuters.com"
-  },
-  {
-   "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1 - Yahoo Finance",
-   "published": "Wed, 09 Dec 2026 22:05:05 GMT",
-   "tier": 3,
-   "source": "finance.yahoo.com"
-  }
- ],
+ "news": [],
  "charts": [
   {
    "id": "credit",
