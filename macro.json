@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T18:00:14-05:00",
+ "generated": "2026-12-11T18:08:50-05:00",
  "config_created": "2026-11-21",
  "errors": [],
  "series": {
@@ -7700,13 +7700,13 @@
   },
   "BTC-USD": {
    "symbol": "BTC-USD",
-   "price": 46767.91,
-   "pct_1d": -0.23,
-   "pct_5d": 0.77,
-   "pct_20d": -22.18,
+   "price": 46781.52,
+   "pct_1d": -0.2,
+   "pct_5d": 0.8,
+   "pct_20d": -22.15,
    "high_6mo": 86602.9140625,
-   "drawdown_6mo": 46.0,
-   "ma20": 54323.91,
+   "drawdown_6mo": 45.98,
+   "ma20": 54324.59,
    "above_ma20": false,
    "high_52w": 97860.6,
    "low_52w": 40863.93,
@@ -8545,22 +8545,16 @@
    "source": "cnbc.com"
   },
   {
-   "title": "US Senate tees up vote to avert shutdown, but daylight saving time dispute threatens delay - Reuters",
-   "published": "Fri, 11 Dec 2026 21:06:46 GMT",
+   "title": "Nvidia trades chip sales for rentals, taking on risks of aging hardware - Reuters",
+   "published": "Fri, 11 Dec 2026 20:31:41 GMT",
    "tier": 2,
    "source": "reuters.com"
   },
   {
-   "title": "Nvidia’s Hugging Face Deal Is Looking Increasingly Awkward - Bloomberg",
-   "published": "Fri, 11 Dec 2026 10:00:03 GMT",
+   "title": "US Senate tees up vote to avert shutdown, but daylight saving time dispute threatens delay - Reuters",
+   "published": "Fri, 11 Dec 2026 21:06:46 GMT",
    "tier": 2,
-   "source": "bloomberg.com"
-  },
-  {
-   "title": "Fairlead Strategies Katie Stockton on the potential for Nvidia stock rebound before year end - CNBC",
-   "published": "Fri, 11 Dec 2026 18:48:58 GMT",
-   "tier": 2,
-   "source": "cnbc.com"
+   "source": "reuters.com"
   },
   {
    "title": "The Morning Risk Report: Nvidia Reworks Overseas Business After Scandal - WSJ",
@@ -8569,10 +8563,16 @@
    "source": "wsj.com"
   },
   {
-   "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes - CNBC",
-   "published": "Fri, 11 Dec 2026 16:11:23 GMT",
+   "title": "Fairlead Strategies Katie Stockton on the potential for Nvidia stock rebound before year end - CNBC",
+   "published": "Fri, 11 Dec 2026 18:48:58 GMT",
    "tier": 2,
    "source": "cnbc.com"
+  },
+  {
+   "title": "US House backs resolution seeking to end Iran war - Reuters",
+   "published": "Fri, 11 Dec 2026 07:54:59 GMT",
+   "tier": 2,
+   "source": "reuters.com"
   },
   {
    "title": "Nvidia stock pops as chip sector attempts to rebound - Yahoo Finance",
@@ -9189,13 +9189,13 @@
  },
  "alerts": [
   {
-   "level": "high",
+   "level": "info",
    "code": "VIX_CALM",
    "message": "VIX 回到 23.25（≤25.0）",
    "action": "强制抛售阶段结束的预先约定信号 → 黄金可以开始建仓（需连续 3 日确认）。"
   },
   {
-   "level": "high",
+   "level": "info",
    "code": "POLICY_STALE",
    "message": "政策与人为分项已 20 天未复核（上次 2026-11-21）",
    "action": "这一项是主观判断，过期就失效。复核后把新分数和理由写回 config.json。"
@@ -9978,6 +9978,29 @@
   },
   "anchors": [
    {
+    "on": "2026-12-11",
+    "domain": "地缘",
+    "what": "特朗普称普京同意乌克兰假日停火:12/31-1/2和1/6-1/8两段停火,并交换3404名战俘(Reuters等一级信源12/11报道)",
+    "changed": "首次出现俄乌冲突实质性缓和信号,缓解市场风险溢价,对危机指数市场分项(F15,危机指数12/31前不上穿4.0)构成边际利好;现有已追踪地缘预测仅覆盖伊朗/以色列/也门,无直接命中条目",
+    "feeds": [
+     "F15"
+    ],
+    "added": "2026-12-11"
+   },
+   {
+    "on": "2026-12-11",
+    "domain": "政治",
+    "what": "参院12/11以85-14程序性投票推进众院版精简短期CR(资金延至明年3月),该版本未包含限制对伊朗军事行动的战争权力条款,也未纳入特朗普要求的3500亿美元国防追加拨款;原定午夜停摆期限前完成(Reuters等一级信源12/11报道)",
+    "changed": "F01(短期CR不停摆超3天)方向大幅加强偏向hit;F22(最终CR不含伊朗战争权力授权条款)方向加强偏向hit;F17(最终文本不含3500亿美元国防追加项)方向加强偏向hit;F30(不含限制伊朗军事资金条款)方向加强偏向hit",
+    "feeds": [
+     "F01",
+     "F17",
+     "F22",
+     "F30"
+    ],
+    "added": "2026-12-11"
+   },
+   {
     "on": "2026-12-10",
     "domain": "市场",
     "what": "美股12/10暴跌,道指跌超1000点,纳指跌3.03%,为AI融资担忧(不止Nscale一例,蔓延至整个AI板块)叠加通胀数据偏热强化联储鹰派加息路径预期所致",
@@ -10129,35 +10152,6 @@
      "F08",
      "F08b",
      "S01"
-    ],
-    "added": "2026-12-06"
-   },
-   {
-    "on": "2026-12-06",
-    "domain": "联储",
-    "what": "FOMC将于12/8-9开会,市场普遍预期加息25bp且路透报道2027年还有两次加息,Waller暗示或需50bp;特朗普周日公开要求巨大降息并抨击联储加息决定",
-    "changed": "强化了F08命中概率与S01特朗普抨击联储的发生概率,支持新增F24",
-    "feeds": [
-     "F08",
-     "F08b",
-     "S01",
-     "S06",
-     "F24"
-    ],
-    "added": "2026-12-06"
-   },
-   {
-    "on": "2026-12-06",
-    "domain": "地缘",
-    "what": "IRGC称霍尔木兹海峡附近5艘油轮起火,利雅得一座写字楼被击中,伊朗局势仍动荡,但特朗普保持战略耐心未下令新一轮大规模打击",
-    "changed": "提高了霍尔木兹海峡航运中断风险和F05/F18/F19/F21相关不确定性,支持新增F23",
-    "feeds": [
-     "F05",
-     "F06",
-     "F18",
-     "F19",
-     "F21",
-     "F23"
     ],
     "added": "2026-12-06"
    }
