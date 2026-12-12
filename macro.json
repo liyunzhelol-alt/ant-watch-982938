@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T16:08:00-05:00",
+ "generated": "2026-12-12T18:07:35-05:00",
  "config_created": "2026-11-21",
  "errors": [],
  "series": {
@@ -7700,13 +7700,13 @@
   },
   "BTC-USD": {
    "symbol": "BTC-USD",
-   "price": 47841.13,
-   "pct_1d": 1.94,
-   "pct_5d": 0.92,
-   "pct_20d": -21.78,
+   "price": 47897.32,
+   "pct_1d": 2.06,
+   "pct_5d": 1.04,
+   "pct_20d": -21.69,
    "high_6mo": 86602.9140625,
-   "drawdown_6mo": 44.76,
-   "ma20": 53666.0,
+   "drawdown_6mo": 44.69,
+   "ma20": 53668.81,
    "above_ma20": false,
    "high_52w": 97860.6,
    "low_52w": 40863.93,
@@ -8509,6 +8509,18 @@
    "source": "reuters.com"
   },
   {
+   "title": "Trump signs funding bill to avoid government shutdown - CNBC",
+   "published": "Sat, 12 Dec 2026 22:01:53 GMT",
+   "tier": 2,
+   "source": "cnbc.com"
+  },
+  {
+   "title": "Trump signs bill to avert government shutdown - Reuters",
+   "published": "Sat, 12 Dec 2026 18:57:26 GMT",
+   "tier": 2,
+   "source": "reuters.com"
+  },
+  {
    "title": "Trump Bets Blockade Will Make Iran Buckle But Allies Skeptical - Bloomberg",
    "published": "Sat, 12 Dec 2026 15:20:36 GMT",
    "tier": 2,
@@ -8521,28 +8533,22 @@
    "source": "cnbc.com"
   },
   {
-   "title": "Nvidia trades chip sales for rentals, taking on risks of aging hardware - Reuters",
-   "published": "Sat, 12 Dec 2026 12:33:20 GMT",
-   "tier": 2,
-   "source": "reuters.com"
-  },
-  {
    "title": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link - WSJ",
    "published": "Sat, 12 Dec 2026 04:39:00 GMT",
    "tier": 2,
    "source": "wsj.com"
   },
   {
+   "title": "Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March - AP News",
+   "published": "Sat, 12 Dec 2026 20:21:00 GMT",
+   "tier": 2,
+   "source": "apnews.com"
+  },
+  {
    "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens - CNBC",
    "published": "Fri, 11 Dec 2026 22:28:16 GMT",
    "tier": 2,
    "source": "cnbc.com"
-  },
-  {
-   "title": "Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March - AP News",
-   "published": "Sat, 12 Dec 2026 17:59:00 GMT",
-   "tier": 2,
-   "source": "apnews.com"
   },
   {
    "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says - CNBC",
@@ -8555,12 +8561,6 @@
    "published": "Fri, 11 Dec 2026 16:11:23 GMT",
    "tier": 2,
    "source": "cnbc.com"
-  },
-  {
-   "title": "Senate Passes Bill to Avert Shutdown, Delaying Fight on Iran War - Bloomberg",
-   "published": "Sat, 12 Dec 2026 01:58:00 GMT",
-   "tier": 2,
-   "source": "bloomberg.com"
   },
   {
    "title": "Capitol Hill Now Has Trump Administration in Its Sights Over Nvidia - WSJ",
@@ -9996,6 +9996,19 @@
    {
     "on": "2026-12-12",
     "domain": "政治",
+    "what": "特朗普12/12签署短期拨款法案(CR),避免政府停摆;为国会/军事建设/退伍军人事务提供2027财年全年度资金,其余联邦机构资金延至2027年3月19日;法案未包含参院民主党Duckworth提出的终止对伊朗军事行动拨款修正案(被共和党挡下),也未包含特朗普要求的350亿美元国防预算追加项、国防授权延期或出口管制强化措施",
+    "changed": "F17倾向hit(不含350亿美元国防追加项);F22倾向hit(不含伊朗行动国会授权条款);F30倾向miss(限制对伊资金的修正案被挡下未入法);政府停摆风险延至3/19前解除,危机指数'政策'分项短期降温",
+    "feeds": [
+     "F17",
+     "F20",
+     "F22",
+     "F30"
+    ],
+    "added": "2026-12-12"
+   },
+   {
+    "on": "2026-12-12",
+    "domain": "政治",
     "what": "特朗普签署临时拨款法案（CR），避免政府停摆，下一个拨款截止日推迟到2027年3月",
     "changed": "F01（12/11拨款到期后短期CR通过、停摆不超3天）走向hit；危机指数「政策与人为」分项风险边际下降",
     "feeds": [
@@ -10155,18 +10168,6 @@
      "S01",
      "F24",
      "F26"
-    ],
-    "added": "2026-12-06"
-   },
-   {
-    "on": "2026-12-06",
-    "domain": "政治",
-    "what": "国会就12/11拨款法案的大小方案(broad vs narrow)仍未敲定，规模与形式成为谈判中悬而未决的变量",
-    "changed": "停摆/CR结果的不确定性维持高位，最终文本范围仍是wildcard，影响F01/F17/F22的判定路径",
-    "feeds": [
-     "F01",
-     "F17",
-     "F22"
     ],
     "added": "2026-12-06"
    }
