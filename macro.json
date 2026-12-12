@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T08:06:47-05:00",
+ "generated": "2026-12-12T08:07:40-05:00",
  "config_created": "2026-11-21",
  "errors": [],
  "series": {
@@ -7700,13 +7700,13 @@
   },
   "BTC-USD": {
    "symbol": "BTC-USD",
-   "price": 47752.01,
-   "pct_1d": 1.75,
-   "pct_5d": 0.74,
-   "pct_20d": -21.93,
+   "price": 47758.33,
+   "pct_1d": 1.76,
+   "pct_5d": 0.75,
+   "pct_20d": -21.91,
    "high_6mo": 86602.9140625,
-   "drawdown_6mo": 44.86,
-   "ma20": 53661.54,
+   "drawdown_6mo": 44.85,
+   "ma20": 53661.86,
    "above_ma20": false,
    "high_52w": 97860.6,
    "low_52w": 40863.93,
@@ -9189,13 +9189,13 @@
  },
  "alerts": [
   {
-   "level": "high",
+   "level": "info",
    "code": "VIX_CALM",
    "message": "VIX 回到 23.25（≤25.0）",
    "action": "强制抛售阶段结束的预先约定信号 → 黄金可以开始建仓（需连续 3 日确认）。"
   },
   {
-   "level": "high",
+   "level": "info",
    "code": "POLICY_STALE",
    "message": "政策与人为分项已 21 天未复核（上次 2026-11-21）",
    "action": "这一项是主观判断，过期就失效。复核后把新分数和理由写回 config.json。"
