@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T10:58:28-05:00",
+ "generated": "2026-12-15T10:59:22-05:00",
  "config_created": "2026-11-21",
  "errors": [],
  "series": {
@@ -7064,12 +7064,12 @@
  "quotes": {
   "^VIX": {
    "symbol": "^VIX",
-   "price": 24.99,
-   "pct_1d": 1.54,
-   "pct_5d": 14.48,
-   "pct_20d": -1.85,
+   "price": 25.09,
+   "pct_1d": 1.95,
+   "pct_5d": 14.93,
+   "pct_20d": -1.45,
    "high_6mo": 35.88999938964844,
-   "drawdown_6mo": 30.37,
+   "drawdown_6mo": 30.09,
    "ma20": 24.27,
    "above_ma20": true,
    "high_52w": 40.03,
@@ -7098,13 +7098,13 @@
   },
   "^GSPC": {
    "symbol": "^GSPC",
-   "price": 6947.17,
-   "pct_1d": -0.54,
-   "pct_5d": -4.27,
-   "pct_20d": -6.33,
+   "price": 6946.21,
+   "pct_1d": -0.55,
+   "pct_5d": -4.28,
+   "pct_20d": -6.34,
    "high_6mo": 7818.93017578125,
-   "drawdown_6mo": 11.15,
-   "ma20": 7215.22,
+   "drawdown_6mo": 11.16,
+   "ma20": 7215.17,
    "above_ma20": false,
    "high_52w": 7844.52,
    "low_52w": 6316.91,
@@ -7372,13 +7372,13 @@
   },
   "^NDX": {
    "symbol": "^NDX",
-   "price": 25935.797,
-   "pct_1d": -0.06,
-   "pct_5d": -2.83,
+   "price": 25934.63,
+   "pct_1d": -0.07,
+   "pct_5d": -2.84,
    "pct_20d": -4.64,
    "high_6mo": 31224.470703125,
    "drawdown_6mo": 16.94,
-   "ma20": 26601.96,
+   "ma20": 26601.9,
    "above_ma20": false,
    "high_52w": 31361.37,
    "low_52w": 22841.42,
@@ -7389,7 +7389,7 @@
   },
   "^RUT": {
    "symbol": "^RUT",
-   "price": 2610.5547,
+   "price": 2610.5286,
    "pct_1d": -0.38,
    "pct_5d": -3.9,
    "pct_20d": -4.83,
@@ -7406,13 +7406,13 @@
   },
   "GLD": {
    "symbol": "GLD",
-   "price": 338.97,
-   "pct_1d": 1.08,
-   "pct_5d": -1.64,
-   "pct_20d": -3.96,
+   "price": 338.69,
+   "pct_1d": 0.99,
+   "pct_5d": -1.72,
+   "pct_20d": -4.03,
    "high_6mo": 428.07000732421875,
-   "drawdown_6mo": 20.81,
-   "ma20": 337.85,
+   "drawdown_6mo": 20.88,
+   "ma20": 337.83,
    "above_ma20": true,
    "high_52w": 509.7,
    "low_52w": 313.96,
@@ -7680,13 +7680,13 @@
   },
   "BTC-USD": {
    "symbol": "BTC-USD",
-   "price": 45074.06,
-   "pct_1d": -1.36,
-   "pct_5d": -3.85,
-   "pct_20d": -25.35,
+   "price": 45000.34,
+   "pct_1d": -1.52,
+   "pct_5d": -4.0,
+   "pct_20d": -25.47,
    "high_6mo": 86602.9140625,
-   "drawdown_6mo": 47.95,
-   "ma20": 51505.02,
+   "drawdown_6mo": 48.04,
+   "ma20": 51501.33,
    "above_ma20": false,
    "high_52w": 97860.6,
    "low_52w": 40863.93,
@@ -8066,12 +8066,12 @@
   },
   "HG=F": {
    "symbol": "HG=F",
-   "price": 5.3145,
-   "pct_1d": 1.52,
-   "pct_5d": -3.42,
-   "pct_20d": -11.39,
+   "price": 5.3175,
+   "pct_1d": 1.58,
+   "pct_5d": -3.36,
+   "pct_20d": -11.34,
    "high_6mo": 6.803500175476074,
-   "drawdown_6mo": 21.89,
+   "drawdown_6mo": 21.84,
    "ma20": 5.51,
    "above_ma20": false,
    "high_52w": 6.83,
@@ -8083,12 +8083,12 @@
   },
   "CL=F": {
    "symbol": "CL=F",
-   "price": 76.17,
-   "pct_1d": -1.74,
-   "pct_5d": -7.44,
-   "pct_20d": -11.14,
+   "price": 76.21,
+   "pct_1d": -1.69,
+   "pct_5d": -7.39,
+   "pct_20d": -11.09,
    "high_6mo": 105.83000183105469,
-   "drawdown_6mo": 28.03,
+   "drawdown_6mo": 27.99,
    "ma20": 82.37,
    "above_ma20": false,
    "high_52w": 119.48,
@@ -8100,10 +8100,10 @@
   },
   "HYG": {
    "symbol": "HYG",
-   "price": 76.035,
-   "pct_1d": -0.09,
-   "pct_5d": -0.23,
-   "pct_20d": -0.91,
+   "price": 76.04,
+   "pct_1d": -0.08,
+   "pct_5d": -0.22,
+   "pct_20d": -0.9,
    "high_6mo": 80.04000091552734,
    "drawdown_6mo": 5.0,
    "ma20": 76.35,
@@ -8117,12 +8117,12 @@
   },
   "LQD": {
    "symbol": "LQD",
-   "price": 103.81,
-   "pct_1d": -0.18,
+   "price": 103.803,
+   "pct_1d": -0.19,
    "pct_5d": 0.56,
    "pct_20d": 0.98,
    "high_6mo": 109.69999694824219,
-   "drawdown_6mo": 5.37,
+   "drawdown_6mo": 5.38,
    "ma20": 103.5,
    "above_ma20": true,
    "high_52w": 111.93,
@@ -8134,12 +8134,12 @@
   },
   "TLT": {
    "symbol": "TLT",
-   "price": 82.01,
-   "pct_1d": -0.4,
-   "pct_5d": 2.03,
+   "price": 82.005,
+   "pct_1d": -0.41,
+   "pct_5d": 2.02,
    "pct_20d": 3.31,
    "high_6mo": 87.44999694824219,
-   "drawdown_6mo": 6.22,
+   "drawdown_6mo": 6.23,
    "ma20": 80.98,
    "above_ma20": true,
    "high_52w": 90.86,
@@ -8408,11 +8408,11 @@
   },
   "DX-Y.NYB": {
    "symbol": "DX-Y.NYB",
-   "price": 105.924,
-   "pct_1d": 0.0,
-   "pct_5d": 1.13,
-   "pct_20d": 2.29,
-   "high_6mo": 105.92400360107422,
+   "price": 105.939,
+   "pct_1d": 0.02,
+   "pct_5d": 1.14,
+   "pct_20d": 2.31,
+   "high_6mo": 105.93900299072266,
    "drawdown_6mo": 0.0,
    "ma20": 104.59,
    "above_ma20": true,
@@ -8425,12 +8425,12 @@
   },
   "USDCAD=X": {
    "symbol": "USDCAD=X",
-   "price": 1.4406,
-   "pct_1d": 0.18,
-   "pct_5d": 1.09,
-   "pct_20d": 0.76,
-   "high_6mo": 1.440690040588379,
-   "drawdown_6mo": 0.01,
+   "price": 1.4408,
+   "pct_1d": 0.2,
+   "pct_5d": 1.1,
+   "pct_20d": 0.78,
+   "high_6mo": 1.4408199787139893,
+   "drawdown_6mo": 0.0,
    "ma20": 1.43,
    "above_ma20": true,
    "high_52w": 1.4447,
@@ -8442,12 +8442,12 @@
   },
   "XLU": {
    "symbol": "XLU",
-   "price": 42.22,
-   "pct_1d": 0.17,
-   "pct_5d": -3.43,
-   "pct_20d": -4.31,
+   "price": 42.23,
+   "pct_1d": 0.19,
+   "pct_5d": -3.41,
+   "pct_20d": -4.28,
    "high_6mo": 46.290000915527344,
-   "drawdown_6mo": 8.79,
+   "drawdown_6mo": 8.77,
    "ma20": 43.42,
    "above_ma20": false,
    "high_52w": 47.8,
@@ -8459,12 +8459,12 @@
   },
   "XLY": {
    "symbol": "XLY",
-   "price": 114.68,
-   "pct_1d": -0.65,
-   "pct_5d": -2.14,
-   "pct_20d": -2.94,
+   "price": 114.62,
+   "pct_1d": -0.7,
+   "pct_5d": -2.19,
+   "pct_20d": -2.99,
    "high_6mo": 122.33000183105469,
-   "drawdown_6mo": 6.25,
+   "drawdown_6mo": 6.3,
    "ma20": 117.57,
    "above_ma20": false,
    "high_52w": 125.01,
@@ -8507,6 +8507,12 @@
    "source": "reuters.com"
   },
   {
+   "title": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips - WSJ",
+   "published": "Tue, 15 Dec 2026 08:03:00 GMT",
+   "tier": 2,
+   "source": "wsj.com"
+  },
+  {
    "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO - CNBC",
    "published": "Tue, 15 Dec 2026 04:29:00 GMT",
    "tier": 2,
@@ -8525,14 +8531,14 @@
    "source": "reuters.com"
   },
   {
-   "title": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips - WSJ",
-   "published": "Tue, 15 Dec 2026 08:03:00 GMT",
+   "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear - WSJ",
+   "published": "Tue, 15 Dec 2026 05:18:00 GMT",
    "tier": 2,
    "source": "wsj.com"
   },
   {
-   "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear - WSJ",
-   "published": "Tue, 15 Dec 2026 05:18:00 GMT",
+   "title": "Behind the Nvidia Affair: How Beijing’s Spies Find and Exploit Access - WSJ",
+   "published": "Tue, 15 Dec 2026 11:55:00 GMT",
    "tier": 2,
    "source": "wsj.com"
   },
@@ -8541,12 +8547,6 @@
    "published": "Tue, 15 Dec 2026 07:26:04 GMT",
    "tier": 2,
    "source": "cnbc.com"
-  },
-  {
-   "title": "Behind the Nvidia Affair: How Beijing’s Spies Find and Exploit Access - WSJ",
-   "published": "Tue, 15 Dec 2026 11:55:00 GMT",
-   "tier": 2,
-   "source": "wsj.com"
   },
   {
    "title": "Alibaba Executive’s Firm Was a Client of Alleged Nvidia Smuggler - Bloomberg",
@@ -8573,16 +8573,16 @@
    "source": "finance.yahoo.com"
   },
   {
-   "title": "Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January - Yahoo Finance",
-   "published": "Tue, 15 Dec 2026 14:34:50 GMT",
-   "tier": 3,
-   "source": "finance.yahoo.com"
-  },
-  {
    "title": "Nvidia Stock Erased Its Huang Rally. He Has a Plan to Revive It. - Barron's",
    "published": "Tue, 15 Dec 2026 11:33:32 GMT",
    "tier": 3,
    "source": "barrons.com"
+  },
+  {
+   "title": "Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January - Yahoo Finance",
+   "published": "Tue, 15 Dec 2026 14:34:50 GMT",
+   "tier": 3,
+   "source": "finance.yahoo.com"
   }
  ],
  "charts": [
@@ -8766,13 +8766,13 @@
    "note": "名义减通胀预期。>2% 属限制性，压增长。"
   },
   "spx_drawdown": {
-   "value": 11.15,
+   "value": 11.16,
    "label": "标普距半年高点回撤",
    "unit": "%",
    "note": "回撤本身不是信用事件，别混为一谈。"
   },
   "defensive_rotation": {
-   "value": -1.37,
+   "value": -1.29,
    "label": "防御轮动 (XLU−XLY, 20日)",
    "unit": "pp",
    "note": "正值 = 资金在往防御资产躲。"
@@ -8824,7 +8824,7 @@
  "index": {
   "value": 2.3,
   "mean": 1.99,
-  "max_hard": 2.75,
+  "max_hard": 2.77,
   "band": {
    "from": 2.0,
    "to": 4.0,
@@ -8856,19 +8856,19 @@
     "id": "market",
     "label": "市场应激",
     "weight": 0.15,
-    "score": 2.75,
+    "score": 2.77,
     "manual": false,
     "note": "反应最快、噪音也最大。单独高位只说明在去杠杆，不说明有危机。",
     "inputs": [
      {
       "label": "VIX",
-      "value": 24.99,
-      "score": 2.7474999999999996
+      "value": 25.09,
+      "score": 2.7725
      },
      {
       "label": "标普回撤",
-      "value": 11.15,
-      "score": 2.23
+      "value": 11.16,
+      "score": 2.232
      }
     ]
    },
@@ -8944,7 +8944,7 @@
    }
   ],
   "driver": "信用",
-  "formula": "0.6×加权平均(1.99) + 0.4×硬数据最大分项(2.75)",
+  "formula": "0.6×加权平均(1.99) + 0.4×硬数据最大分项(2.77)",
   "bands": [
    {
     "from": 0.0,
@@ -9110,8 +9110,8 @@
   "gold_reentry": {
    "test": "VIX <= 25 连续 3 个交易日",
    "note": "黄金这轮跌是追保强制抛售，不是逻辑破了。但强制抛售会持续到最后一个杠杆账户被清完 - 等去杠杆停了再进，不猜底。",
-   "armed": true,
-   "vix": 24.99
+   "armed": false,
+   "vix": 25.09
   }
  },
  "euphoria": {
@@ -9148,7 +9148,7 @@
    {
     "id": "spx_ma200",
     "label": "标普距 200 日均线",
-    "value": -5.81,
+    "value": -5.86,
     "unit": "%",
     "date": "2026-12-15",
     "score": 0.0,
@@ -9169,13 +9169,7 @@
  },
  "alerts": [
   {
-   "level": "high",
-   "code": "VIX_CALM",
-   "message": "VIX 回到 24.99（≤25.0）",
-   "action": "强制抛售阶段结束的预先约定信号 → 黄金可以开始建仓（需连续 3 日确认）。"
-  },
-  {
-   "level": "high",
+   "level": "info",
    "code": "POLICY_STALE",
    "message": "政策与人为分项已 24 天未复核（上次 2026-11-21）",
    "action": "这一项是主观判断，过期就失效。复核后把新分数和理由写回 config.json。"
@@ -9407,8 +9401,8 @@
    "claims4w": 191750.0,
    "nfci": -0.422,
    "dgs30": 5.26,
-   "vix": 24.99,
-   "spx_dd": 11.15
+   "vix": 25.09,
+   "spx_dd": 11.16
   }
  ],
  "scenario": {
