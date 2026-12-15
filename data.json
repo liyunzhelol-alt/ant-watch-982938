@@ -1,24 +1,44 @@
 {
- "generated": "2026-12-15T13:51:09-05:00",
+ "generated": "2026-12-15T16:45:26-05:00",
  "errors": [],
  "quote": {
-  "price": 128.935,
+  "price": 129.22,
   "prev_close": 111.5,
-  "pct_vs_prev": 15.64,
-  "pct_vs_ipo": 55.34,
-  "pct_vs_day1_open": 15.64,
+  "pct_vs_prev": 15.89,
+  "pct_vs_ipo": 55.69,
+  "pct_vs_day1_open": 15.89,
   "day_high": 131.82,
   "day_low": 123.31,
   "high_52w": 131.82,
   "low_52w": 73.85,
-  "volume": 122594149,
-  "market_time": 1797360662,
+  "volume": 169882829,
+  "market_time": 1797368401,
   "currency": "USD",
-  "regular_close": 128.935,
+  "regular_close": 129.22,
   "extended": false,
   "day_open": null
  },
  "news": [
+  {
+   "title": "Should You Buy Anthropic Stock Before It Joins the Nasdaq-100 on Dec. 21? - Nasdaq",
+   "published": "Tue, 15 Dec 2026 16:41:00 GMT",
+   "source": "nasdaq.com",
+   "tier": 1,
+   "weight": {
+    "base": 1.0,
+    "recency": 0.929,
+    "corroboration": 1.15,
+    "track": 1.05,
+    "track_note": "7/12",
+    "corroborated_by": 1,
+    "effective": 1.1222
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
   {
    "title": "Why Anthropic Stock Is Up Again - Nasdaq",
    "published": "Mon, 14 Dec 2026 18:53:00 GMT",
@@ -26,12 +46,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.707,
+    "recency": 0.678,
     "corroboration": 1.3,
     "track": 1.05,
     "track_note": "7/12",
     "corroborated_by": 2,
-    "effective": 0.9656
+    "effective": 0.9259
    },
    "tone": {
     "dir": 1,
@@ -48,12 +68,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.679,
+    "recency": 0.651,
     "corroboration": 1.15,
     "track": 1.05,
     "track_note": "7/12",
     "corroborated_by": 1,
-    "effective": 0.8203
+    "effective": 0.7866
    },
    "tone": {
     "dir": 0,
@@ -68,12 +88,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.672,
+    "recency": 0.645,
     "corroboration": 1.0,
     "track": 1.191,
     "track_note": "9/11",
     "corroborated_by": 0,
-    "effective": 0.8006
+    "effective": 0.7677
    },
    "tone": {
     "dir": 0,
@@ -86,22 +106,87 @@
    }
   },
   {
+   "title": "Millions of Kids Have Unclaimed Money in Trump Accounts—Now Anthropic Shares Are Coming - Investopedia",
+   "published": "Tue, 15 Dec 2026 19:06:00 GMT",
+   "source": "investopedia.com",
+   "tier": 2,
+   "weight": {
+    "base": 0.6,
+    "recency": 0.962,
+    "corroboration": 1.0,
+    "track": 1.0,
+    "track_note": "n=3 样本不足",
+    "corroborated_by": 0,
+    "effective": 0.5774
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
    "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant - CNBC",
    "published": "Tue, 15 Dec 2026 11:00:01 GMT",
    "source": "cnbc.com",
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.893,
+    "recency": 0.856,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=4 样本不足",
     "corroborated_by": 0,
-    "effective": 0.5357
+    "effective": 0.5137
    },
    "tone": {
     "dir": 0,
     "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "Anthropic Survived Its First Big Lockup Expiration. Is the Stock a Buy Before the End of the Year? - Yahoo Finance",
+   "published": "Tue, 15 Dec 2026 21:24:01 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.995,
+    "corroboration": 1.3,
+    "track": 1.196,
+    "track_note": "38/46",
+    "corroborated_by": 2,
+    "effective": 0.4639
+   },
+   "tone": {
+    "dir": -1,
+    "bull": [],
+    "bear": [
+     "lockup"
+    ]
+   }
+  },
+  {
+   "title": "Why Anthropic Stock Was Climbing Again Today - Yahoo Finance",
+   "published": "Tue, 15 Dec 2026 17:01:49 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.934,
+    "corroboration": 1.3,
+    "track": 1.196,
+    "track_note": "38/46",
+    "corroborated_by": 2,
+    "effective": 0.4355
+   },
+   "tone": {
+    "dir": 1,
+    "bull": [
+     "climb",
+     "gain"
+    ],
     "bear": []
    }
   },
@@ -112,12 +197,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.707,
+    "recency": 0.678,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=3 样本不足",
     "corroborated_by": 0,
-    "effective": 0.4239
+    "effective": 0.4065
    },
    "tone": {
     "dir": 1,
@@ -128,22 +213,87 @@
    }
   },
   {
+   "title": "Anthropic Survived Its First Big Lockup Expiration. Is the Stock a Buy Before the End of the Year? - The Globe and Mail",
+   "published": "Tue, 15 Dec 2026 21:24:36 GMT",
+   "source": "theglobeandmail.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.995,
+    "corroboration": 1.3,
+    "track": 1.0,
+    "track_note": "n=1 样本不足",
+    "corroborated_by": 2,
+    "effective": 0.388
+   },
+   "tone": {
+    "dir": -1,
+    "bull": [],
+    "bear": [
+     "lockup"
+    ]
+   }
+  },
+  {
    "title": "Several major banks just initiated coverage of Anthropic. Why they say it's a buy - CNBC",
    "published": "Mon, 14 Dec 2026 13:04:39 GMT",
    "source": "cnbc.com",
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.651,
+    "recency": 0.624,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=4 样本不足",
     "corroborated_by": 0,
-    "effective": 0.3903
+    "effective": 0.3743
    },
    "tone": {
     "dir": 0,
     "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "Anthropic, PBC (ANT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "published": "Tue, 15 Dec 2026 18:02:41 GMT",
+   "source": "ca.finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.948,
+    "corroboration": 1.3,
+    "track": 1.0,
+    "track_note": "n=0 样本不足",
+    "corroborated_by": 2,
+    "effective": 0.3696
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "Anthropic stock jumps to record intraday high as more analysts set lofty targets - Yahoo Finance",
+   "published": "Tue, 15 Dec 2026 17:55:39 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.946,
+    "corroboration": 1.0,
+    "track": 1.196,
+    "track_note": "38/46",
+    "corroborated_by": 0,
+    "effective": 0.3394
+   },
+   "tone": {
+    "dir": 1,
+    "bull": [
+     "jump",
+     "record"
+    ],
     "bear": []
    }
   },
@@ -154,12 +304,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.707,
+    "recency": 0.678,
     "corroboration": 1.3,
     "track": 1.196,
     "track_note": "38/46",
     "corroborated_by": 2,
-    "effective": 0.3299
+    "effective": 0.3163
    },
    "tone": {
     "dir": 1,
@@ -170,18 +320,18 @@
    }
   },
   {
-   "title": "Anthropic, PBC (ANT) Stock Forecasts - Yahoo! Finance Canada",
-   "published": "Tue, 15 Dec 2026 14:36:49 GMT",
-   "source": "ca.finance.yahoo.com",
+   "title": "Anthropic, PBC Class A Common Stock (ANT) stock price, news, quote and history - Yahoo Finance Singapore",
+   "published": "Tue, 15 Dec 2026 10:09:45 GMT",
+   "source": "sg.finance.yahoo.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.941,
+    "recency": 0.846,
     "corroboration": 1.15,
     "track": 1.0,
-    "track_note": "n=0 样本不足",
+    "track_note": "n=1 样本不足",
     "corroborated_by": 1,
-    "effective": 0.3245
+    "effective": 0.2918
    },
    "tone": {
     "dir": 0,
@@ -196,12 +346,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.735,
+    "recency": 0.704,
     "corroboration": 1.15,
     "track": 1.196,
     "track_note": "38/46",
     "corroborated_by": 1,
-    "effective": 0.303
+    "effective": 0.2906
    },
    "tone": {
     "dir": 0,
@@ -210,18 +360,18 @@
    }
   },
   {
-   "title": "Anthropic Set for Wall Street’s Verdict as Post-IPO Doubts Fade - Bloomberg",
+   "title": "Anthropic Set for Wall Street’s Verdict as Post-IPO Doubts Fade - Bloomberg.com",
    "published": "Fri, 11 Dec 2026 14:39:21 GMT",
    "source": "bloomberg.com",
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.235,
+    "recency": 0.226,
     "corroboration": 1.0,
     "track": 1.2,
     "track_note": "5/6",
     "corroborated_by": 0,
-    "effective": 0.2824
+    "effective": 0.2708
    },
    "tone": {
     "dir": 0,
@@ -230,87 +380,47 @@
    }
   },
   {
-   "title": "How Anthropic (ANT) Is Using AI to Make the Internet More Secure - Yahoo Finance",
-   "published": "Tue, 15 Dec 2026 01:47:00 GMT",
-   "source": "finance.yahoo.com",
+   "title": "Morgan Stanley Sees Anthropic Stock Up 44% Despite an Expected $20 Billion Loss in 2027 - BeInCrypto",
+   "published": "Tue, 15 Dec 2026 08:29:13 GMT",
+   "source": "beincrypto.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.782,
+    "recency": 0.826,
     "corroboration": 1.0,
-    "track": 1.196,
-    "track_note": "38/46",
+    "track": 1.0,
+    "track_note": "n=2 样本不足",
     "corroborated_by": 0,
-    "effective": 0.2803
+    "effective": 0.2477
    },
    "tone": {
-    "dir": 0,
+    "dir": -1,
     "bull": [],
-    "bear": []
-   }
-  },
-  {
-   "title": "Anthropic Stock Moves Higher Tuesday: What's Happening? - Benzinga",
-   "published": "Tue, 15 Dec 2026 16:01:45 GMT",
-   "source": "benzinga.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.96,
-    "corroboration": 1.0,
-    "track": 0.973,
-    "track_note": "5/11",
-    "corroborated_by": 0,
-    "effective": 0.2802
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
-   "title": "Anthropic’s Nasdaq 100 Debut Could Unlock $19 Billion in Demand. But the Stock’s Real Test Is Still Ahead - Benzinga",
-   "published": "Tue, 15 Dec 2026 14:59:34 GMT",
-   "source": "benzinga.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.946,
-    "corroboration": 1.0,
-    "track": 0.973,
-    "track_note": "5/11",
-    "corroborated_by": 0,
-    "effective": 0.276
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [
-     "demand"
-    ],
     "bear": [
-     "unlock"
+     "loss"
     ]
    }
   },
   {
-   "title": "Anthropic, PBC Class A Common Stock (ANT) stock price, news, quote and history - Yahoo Finance Singapore",
-   "published": "Tue, 15 Dec 2026 03:03:35 GMT",
-   "source": "sg.finance.yahoo.com",
+   "title": "Anthropic stock rises ahead of lockup release as OpenAI closes the gap - Yahoo Finance",
+   "published": "Mon, 14 Dec 2026 15:13:58 GMT",
+   "source": "finance.yahoo.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.796,
-    "corroboration": 1.15,
-    "track": 1.0,
-    "track_note": "n=1 样本不足",
-    "corroborated_by": 1,
-    "effective": 0.2746
+    "recency": 0.644,
+    "corroboration": 1.0,
+    "track": 1.196,
+    "track_note": "38/46",
+    "corroborated_by": 0,
+    "effective": 0.2308
    },
    "tone": {
-    "dir": 0,
+    "dir": -1,
     "bull": [],
-    "bear": []
+    "bear": [
+     "lockup"
+    ]
    }
   },
   {
@@ -320,12 +430,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.651,
-    "corroboration": 1.15,
+    "recency": 0.624,
+    "corroboration": 1.0,
     "track": 1.196,
     "track_note": "38/46",
-    "corroborated_by": 1,
-    "effective": 0.2684
+    "corroborated_by": 0,
+    "effective": 0.2238
    },
    "tone": {
     "dir": -1,
@@ -336,105 +446,18 @@
    }
   },
   {
-   "title": "Buy Anthropic Stock (ANT), Say Goldman Sachs and Morgan Stanley. Here’s Why They Are Bullish - Yahoo Finance",
-   "published": "Mon, 14 Dec 2026 19:17:40 GMT",
-   "source": "finance.yahoo.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.712,
-    "corroboration": 1.0,
-    "track": 1.196,
-    "track_note": "38/46",
-    "corroborated_by": 0,
-    "effective": 0.2553
-   },
-   "tone": {
-    "dir": 1,
-    "bull": [
-     "bullish"
-    ],
-    "bear": []
-   }
-  },
-  {
-   "title": "Anthropic, GM, and Hilton stocks set to join the Nasdaq-100 next week, while CoreWeave will get booted - Yahoo Finance",
-   "published": "Mon, 14 Dec 2026 17:07:24 GMT",
-   "source": "finance.yahoo.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.69,
-    "corroboration": 1.0,
-    "track": 1.196,
-    "track_note": "38/46",
-    "corroborated_by": 0,
-    "effective": 0.2474
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
-   "title": "Anthropic stock rises ahead of lockup release as OpenAI closes the gap - Yahoo Finance",
-   "published": "Mon, 14 Dec 2026 15:13:58 GMT",
-   "source": "finance.yahoo.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.671,
-    "corroboration": 1.0,
-    "track": 1.196,
-    "track_note": "38/46",
-    "corroborated_by": 0,
-    "effective": 0.2407
-   },
-   "tone": {
-    "dir": -1,
-    "bull": [],
-    "bear": [
-     "lockup"
-    ]
-   }
-  },
-  {
-   "title": "Anthropic stock falls ahead of lockup release as OpenAI closes the gap - Yahoo Finance",
-   "published": "Mon, 14 Dec 2026 13:04:00 GMT",
-   "source": "finance.yahoo.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.65,
-    "corroboration": 1.0,
-    "track": 1.196,
-    "track_note": "38/46",
-    "corroborated_by": 0,
-    "effective": 0.2333
-   },
-   "tone": {
-    "dir": -1,
-    "bull": [],
-    "bear": [
-     "fall",
-     "lockup"
-    ]
-   }
-  },
-  {
    "title": "Anthropic’s first share lockup period is expiring: What it means for ANT stock - Fast Company",
    "published": "Mon, 14 Dec 2026 13:23:52 GMT",
    "source": "fastcompany.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.654,
+    "recency": 0.627,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=2 样本不足",
     "corroborated_by": 0,
-    "effective": 0.1961
+    "effective": 0.188
    },
    "tone": {
     "dir": -1,
@@ -442,50 +465,6 @@
     "bear": [
      "lockup"
     ]
-   }
-  },
-  {
-   "title": "Anthropic Wins Nasdaq-100 Spot: So Why Is ANT Stock Falling on Overnight Markets? - Yahoo Finance",
-   "published": "Thu, 03 Dec 2026 08:00:00 GMT",
-   "source": "finance.yahoo.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.013,
-    "corroboration": 1.0,
-    "track": 1.196,
-    "track_note": "38/46",
-    "corroborated_by": 0,
-    "effective": 0.0048
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [
-     "win"
-    ],
-    "bear": [
-     "fall"
-    ]
-   }
-  },
-  {
-   "title": "Anthropic Stock (ANT) Is Back Above Its IPO Price. Is It Time to Buy? - Yahoo Finance",
-   "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-   "source": "finance.yahoo.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.005,
-    "corroboration": 1.3,
-    "track": 1.196,
-    "track_note": "38/46",
-    "corroborated_by": 2,
-    "effective": 0.0022
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
    }
   },
   {
@@ -495,7 +474,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.965,
+    "recency": 0.925,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -509,13 +488,13 @@
    }
   },
   {
-   "title": "'Anthropic Has Got Stock That's for Sale Out the Wazoo,' Says Jim Cramer. Anthropic Just Rose 5% as 303 Million Shares Unlock - 24/7 Wall St.",
-   "published": "Tue, 15 Dec 2026 15:48:00 GMT",
-   "source": "247wallst.com",
+   "title": "Anthropic’s AI Just Went Rogue Again. Is ANT Stock Becoming Too Risky to Own? - Barchart.com",
+   "published": "Tue, 15 Dec 2026 20:17:34 GMT",
+   "source": "barchart.com",
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.957,
+    "recency": 0.979,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -523,10 +502,12 @@
     "effective": 0.0
    },
    "tone": {
-    "dir": -1,
-    "bull": [],
+    "dir": 0,
+    "bull": [
+     "gain"
+    ],
     "bear": [
-     "unlock"
+     "risk"
     ]
    }
   },
@@ -537,11 +518,11 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.969,
-    "corroboration": 1.15,
+    "recency": 0.93,
+    "corroboration": 1.3,
     "track": 1.0,
     "track_note": "n=0 样本不足",
-    "corroborated_by": 1,
+    "corroborated_by": 2,
     "effective": 0.0
    },
    "tone": {
@@ -560,7 +541,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.924,
+    "recency": 0.886,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -574,13 +555,59 @@
    }
   },
   {
+   "title": "Anthropic Survived Its First Big Lockup Expiration. Is the Stock a Buy Before the End of the Year? - The Motley Fool",
+   "published": "Tue, 15 Dec 2026 21:04:01 GMT",
+   "source": "fool.com",
+   "tier": 4,
+   "weight": {
+    "base": 0.0,
+    "recency": 0.99,
+    "corroboration": 1.3,
+    "track": 1.0,
+    "track_note": "n=0 样本不足",
+    "corroborated_by": 2,
+    "effective": 0.0
+   },
+   "tone": {
+    "dir": -1,
+    "bull": [],
+    "bear": [
+     "lockup"
+    ]
+   }
+  },
+  {
+   "title": "Morgan Stanley Says Anthropic Stock Could Soar 44%. Here's What Investors Need to Know Before 303 Million Shares Unlock on Tuesday - The Motley Fool",
+   "published": "Mon, 14 Dec 2026 14:31:51 GMT",
+   "source": "fool.com",
+   "tier": 4,
+   "weight": {
+    "base": 0.0,
+    "recency": 0.637,
+    "corroboration": 1.0,
+    "track": 1.0,
+    "track_note": "n=0 样本不足",
+    "corroborated_by": 0,
+    "effective": 0.0
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [
+     "soar"
+    ],
+    "bear": [
+     "unlock"
+    ]
+   }
+  },
+  {
    "title": "Anthropic vs. Nvidia: Which Is the Better AI Stock to Own for the Next 5 Years? - The Motley Fool",
    "published": "Tue, 15 Dec 2026 09:00:02 GMT",
    "source": "fool.com",
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.867,
+    "recency": 0.832,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -600,7 +627,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.913,
+    "recency": 0.875,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -614,37 +641,13 @@
    }
   },
   {
-   "title": "Morgan Stanley Says Anthropic Stock Could Soar 44%. Here's What Investors Need to Know Before 303 Million Shares Unlock on Tuesday - The Motley Fool",
-   "published": "Mon, 14 Dec 2026 14:31:51 GMT",
+   "title": "The 3 Best Artificial Intelligence (AI) Stocks to Own Alongside Anthropic - The Motley Fool",
+   "published": "Tue, 15 Dec 2026 21:32:01 GMT",
    "source": "fool.com",
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.664,
-    "corroboration": 1.0,
-    "track": 1.0,
-    "track_note": "n=0 样本不足",
-    "corroborated_by": 0,
-    "effective": 0.0
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [
-     "soar"
-    ],
-    "bear": [
-     "unlock"
-    ]
-   }
-  },
-  {
-   "title": "This Could Be Anthropic's Stock Price in 2030 According to Wall Street (Hint: It Might Shock You) - The Motley Fool",
-   "published": "Fri, 11 Dec 2026 10:06:01 GMT",
-   "source": "fool.com",
-   "tier": 4,
-   "weight": {
-    "base": 0.0,
-    "recency": 0.22,
+    "recency": 0.997,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -663,22 +666,22 @@
    "symbol": "^NDX",
    "label": "纳斯达克 100",
    "kind": "sector",
-   "price": 25900.686,
-   "pct": -2.96
+   "price": 25728.479,
+   "pct": -3.61
   },
   {
    "symbol": "NVDA",
    "label": "英伟达（AI 同业）",
    "kind": "peer",
-   "price": 120.47,
-   "pct": -7.23
+   "price": 119.22,
+   "pct": -8.19
   },
   {
    "symbol": "^TNX",
    "label": "美债 10 年期收益率",
    "kind": "rates",
-   "price": 4.827,
-   "pct": -2.23
+   "price": 4.839,
+   "pct": -1.99
   }
  ],
  "policy": [
@@ -689,22 +692,10 @@
    "tier": 1
   },
   {
-   "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters - CNBC",
-   "published": "Tue, 15 Dec 2026 05:26:24 GMT",
+   "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20 - CNBC",
+   "published": "Mon, 14 Dec 2026 14:32:45 GMT",
    "source": "cnbc.com",
    "tier": 2
-  },
-  {
-   "title": "Microsoft President Calls on Congress to Move Faster on AI Rules - Bloomberg",
-   "published": "Sun, 13 Dec 2026 18:25:35 GMT",
-   "source": "bloomberg.com",
-   "tier": 1
-  },
-  {
-   "title": "Microsoft president calls for AI regulation from Congress - NBC News",
-   "published": "Mon, 14 Dec 2026 23:06:03 GMT",
-   "source": "nbcnews.com",
-   "tier": 3
   },
   {
    "title": "Huawei projects tenfold surge in Ascend AI chip shipments despite US restrictions - South China Morning Post",
@@ -713,21 +704,15 @@
    "tier": 3
   },
   {
-   "title": "Lutnick wages social media campaign ahead of Senate hearing - The Hill",
-   "published": "Tue, 15 Dec 2026 16:54:00 GMT",
-   "source": "thehill.com",
-   "tier": 3
-  },
-  {
-   "title": "Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls - WSJ",
-   "published": "Thu, 10 Dec 2026 03:00:00 GMT",
-   "source": "wsj.com",
+   "title": "Microsoft President Calls on Congress to Move Faster on AI Rules - Bloomberg.com",
+   "published": "Sun, 13 Dec 2026 18:25:35 GMT",
+   "source": "bloomberg.com",
    "tier": 1
   },
   {
-   "title": "How Export Controls on Nvidia Chips Are Supposed to Work to Protect U.S. National Security - Industrial Equipment News",
-   "published": "Mon, 14 Dec 2026 22:02:30 GMT",
-   "source": "ien.com",
+   "title": "AI & Tech Brief: The export control wave - The Washington Post",
+   "published": "Tue, 15 Dec 2026 21:24:27 GMT",
+   "source": "washingtonpost.com",
    "tier": 3
   },
   {
@@ -737,26 +722,38 @@
    "tier": 3
   },
   {
+   "title": "Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls - WSJ",
+   "published": "Thu, 10 Dec 2026 03:00:00 GMT",
+   "source": "wsj.com",
+   "tier": 1
+  },
+  {
+   "title": "Microsoft president calls for AI regulation from Congress - NBC News",
+   "published": "Mon, 14 Dec 2026 23:06:03 GMT",
+   "source": "nbcnews.com",
+   "tier": 3
+  },
+  {
+   "title": "Lutnick wages social media campaign ahead of Senate hearing - The Hill",
+   "published": "Tue, 15 Dec 2026 16:54:00 GMT",
+   "source": "thehill.com",
+   "tier": 3
+  },
+  {
    "title": "Democrats eye AI guardrails as they prepare to take control of Congress - Spectrum News",
    "published": "Mon, 14 Dec 2026 16:03:00 GMT",
    "source": "spectrumlocalnews.com",
    "tier": 3
   },
   {
-   "title": "Nvidia Won’t Be Hurt Much by This Year’s Chip-Export Restrictions. Next Year Congress Could Get Tougher. - Barron's",
-   "published": "Tue, 15 Dec 2026 10:15:00 GMT",
-   "source": "barrons.com",
-   "tier": 2
-  },
-  {
-   "title": "Nvidia Halts China Shipments of Four Export-Compliant AI Chips - AI Weekly",
-   "published": "Tue, 15 Dec 2026 06:34:44 GMT",
-   "source": "aiweekly.co",
+   "title": "How Export Controls on Nvidia Chips Are Supposed to Work to Protect U.S. National Security - Industrial Equipment News",
+   "published": "Mon, 14 Dec 2026 22:02:30 GMT",
+   "source": "ien.com",
    "tier": 3
   },
   {
-   "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20 - CNBC",
-   "published": "Mon, 14 Dec 2026 14:32:45 GMT",
+   "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters - CNBC",
+   "published": "Tue, 15 Dec 2026 05:26:24 GMT",
    "source": "cnbc.com",
    "tier": 2
   },
@@ -765,6 +762,12 @@
    "published": "Tue, 15 Dec 2026 14:17:26 GMT",
    "source": "justsecurity.org",
    "tier": 3
+  },
+  {
+   "title": "US Export Curbs on Nvidia Chips, ASML Tools Set to Pass Congress - Bloomberg.com",
+   "published": "Wed, 09 Dec 2026 18:47:33 GMT",
+   "source": "bloomberg.com",
+   "tier": 1
   }
  ],
  "filings": [
@@ -3177,11 +3180,31 @@
      128.98
     ],
     [
-     "2026-12-15T13:51-05:00",
-     128.92
+     "2026-12-15T14:10-05:00",
+     129.21
+    ],
+    [
+     "2026-12-15T14:45-05:00",
+     130.55
+    ],
+    [
+     "2026-12-15T15:20-05:00",
+     129.583
+    ],
+    [
+     "2026-12-15T15:55-05:00",
+     129.22
+    ],
+    [
+     "2026-12-15T16:30-05:00",
+     129.74
+    ],
+    [
+     "2026-12-15T16:45-05:00",
+     130.5501
     ]
    ],
-   "total": 3854,
+   "total": 3889,
    "persisted": true
   },
   "1h": {
@@ -6824,7 +6847,7 @@
     ],
     [
      "2026-12-15T13:30-05:00",
-     128.935
+     129.76
     ],
     [
      "2026-12-15T13:33-05:00",
@@ -6853,9 +6876,25 @@
     [
      "2026-12-15T13:51-05:00",
      128.935
+    ],
+    [
+     "2026-12-15T14:30-05:00",
+     129.755
+    ],
+    [
+     "2026-12-15T15:30-05:00",
+     129.22
+    ],
+    [
+     "2026-12-15T16:00-05:00",
+     130.43
+    ],
+    [
+     "2026-12-15T16:45-05:00",
+     130.5501
     ]
    ],
-   "total": 917,
+   "total": 921,
    "persisted": true
   },
   "1d": {
@@ -6930,7 +6969,7 @@
     ],
     [
      "2026-12-15T09:30-05:00",
-     128.935
+     129.22
     ]
    ],
    "total": 18,
@@ -6959,8 +6998,8 @@
      123.21
     ],
     [
-     "2026-12-15T13:51-05:00",
-     128.95
+     "2026-12-15T16:00-05:00",
+     129.22
     ]
    ],
    "total": 6,
@@ -6973,8 +7012,8 @@
      121.64
     ],
     [
-     "2026-12-15T13:51-05:00",
-     128.9277
+     "2026-12-15T16:00-05:00",
+     129.22
     ]
    ],
    "total": 2,
@@ -7263,7 +7302,7 @@
   {
    "level": "info",
    "code": "BIG_UP",
-   "message": "大涨 +15.64% 至 $128.935",
+   "message": "大涨 +15.89% 至 $129.22",
    "action": "上涨时不追。这条只是通知，不是买入理由。"
   },
   {
@@ -7277,7 +7316,7 @@
   "state": "ABOVE_OPEN",
   "headline": "站在首日开盘价上方",
   "evidence": [
-   "现价 $128.94：较发行价 $83 +55.3%，较首日开盘 $111.50 +15.6%",
+   "现价 $129.22：较发行价 $83 +55.7%，较首日开盘 $111.50 +15.9%",
    "一、二级信源基本面消息：无",
    "已解禁 618M 股，为 IPO 流通盘 980M 的 63%"
   ],
@@ -7305,7 +7344,7 @@
   ],
   "buy_condition_met": false
  },
- "tone_net": 0.134,
+ "tone_net": 0.0715,
  "signals": {
   "short": {
    "name": "短线",
@@ -7321,7 +7360,7 @@
    "note": "全部以当日开盘为参照，首日也成立。相对强弱把大盘波动和个股问题分开。",
    "positive": [
     {
-     "t": "日内跌幅 ≥4% 且无基本面消息（现 +15.64%，自当日开盘）",
+     "t": "日内跌幅 ≥4% 且无基本面消息（现 +15.89%，自当日开盘）",
      "on": false,
      "live": true,
      "w": 2,
@@ -7329,7 +7368,7 @@
      "id": "S_DROP"
     },
     {
-     "t": "跌幅主要来自大盘而非个股（ANT +15.6% vs 纳指100 -3.0%，相对强弱 +18.6）",
+     "t": "跌幅主要来自大盘而非个股（ANT +15.9% vs 纳指100 -3.6%，相对强弱 +19.5）",
      "on": false,
      "live": true,
      "w": 3,
@@ -7353,7 +7392,7 @@
      "id": "S_ABOVE_MID"
     },
     {
-     "t": "加权新闻口径为正（现 +0.13）",
+     "t": "加权新闻口径为正（现 +0.07）",
      "on": false,
      "live": true,
      "w": 1,
@@ -7363,7 +7402,7 @@
    ],
    "negative": [
     {
-     "t": "日内涨幅 ≥4%（现 +15.64%，短线追高）",
+     "t": "日内涨幅 ≥4%（现 +15.89%，短线追高）",
      "on": true,
      "live": true,
      "w": 1,
@@ -7371,7 +7410,7 @@
      "id": "S_CHASE"
     },
     {
-     "t": "显著跑输大盘（相对强弱 +18.6，个股自身问题）",
+     "t": "显著跑输大盘（相对强弱 +19.5，个股自身问题）",
      "on": false,
      "live": true,
      "w": 3,
@@ -7403,7 +7442,7 @@
      "id": null
     },
     {
-     "t": "加权新闻口径为负（现 +0.13）",
+     "t": "加权新闻口径为负（现 +0.07）",
      "on": false,
      "live": true,
      "w": 1,
@@ -7411,15 +7450,15 @@
      "id": null
     }
    ],
-   "intraday_pct": 15.64,
-   "ndx_pct": -2.96,
-   "rel": 18.6,
-   "tnx": 4.827,
+   "intraday_pct": 15.89,
+   "ndx_pct": -3.61,
+   "rel": 19.5,
+   "tnx": 4.839,
    "live_refs": {
     "ipo": 83.0,
     "open": 111.5,
     "mid": 127.565,
-    "ndx": -2.96,
+    "ndx": -3.61,
     "small": 4.0,
     "high": 131.82,
     "bad": false
@@ -7536,11 +7575,11 @@
     "rev_annual": 44322666666.666664,
     "cash": 232351000000.0
    },
-   "ps": 38.5,
+   "ps": 38.6,
    "pending_shares": 9897000000,
    "op_margin": -3.8,
    "ocf": 6569,
-   "ev_sales": 33.2,
+   "ev_sales": 33.3,
    "cash_pct": 13.6,
    "compute_share": 56.6
   }
@@ -7559,7 +7598,7 @@
   "note": "全部以当日开盘为参照，首日也成立。相对强弱把大盘波动和个股问题分开。",
   "positive": [
    {
-    "t": "日内跌幅 ≥4% 且无基本面消息（现 +15.64%，自当日开盘）",
+    "t": "日内跌幅 ≥4% 且无基本面消息（现 +15.89%，自当日开盘）",
     "on": false,
     "live": true,
     "w": 2,
@@ -7567,7 +7606,7 @@
     "id": "S_DROP"
    },
    {
-    "t": "跌幅主要来自大盘而非个股（ANT +15.6% vs 纳指100 -3.0%，相对强弱 +18.6）",
+    "t": "跌幅主要来自大盘而非个股（ANT +15.9% vs 纳指100 -3.6%，相对强弱 +19.5）",
     "on": false,
     "live": true,
     "w": 3,
@@ -7591,7 +7630,7 @@
     "id": "S_ABOVE_MID"
    },
    {
-    "t": "加权新闻口径为正（现 +0.13）",
+    "t": "加权新闻口径为正（现 +0.07）",
     "on": false,
     "live": true,
     "w": 1,
@@ -7601,7 +7640,7 @@
   ],
   "negative": [
    {
-    "t": "日内涨幅 ≥4%（现 +15.64%，短线追高）",
+    "t": "日内涨幅 ≥4%（现 +15.89%，短线追高）",
     "on": true,
     "live": true,
     "w": 1,
@@ -7609,7 +7648,7 @@
     "id": "S_CHASE"
    },
    {
-    "t": "显著跑输大盘（相对强弱 +18.6，个股自身问题）",
+    "t": "显著跑输大盘（相对强弱 +19.5，个股自身问题）",
     "on": false,
     "live": true,
     "w": 3,
@@ -7641,7 +7680,7 @@
     "id": null
    },
    {
-    "t": "加权新闻口径为负（现 +0.13）",
+    "t": "加权新闻口径为负（现 +0.07）",
     "on": false,
     "live": true,
     "w": 1,
@@ -7649,28 +7688,21 @@
     "id": null
    }
   ],
-  "intraday_pct": 15.64,
-  "ndx_pct": -2.96,
-  "rel": 18.6,
-  "tnx": 4.827,
+  "intraday_pct": 15.89,
+  "ndx_pct": -3.61,
+  "rel": 19.5,
+  "tnx": 4.839,
   "live_refs": {
    "ipo": 83.0,
    "open": 111.5,
    "mid": 127.565,
-   "ndx": -2.96,
+   "ndx": -3.61,
    "small": 4.0,
    "high": 131.82,
    "bad": false
   }
  },
  "hourly": [
-  {
-   "h": "2026-12-10 16:00",
-   "price": 116.2,
-   "state": "ABOVE_OPEN",
-   "score": 0,
-   "tone": -0.092
-  },
   {
    "h": "2026-12-10 20:00",
    "price": 116.2,
@@ -7761,6 +7793,13 @@
    "state": "ABOVE_OPEN",
    "score": 0,
    "tone": 0.134
+  },
+  {
+   "h": "2026-12-15 16:00",
+   "price": 129.22,
+   "state": "ABOVE_OPEN",
+   "score": 0,
+   "tone": 0.071
   }
  ],
  "source_records": {
@@ -7926,7 +7965,7 @@
   "recency": "0.5 ^ (age_hours / 48)",
   "corroboration": "1 + 0.15 x (independent sources carrying the same story), capped 1.6x",
   "track_record": "0.7..1.3x from hit rate; frozen at 1.0 until n>=5. A 'hit' = this source published an item that was followed within 24h by a move of 4% or more. It measures surfacing market-moving information, not being right.",
-  "pending_observations": 4
+  "pending_observations": 6
  },
  "next_unlock": {
   "date": "2026-12-15",
