@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T16:40:05-05:00",
+ "generated": "2026-12-16T16:50:04-05:00",
  "errors": [],
  "quote": {
   "price": 131.4,
@@ -26,12 +26,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.899,
+    "recency": 0.896,
     "corroboration": 1.0,
     "track": 1.05,
     "track_note": "7/12",
     "corroborated_by": 0,
-    "effective": 0.9436
+    "effective": 0.9413
    },
    "tone": {
     "dir": 0,
@@ -46,12 +46,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.48,
+    "recency": 0.479,
     "corroboration": 1.15,
     "track": 1.05,
     "track_note": "7/12",
     "corroborated_by": 1,
-    "effective": 0.5799
+    "effective": 0.5786
    },
    "tone": {
     "dir": 1,
@@ -68,12 +68,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.941,
+    "recency": 0.938,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=3 样本不足",
     "corroborated_by": 0,
-    "effective": 0.5644
+    "effective": 0.563
    },
    "tone": {
     "dir": 1,
@@ -90,12 +90,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.461,
+    "recency": 0.46,
     "corroboration": 1.15,
     "track": 1.05,
     "track_note": "7/12",
     "corroborated_by": 1,
-    "effective": 0.557
+    "effective": 0.5556
    },
    "tone": {
     "dir": 0,
@@ -110,12 +110,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.456,
+    "recency": 0.455,
     "corroboration": 1.0,
     "track": 1.191,
     "track_note": "9/11",
     "corroborated_by": 0,
-    "effective": 0.5436
+    "effective": 0.5423
    },
    "tone": {
     "dir": 0,
@@ -134,12 +134,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.938,
+    "recency": 0.936,
     "corroboration": 1.0,
-    "track": 1.196,
-    "track_note": "38/46",
+    "track": 1.185,
+    "track_note": "38/47",
     "corroborated_by": 0,
-    "effective": 0.3364
+    "effective": 0.3326
    },
    "tone": {
     "dir": 0,
@@ -154,12 +154,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.852,
+    "recency": 0.85,
     "corroboration": 1.0,
-    "track": 1.196,
-    "track_note": "38/46",
+    "track": 1.185,
+    "track_note": "38/47",
     "corroborated_by": 0,
-    "effective": 0.3055
+    "effective": 0.3021
    },
    "tone": {
     "dir": 0,
@@ -174,12 +174,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.477,
+    "recency": 0.476,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=3 样本不足",
     "corroborated_by": 0,
-    "effective": 0.2864
+    "effective": 0.2857
    },
    "tone": {
     "dir": 1,
@@ -197,12 +197,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.944,
+    "recency": 0.942,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "3/6",
     "corroborated_by": 0,
-    "effective": 0.2832
+    "effective": 0.2825
    },
    "tone": {
     "dir": 0,
@@ -217,12 +217,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.924,
+    "recency": 0.922,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "3/6",
     "corroborated_by": 0,
-    "effective": 0.2773
+    "effective": 0.2767
    },
    "tone": {
     "dir": 0,
@@ -235,18 +235,38 @@
    }
   },
   {
+   "title": "Anthropic, PBC (ANT) stock price, news, quote and history - Yahoo Finance Australia",
+   "published": "Tue, 15 Dec 2026 20:35:29 GMT",
+   "source": "au.finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.695,
+    "corroboration": 1.3,
+    "track": 1.0,
+    "track_note": "n=0 样本不足",
+    "corroborated_by": 2,
+    "effective": 0.2709
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
    "title": "Why Anthropic Stock Was Climbing Again Today - Yahoo Finance",
    "published": "Tue, 15 Dec 2026 17:01:49 GMT",
    "source": "finance.yahoo.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.661,
+    "recency": 0.66,
     "corroboration": 1.15,
-    "track": 1.196,
-    "track_note": "38/46",
+    "track": 1.185,
+    "track_note": "38/47",
     "corroborated_by": 1,
-    "effective": 0.2728
+    "effective": 0.2697
    },
    "tone": {
     "dir": 1,
@@ -258,38 +278,18 @@
    }
   },
   {
-   "title": "Anthropic, PBC (ANT) stock price, news, quote and history - Yahoo Finance Australia",
-   "published": "Tue, 15 Dec 2026 20:35:29 GMT",
-   "source": "au.finance.yahoo.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.696,
-    "corroboration": 1.3,
-    "track": 1.0,
-    "track_note": "n=0 样本不足",
-    "corroborated_by": 2,
-    "effective": 0.2715
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
    "title": "Several major banks just initiated coverage of Anthropic. Why they say it's a buy - CNBC",
    "published": "Mon, 14 Dec 2026 13:04:39 GMT",
    "source": "cnbc.com",
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.442,
+    "recency": 0.441,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=4 样本不足",
     "corroborated_by": 0,
-    "effective": 0.265
+    "effective": 0.2644
    },
    "tone": {
     "dir": 0,
@@ -304,12 +304,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.899,
+    "recency": 0.896,
     "corroboration": 1.0,
     "track": 0.977,
     "track_note": "6/13",
     "corroborated_by": 0,
-    "effective": 0.2633
+    "effective": 0.2627
    },
    "tone": {
     "dir": 0,
@@ -324,12 +324,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.708,
+    "recency": 0.706,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=1 样本不足",
     "corroborated_by": 1,
-    "effective": 0.2442
+    "effective": 0.2436
    },
    "tone": {
     "dir": 0,
@@ -344,12 +344,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.48,
+    "recency": 0.479,
     "corroboration": 1.3,
-    "track": 1.196,
-    "track_note": "38/46",
+    "track": 1.185,
+    "track_note": "38/47",
     "corroborated_by": 2,
-    "effective": 0.224
+    "effective": 0.2215
    },
    "tone": {
     "dir": 1,
@@ -366,12 +366,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.683,
+    "recency": 0.681,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
     "corroborated_by": 0,
-    "effective": 0.2049
+    "effective": 0.2044
    },
    "tone": {
     "dir": 1,
@@ -388,12 +388,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.16,
+    "recency": 0.159,
     "corroboration": 1.0,
     "track": 1.2,
     "track_note": "5/6",
     "corroborated_by": 0,
-    "effective": 0.1917
+    "effective": 0.1912
    },
    "tone": {
     "dir": 0,
@@ -408,12 +408,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.456,
+    "recency": 0.455,
     "corroboration": 1.0,
-    "track": 1.196,
-    "track_note": "38/46",
+    "track": 1.185,
+    "track_note": "38/47",
     "corroborated_by": 0,
-    "effective": 0.1634
+    "effective": 0.1616
    },
    "tone": {
     "dir": -1,
@@ -430,12 +430,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.442,
+    "recency": 0.441,
     "corroboration": 1.0,
-    "track": 1.196,
-    "track_note": "38/46",
+    "track": 1.185,
+    "track_note": "38/47",
     "corroborated_by": 0,
-    "effective": 0.1584
+    "effective": 0.1566
    },
    "tone": {
     "dir": -1,
@@ -453,12 +453,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.435,
+    "recency": 0.434,
     "corroboration": 1.0,
-    "track": 1.196,
-    "track_note": "38/46",
+    "track": 1.185,
+    "track_note": "38/47",
     "corroborated_by": 0,
-    "effective": 0.1559
+    "effective": 0.1542
    },
    "tone": {
     "dir": -1,
@@ -476,12 +476,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.444,
+    "recency": 0.443,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=2 样本不足",
     "corroborated_by": 0,
-    "effective": 0.1331
+    "effective": 0.1328
    },
    "tone": {
     "dir": -1,
@@ -498,7 +498,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.693,
+    "recency": 0.692,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -522,7 +522,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.706,
+    "recency": 0.704,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -564,8 +564,8 @@
     "base": 0.3,
     "recency": 0.0,
     "corroboration": 1.0,
-    "track": 1.196,
-    "track_note": "38/46",
+    "track": 1.185,
+    "track_note": "38/47",
     "corroborated_by": 0,
     "effective": 0.0
    },
@@ -584,7 +584,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.798,
+    "recency": 0.796,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -604,7 +604,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.655,
+    "recency": 0.653,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -624,7 +624,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.496,
+    "recency": 0.495,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -644,7 +644,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.701,
+    "recency": 0.699,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -3040,10 +3040,14 @@
     ],
     [
      "2026-12-16T16:40-05:00",
-     132.85
+     132.92
+    ],
+    [
+     "2026-12-16T16:50-05:00",
+     133.01
     ]
    ],
-   "total": 4129,
+   "total": 4132,
    "persisted": true
   },
   "1h": {
@@ -6982,7 +6986,7 @@
     ],
     [
      "2026-12-16T16:00-05:00",
-     132.86
+     133.01
     ],
     [
      "2026-12-16T16:10-05:00",
@@ -6999,9 +7003,13 @@
     [
      "2026-12-16T16:40-05:00",
      132.85
+    ],
+    [
+     "2026-12-16T16:50-05:00",
+     133.0362
     ]
    ],
-   "total": 988,
+   "total": 989,
    "persisted": true
   },
   "1d": {
@@ -7449,7 +7457,7 @@
   ],
   "buy_condition_met": false
  },
- "tone_net": 0.2106,
+ "tone_net": 0.211,
  "signals": {
   "short": {
    "name": "短线",
@@ -7909,7 +7917,7 @@
  ],
  "source_records": {
   "finance.yahoo.com": {
-   "n": 46,
+   "n": 47,
    "hits": 38
   },
   "reuters.com": {
@@ -8061,7 +8069,7 @@
    "hits": 0
   },
   "theglobeandmail.com": {
-   "n": 1,
+   "n": 2,
    "hits": 0
   },
   "ca.finance.yahoo.com": {
@@ -8074,7 +8082,7 @@
   "recency": "0.5 ^ (age_hours / 48)",
   "corroboration": "1 + 0.15 x (independent sources carrying the same story), capped 1.6x",
   "track_record": "0.7..1.3x from hit rate; frozen at 1.0 until n>=5. A 'hit' = this source published an item that was followed within 24h by a move of 4% or more. It measures surfacing market-moving information, not being right.",
-  "pending_observations": 11
+  "pending_observations": 9
  },
  "next_unlock": {
   "date": "2027-01-05",
