@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T18:00:12-05:00",
+ "generated": "2026-12-16T18:02:10-05:00",
  "config_created": "2026-11-21",
  "errors": [],
  "series": {
@@ -7684,13 +7684,13 @@
   },
   "BTC-USD": {
    "symbol": "BTC-USD",
-   "price": 43859.48,
-   "pct_1d": -0.85,
-   "pct_5d": -6.54,
-   "pct_20d": -27.5,
+   "price": 43849.69,
+   "pct_1d": -0.87,
+   "pct_5d": -6.56,
+   "pct_20d": -27.51,
    "high_6mo": 86602.9140625,
-   "drawdown_6mo": 49.36,
-   "ma20": 50631.27,
+   "drawdown_6mo": 49.37,
+   "ma20": 50630.78,
    "above_ma20": false,
    "high_52w": 97860.6,
    "low_52w": 40863.93,
@@ -8412,12 +8412,12 @@
   },
   "DX-Y.NYB": {
    "symbol": "DX-Y.NYB",
-   "price": 106.57,
+   "price": 106.568,
    "pct_1d": 0.8,
    "pct_5d": 1.83,
-   "pct_20d": 2.98,
-   "high_6mo": 106.56999969482422,
-   "drawdown_6mo": -0.0,
+   "pct_20d": 2.97,
+   "high_6mo": 106.56800079345703,
+   "drawdown_6mo": 0.0,
    "ma20": 104.73,
    "above_ma20": true,
    "high_52w": 106.65,
@@ -8429,12 +8429,12 @@
   },
   "USDCAD=X": {
    "symbol": "USDCAD=X",
-   "price": 1.4481,
-   "pct_1d": 0.38,
-   "pct_5d": 1.64,
-   "pct_20d": 1.27,
-   "high_6mo": 1.4480700492858887,
-   "drawdown_6mo": -0.0,
+   "price": 1.4477,
+   "pct_1d": 0.35,
+   "pct_5d": 1.61,
+   "pct_20d": 1.24,
+   "high_6mo": 1.447700023651123,
+   "drawdown_6mo": 0.0,
    "ma20": 1.43,
    "above_ma20": true,
    "high_52w": 1.4482,
@@ -8482,7 +8482,7 @@
  "news": [
   {
    "title": "Exclusive | New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings - WSJ",
-   "published": "Wed, 16 Dec 2026 03:53:00 GMT",
+   "published": "Wed, 16 Dec 2026 03:54:13 GMT",
    "tier": 2,
    "source": "wsj.com"
   },
@@ -8517,28 +8517,16 @@
    "source": "reuters.com"
   },
   {
-   "title": "Here are Wednesday's biggest analyst calls: Nvidia, Apple, Anthropic, SpaceX, GM, Caterpillar, P&G & more - CNBC",
-   "published": "Wed, 16 Dec 2026 13:45:03 GMT",
-   "tier": 2,
-   "source": "cnbc.com"
-  },
-  {
    "title": "China’s Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans | The 10-Point for Dec. 16 - WSJ",
    "published": "Wed, 16 Dec 2026 10:50:00 GMT",
    "tier": 2,
    "source": "wsj.com"
   },
   {
-   "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say - CNBC",
-   "published": "Wed, 16 Dec 2026 04:13:00 GMT",
+   "title": "Here are Wednesday's biggest analyst calls: Nvidia, Apple, Anthropic, SpaceX, GM, Caterpillar, P&G & more - CNBC",
+   "published": "Wed, 16 Dec 2026 13:45:03 GMT",
    "tier": 2,
    "source": "cnbc.com"
-  },
-  {
-   "title": "Nvidia Promotes Healthcare Executive After Huang Affair With VP - Bloomberg",
-   "published": "Wed, 16 Dec 2026 14:38:14 GMT",
-   "tier": 2,
-   "source": "bloomberg.com"
   },
   {
    "title": "The New York attorney general is investigating Nvidia, a source tells AP - AP News",
@@ -8547,10 +8535,22 @@
    "source": "apnews.com"
   },
   {
-   "title": "Anthropic in talks to buy $17 billion in Nvidia chips - Yahoo Finance",
-   "published": "Wed, 16 Dec 2026 17:13:27 GMT",
-   "tier": 3,
-   "source": "finance.yahoo.com"
+   "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say - CNBC",
+   "published": "Wed, 16 Dec 2026 04:13:00 GMT",
+   "tier": 2,
+   "source": "cnbc.com"
+  },
+  {
+   "title": "Fed’s Bowman: I Am More Focused on Upside Risks to Inflation - WSJ",
+   "published": "Wed, 16 Dec 2026 14:41:00 GMT",
+   "tier": 2,
+   "source": "wsj.com"
+  },
+  {
+   "title": "Nvidia Promotes Healthcare Executive After Huang Affair With VP - Bloomberg",
+   "published": "Wed, 16 Dec 2026 14:38:14 GMT",
+   "tier": 2,
+   "source": "bloomberg.com"
   },
   {
    "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting - MarketWatch",
@@ -8559,16 +8559,16 @@
    "source": "marketwatch.com"
   },
   {
-   "title": "New York attorney general investigating Nvidia over affairs, Megaspeed relationship - Yahoo Finance",
-   "published": "Wed, 16 Dec 2026 17:38:49 GMT",
+   "title": "Anthropic in talks to buy $17 billion in Nvidia chips - Yahoo Finance",
+   "published": "Wed, 16 Dec 2026 17:13:27 GMT",
    "tier": 3,
    "source": "finance.yahoo.com"
   },
   {
-   "title": "Nvidia Stock Bounces Back—But Huang’s Battle for Survival Isn’t Over - Barron's",
-   "published": "Wed, 16 Dec 2026 16:55:00 GMT",
+   "title": "New York attorney general investigating Nvidia over affairs, Megaspeed relationship - Yahoo Finance",
+   "published": "Wed, 16 Dec 2026 17:38:49 GMT",
    "tier": 3,
-   "source": "barrons.com"
+   "source": "finance.yahoo.com"
   },
   {
    "title": "Trump on Nvidia and Jensen Huang: 'I don't want to preside over a depression' - Yahoo Finance",
@@ -9173,13 +9173,13 @@
  },
  "alerts": [
   {
-   "level": "high",
+   "level": "info",
    "code": "VIX_CALM",
    "message": "VIX 回到 23.77（≤25.0）",
    "action": "强制抛售阶段结束的预先约定信号 → 黄金可以开始建仓（需连续 3 日确认）。"
   },
   {
-   "level": "high",
+   "level": "info",
    "code": "POLICY_STALE",
    "message": "政策与人为分项已 25 天未复核（上次 2026-11-21）",
    "action": "这一项是主观判断，过期就失效。复核后把新分数和理由写回 config.json。"
