@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T18:00:11-05:00",
+ "generated": "2026-12-17T18:02:30-05:00",
  "config_created": "2026-11-21",
  "errors": [],
  "series": {
@@ -7700,13 +7700,13 @@
   },
   "BTC-USD": {
    "symbol": "BTC-USD",
-   "price": 45633.85,
-   "pct_1d": 3.74,
-   "pct_5d": -4.13,
-   "pct_20d": -23.77,
+   "price": 45497.72,
+   "pct_1d": 3.43,
+   "pct_5d": -4.42,
+   "pct_20d": -24.0,
    "high_6mo": 86602.9140625,
-   "drawdown_6mo": 47.31,
-   "ma20": 49926.1,
+   "drawdown_6mo": 47.46,
+   "ma20": 49919.29,
    "above_ma20": false,
    "high_52w": 97860.6,
    "low_52w": 40863.93,
@@ -8428,12 +8428,12 @@
   },
   "DX-Y.NYB": {
    "symbol": "DX-Y.NYB",
-   "price": 106.058,
-   "pct_1d": -0.53,
+   "price": 106.062,
+   "pct_1d": -0.52,
    "pct_5d": 0.37,
    "pct_20d": 2.12,
    "high_6mo": 106.62000274658203,
-   "drawdown_6mo": 0.53,
+   "drawdown_6mo": 0.52,
    "ma20": 104.85,
    "above_ma20": true,
    "high_52w": 106.65,
@@ -8445,12 +8445,12 @@
   },
   "USDCAD=X": {
    "symbol": "USDCAD=X",
-   "price": 1.4437,
-   "pct_1d": 0.09,
-   "pct_5d": 1.03,
-   "pct_20d": 0.74,
-   "high_6mo": 1.4437199831008911,
-   "drawdown_6mo": 0.0,
+   "price": 1.4438,
+   "pct_1d": 0.1,
+   "pct_5d": 1.04,
+   "pct_20d": 0.75,
+   "high_6mo": 1.4437999725341797,
+   "drawdown_6mo": -0.0,
    "ma20": 1.43,
    "above_ma20": true,
    "high_52w": 1.4479,
@@ -9189,13 +9189,13 @@
  },
  "alerts": [
   {
-   "level": "high",
+   "level": "info",
    "code": "VIX_CALM",
    "message": "VIX 回到 20.38（≤25.0）",
    "action": "强制抛售阶段结束的预先约定信号 → 黄金可以开始建仓（需连续 3 日确认）。"
   },
   {
-   "level": "high",
+   "level": "info",
    "code": "POLICY_STALE",
    "message": "政策与人为分项已 26 天未复核（上次 2026-11-21）",
    "action": "这一项是主观判断，过期就失效。复核后把新分数和理由写回 config.json。"
