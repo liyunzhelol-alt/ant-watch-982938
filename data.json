@@ -1,44 +1,24 @@
 {
- "generated": "2026-12-17T14:10:04-05:00",
+ "generated": "2026-12-17T14:10:30-05:00",
  "errors": [],
  "quote": {
-  "price": 137.187,
+  "price": 137.265,
   "prev_close": 131.39999389648438,
-  "pct_vs_prev": 4.4,
-  "pct_vs_ipo": 65.29,
-  "pct_vs_day1_open": 23.04,
+  "pct_vs_prev": 4.46,
+  "pct_vs_ipo": 65.38,
+  "pct_vs_day1_open": 23.11,
   "day_high": 138.0,
   "day_low": 129.97,
   "high_52w": 138.0,
   "low_52w": 73.85,
-  "volume": 88498575,
-  "market_time": 1797534604,
+  "volume": 88584817,
+  "market_time": 1797534630,
   "currency": "USD",
-  "regular_close": 137.187,
+  "regular_close": 137.265,
   "extended": false,
   "day_open": null
  },
  "news": [
-  {
-   "title": "Anthropic Joins the Nasdaq-100 on Dec. 21. Here's What a $5,000 Investment Could Be Worth by the End of 2027. - Nasdaq",
-   "published": "Wed, 16 Dec 2026 22:12:00 GMT",
-   "source": "nasdaq.com",
-   "tier": 1,
-   "weight": {
-    "base": 1.0,
-    "recency": 0.739,
-    "corroboration": 1.15,
-    "track": 1.05,
-    "track_note": "7/12",
-    "corroborated_by": 1,
-    "effective": 0.892
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
   {
    "title": "Prediction: A $10,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 - Nasdaq",
    "published": "Wed, 16 Dec 2026 20:37:00 GMT",
@@ -51,7 +31,27 @@
     "track": 1.05,
     "track_note": "7/12",
     "corroborated_by": 1,
-    "effective": 0.8719
+    "effective": 0.8718
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "Anthropic Joins the Nasdaq-100 on Dec. 21. Here's What a $5,000 Investment Could Be Worth by the End of 2027. - Nasdaq",
+   "published": "Wed, 16 Dec 2026 22:12:00 GMT",
+   "source": "nasdaq.com",
+   "tier": 1,
+   "weight": {
+    "base": 1.0,
+    "recency": 0.739,
+    "corroboration": 1.0,
+    "track": 1.05,
+    "track_note": "7/12",
+    "corroborated_by": 0,
+    "effective": 0.7756
    },
    "tone": {
     "dir": 0,
@@ -71,7 +71,7 @@
     "track": 1.05,
     "track_note": "7/12",
     "corroborated_by": 0,
-    "effective": 0.6917
+    "effective": 0.6916
    },
    "tone": {
     "dir": 0,
@@ -91,7 +91,7 @@
     "track": 1.05,
     "track_note": "7/12",
     "corroborated_by": 1,
-    "effective": 0.5825
+    "effective": 0.5824
    },
    "tone": {
     "dir": 0,
@@ -106,7 +106,7 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.945,
+    "recency": 0.944,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=3 样本不足",
@@ -146,12 +146,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.887,
+    "recency": 0.886,
     "corroboration": 1.15,
     "track": 1.178,
     "track_note": "39/49",
     "corroborated_by": 1,
-    "effective": 0.3602
+    "effective": 0.3601
    },
    "tone": {
     "dir": 0,
@@ -338,7 +338,7 @@
     "track": 1.0,
     "track_note": "n=4 样本不足",
     "corroborated_by": 0,
-    "effective": 0.1943
+    "effective": 0.1942
    },
    "tone": {
     "dir": 0,
@@ -604,22 +604,24 @@
    }
   },
   {
-   "title": "Anthropic Just Went Public at $83. It Now Trades at $122. Here's What a $5,000 Investment Could Be Worth by 2030. - The Motley Fool",
-   "published": "Tue, 15 Dec 2026 15:45:05 GMT",
-   "source": "fool.com",
+   "title": "Cathie Wood's ARK Now Owns Anthropic in Four Funds After Opening Two New Positions. Today the Stock Is Gaining 3% - 24/7 Wall St.",
+   "published": "Thu, 17 Dec 2026 19:05:00 GMT",
+   "source": "247wallst.com",
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.476,
-    "corroboration": 1.15,
+    "recency": 0.999,
+    "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
-    "corroborated_by": 1,
+    "corroborated_by": 0,
     "effective": 0.0
    },
    "tone": {
-    "dir": 0,
-    "bull": [],
+    "dir": 1,
+    "bull": [
+     "gain"
+    ],
     "bear": []
    }
   },
@@ -651,15 +653,15 @@
    "symbol": "^NDX",
    "label": "纳斯达克 100",
    "kind": "sector",
-   "price": 27266.836,
-   "pct": 4.95
+   "price": 27263.12,
+   "pct": 4.94
   },
   {
    "symbol": "NVDA",
    "label": "英伟达（AI 同业）",
    "kind": "peer",
-   "price": 137.749,
-   "pct": 9.7
+   "price": 137.715,
+   "pct": 9.67
   },
   {
    "symbol": "^TNX",
@@ -678,7 +680,7 @@
   },
   {
    "title": "Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China - PBS",
-   "published": "Thu, 17 Dec 2026 17:14:08 GMT",
+   "published": "Thu, 17 Dec 2026 14:12:52 GMT",
    "source": "pbs.org",
    "tier": 3
   },
@@ -707,8 +709,8 @@
    "tier": 3
   },
   {
-   "title": "Lutnick defends AI chip controls before Senate - CASRAI",
-   "published": "Thu, 17 Dec 2026 17:33:41 GMT",
+   "title": "Senate widens AI chip export inquiry - CASRAI",
+   "published": "Thu, 17 Dec 2026 19:04:34 GMT",
    "source": "casrai.org",
    "tier": 3
   },
@@ -719,10 +721,10 @@
    "tier": 3
   },
   {
-   "title": "Lutnick expects indictment of key figure in Nvidia scandal, faces fiery Senate criticism - Reuters",
-   "published": "Thu, 17 Dec 2026 17:58:09 GMT",
-   "source": "reuters.com",
-   "tier": 1
+   "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia - NPR",
+   "published": "Thu, 17 Dec 2026 18:25:13 GMT",
+   "source": "npr.org",
+   "tier": 2
   },
   {
    "title": "Microsoft President Calls on Congress to Move Faster on AI Rules - Bloomberg",
@@ -737,22 +739,22 @@
    "tier": 3
   },
   {
-   "title": "At center of Lutnick hearing in Congress is a powerful agency you may not know about - NPR",
-   "published": "Wed, 16 Dec 2026 22:23:29 GMT",
-   "source": "npr.org",
-   "tier": 2
-  },
-  {
-   "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing - MarketWatch",
-   "published": "Thu, 17 Dec 2026 17:47:00 GMT",
-   "source": "marketwatch.com",
-   "tier": 2
+   "title": "Lutnick defends AI chip controls before Senate - CASRAI",
+   "published": "Thu, 17 Dec 2026 17:33:41 GMT",
+   "source": "casrai.org",
+   "tier": 3
   },
   {
    "title": "Five Things Congress Needs to Know From Howard Lutnick - Council on Foreign Relations",
    "published": "Tue, 15 Dec 2026 20:17:13 GMT",
    "source": "cfr.org",
    "tier": 3
+  },
+  {
+   "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters - CNBC",
+   "published": "Tue, 15 Dec 2026 05:26:24 GMT",
+   "source": "cnbc.com",
+   "tier": 2
   }
  ],
  "filings": [
@@ -3126,10 +3128,10 @@
     ],
     [
      "2026-12-17T14:10-05:00",
-     137.21
+     137.265
     ]
    ],
-   "total": 4324,
+   "total": 4325,
    "persisted": true
   },
   "1h": {
@@ -5205,9 +5207,13 @@
     [
      "2026-12-17T14:10-05:00",
      137.18
+    ],
+    [
+     "2026-12-17T14:10-05:00",
+     137.25
     ]
    ],
-   "total": 1035,
+   "total": 1036,
    "persisted": true
   },
   "1d": {
@@ -5290,7 +5296,7 @@
     ],
     [
      "2026-12-17T09:30-05:00",
-     137.16
+     137.265
     ]
    ],
    "total": 20,
@@ -5320,7 +5326,7 @@
     ],
     [
      "2026-12-17T14:10-05:00",
-     137.16
+     137.25
     ]
    ],
    "total": 6,
@@ -5334,7 +5340,7 @@
     ],
     [
      "2026-12-17T14:10-05:00",
-     137.18
+     137.25
     ]
    ],
    "total": 2,
@@ -5623,7 +5629,7 @@
   {
    "level": "low",
    "code": "SMALL_UP",
-   "message": "小涨 +4.4%",
+   "message": "小涨 +4.46%",
    "action": "记录，不推送。"
   },
   {
@@ -5637,7 +5643,7 @@
   "state": "ABOVE_OPEN",
   "headline": "站在首日开盘价上方",
   "evidence": [
-   "现价 $137.19：较发行价 $83 +65.3%，较首日开盘 $111.50 +23.0%",
+   "现价 $137.26：较发行价 $83 +65.4%，较首日开盘 $111.50 +23.1%",
    "一、二级信源基本面消息：无",
    "已解禁 618M 股，为 IPO 流通盘 980M 的 63%"
   ],
@@ -5665,7 +5671,7 @@
   ],
   "buy_condition_met": false
  },
- "tone_net": -0.0166,
+ "tone_net": -0.0169,
  "signals": {
   "short": {
    "name": "短线",
@@ -5681,7 +5687,7 @@
    "note": "全部以当日开盘为参照，首日也成立。相对强弱把大盘波动和个股问题分开。",
    "positive": [
     {
-     "t": "日内跌幅 ≥4% 且无基本面消息（现 +23.04%，自当日开盘）",
+     "t": "日内跌幅 ≥4% 且无基本面消息（现 +23.11%，自当日开盘）",
      "on": false,
      "live": true,
      "w": 2,
@@ -5689,7 +5695,7 @@
      "id": "S_DROP"
     },
     {
-     "t": "跌幅主要来自大盘而非个股（ANT +23.0% vs 纳指100 +5.0%，相对强弱 +18.1）",
+     "t": "跌幅主要来自大盘而非个股（ANT +23.1% vs 纳指100 +4.9%，相对强弱 +18.2）",
      "on": false,
      "live": true,
      "w": 3,
@@ -5723,7 +5729,7 @@
    ],
    "negative": [
     {
-     "t": "日内涨幅 ≥4%（现 +23.04%，短线追高）",
+     "t": "日内涨幅 ≥4%（现 +23.11%，短线追高）",
      "on": true,
      "live": true,
      "w": 1,
@@ -5731,7 +5737,7 @@
      "id": "S_CHASE"
     },
     {
-     "t": "显著跑输大盘（相对强弱 +18.1，个股自身问题）",
+     "t": "显著跑输大盘（相对强弱 +18.2，个股自身问题）",
      "on": false,
      "live": true,
      "w": 3,
@@ -5771,15 +5777,15 @@
      "id": null
     }
    ],
-   "intraday_pct": 23.04,
-   "ndx_pct": 4.95,
-   "rel": 18.09,
+   "intraday_pct": 23.11,
+   "ndx_pct": 4.94,
+   "rel": 18.17,
    "tnx": 4.979,
    "live_refs": {
     "ipo": 83.0,
     "open": 111.5,
     "mid": 133.985,
-    "ndx": 4.95,
+    "ndx": 4.94,
     "small": 4.0,
     "high": 138.0,
     "bad": false
@@ -5919,7 +5925,7 @@
   "note": "全部以当日开盘为参照，首日也成立。相对强弱把大盘波动和个股问题分开。",
   "positive": [
    {
-    "t": "日内跌幅 ≥4% 且无基本面消息（现 +23.04%，自当日开盘）",
+    "t": "日内跌幅 ≥4% 且无基本面消息（现 +23.11%，自当日开盘）",
     "on": false,
     "live": true,
     "w": 2,
@@ -5927,7 +5933,7 @@
     "id": "S_DROP"
    },
    {
-    "t": "跌幅主要来自大盘而非个股（ANT +23.0% vs 纳指100 +5.0%，相对强弱 +18.1）",
+    "t": "跌幅主要来自大盘而非个股（ANT +23.1% vs 纳指100 +4.9%，相对强弱 +18.2）",
     "on": false,
     "live": true,
     "w": 3,
@@ -5961,7 +5967,7 @@
   ],
   "negative": [
    {
-    "t": "日内涨幅 ≥4%（现 +23.04%，短线追高）",
+    "t": "日内涨幅 ≥4%（现 +23.11%，短线追高）",
     "on": true,
     "live": true,
     "w": 1,
@@ -5969,7 +5975,7 @@
     "id": "S_CHASE"
    },
    {
-    "t": "显著跑输大盘（相对强弱 +18.1，个股自身问题）",
+    "t": "显著跑输大盘（相对强弱 +18.2，个股自身问题）",
     "on": false,
     "live": true,
     "w": 3,
@@ -6009,15 +6015,15 @@
     "id": null
    }
   ],
-  "intraday_pct": 23.04,
-  "ndx_pct": 4.95,
-  "rel": 18.09,
+  "intraday_pct": 23.11,
+  "ndx_pct": 4.94,
+  "rel": 18.17,
   "tnx": 4.979,
   "live_refs": {
    "ipo": 83.0,
    "open": 111.5,
    "mid": 133.985,
-   "ndx": 4.95,
+   "ndx": 4.94,
    "small": 4.0,
    "high": 138.0,
    "bad": false
@@ -6117,7 +6123,7 @@
   },
   {
    "h": "2026-12-17 14:00",
-   "price": 137.187,
+   "price": 137.265,
    "state": "ABOVE_OPEN",
    "score": 0,
    "tone": -0.017
