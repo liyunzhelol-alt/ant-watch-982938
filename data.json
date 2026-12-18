@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-18T11:20:04-05:00",
+ "generated": "2026-12-18T11:30:05-05:00",
  "errors": [],
  "quote": {
-  "price": 142.765,
+  "price": 143.645,
   "prev_close": 137.5,
-  "pct_vs_prev": 3.83,
-  "pct_vs_ipo": 72.01,
-  "pct_vs_day1_open": 28.04,
+  "pct_vs_prev": 4.47,
+  "pct_vs_ipo": 73.07,
+  "pct_vs_day1_open": 28.83,
   "day_high": 144.24,
   "day_low": 136.1,
   "high_52w": 144.24,
   "low_52w": 73.85,
-  "volume": 60551654,
-  "market_time": 1797610804,
+  "volume": 63396581,
+  "market_time": 1797611405,
   "currency": "USD",
-  "regular_close": 142.765,
+  "regular_close": 143.645,
   "extended": false,
   "day_open": null
  },
@@ -26,12 +26,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.752,
+    "recency": 0.75,
     "corroboration": 1.3,
     "track": 1.05,
     "track_note": "7/12",
     "corroborated_by": 2,
-    "effective": 1.0265
+    "effective": 1.024
    },
    "tone": {
     "dir": 0,
@@ -46,12 +46,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.94,
+    "recency": 0.937,
     "corroboration": 1.0,
     "track": 1.05,
     "track_note": "7/12",
     "corroborated_by": 0,
-    "effective": 0.9865
+    "effective": 0.9841
    },
    "tone": {
     "dir": 0,
@@ -66,12 +66,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.532,
+    "recency": 0.531,
     "corroboration": 1.15,
     "track": 1.05,
     "track_note": "7/12",
     "corroborated_by": 1,
-    "effective": 0.6423
+    "effective": 0.6407
    },
    "tone": {
     "dir": 0,
@@ -86,12 +86,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.913,
+    "recency": 0.91,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=3 样本不足",
     "corroborated_by": 0,
-    "effective": 0.5475
+    "effective": 0.5462
    },
    "tone": {
     "dir": 0,
@@ -106,12 +106,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.355,
+    "recency": 0.354,
     "corroboration": 1.15,
     "track": 1.05,
     "track_note": "7/12",
     "corroborated_by": 1,
-    "effective": 0.4291
+    "effective": 0.428
    },
    "tone": {
     "dir": 0,
@@ -126,12 +126,32 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.752,
+    "recency": 0.75,
     "corroboration": 1.3,
     "track": 1.178,
     "track_note": "39/49",
     "corroborated_by": 2,
-    "effective": 0.3454
+    "effective": 0.3445
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "Anthropic Is Already Worth More Than All but 7 Companies in the S&P 500. Is It Too Late to Buy the Stock? - Yahoo Finance",
+   "published": "Fri, 18 Dec 2026 09:50:02 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.908,
+    "corroboration": 1.0,
+    "track": 1.178,
+    "track_note": "39/49",
+    "corroborated_by": 0,
+    "effective": 0.3208
    },
    "tone": {
     "dir": 0,
@@ -146,12 +166,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.249,
+    "recency": 0.248,
     "corroboration": 1.15,
     "track": 1.05,
     "track_note": "7/12",
     "corroborated_by": 1,
-    "effective": 0.3008
+    "effective": 0.3001
    },
    "tone": {
     "dir": 0,
@@ -166,12 +186,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.948,
+    "recency": 0.945,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
     "corroborated_by": 0,
-    "effective": 0.2843
+    "effective": 0.2836
    },
    "tone": {
     "dir": 0,
@@ -191,7 +211,7 @@
     "track": 1.05,
     "track_note": "7/12",
     "corroborated_by": 0,
-    "effective": 0.2723
+    "effective": 0.2717
    },
    "tone": {
     "dir": 1,
@@ -208,12 +228,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.653,
+    "recency": 0.652,
     "corroboration": 1.15,
     "track": 1.178,
     "track_note": "39/49",
     "corroborated_by": 1,
-    "effective": 0.2653
+    "effective": 0.2647
    },
    "tone": {
     "dir": 0,
@@ -228,12 +248,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.706,
+    "recency": 0.704,
     "corroboration": 1.0,
     "track": 1.178,
     "track_note": "39/49",
     "corroborated_by": 0,
-    "effective": 0.2494
+    "effective": 0.2488
    },
    "tone": {
     "dir": 0,
@@ -248,12 +268,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.793,
+    "recency": 0.791,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
     "corroborated_by": 0,
-    "effective": 0.2379
+    "effective": 0.2374
    },
    "tone": {
     "dir": -1,
@@ -270,12 +290,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.742,
+    "recency": 0.74,
     "corroboration": 1.0,
     "track": 1.043,
     "track_note": "4/7",
     "corroborated_by": 0,
-    "effective": 0.2321
+    "effective": 0.2315
    },
    "tone": {
     "dir": 1,
@@ -293,12 +313,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.642,
+    "recency": 0.64,
     "corroboration": 1.0,
     "track": 1.178,
     "track_note": "39/49",
     "corroborated_by": 0,
-    "effective": 0.2268
+    "effective": 0.2262
    },
    "tone": {
     "dir": 0,
@@ -313,12 +333,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.258,
+    "recency": 0.257,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=3 样本不足",
     "corroborated_by": 0,
-    "effective": 0.1547
+    "effective": 0.1543
    },
    "tone": {
     "dir": 1,
@@ -336,12 +356,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.38,
+    "recency": 0.379,
     "corroboration": 1.15,
     "track": 1.178,
     "track_note": "39/49",
     "corroborated_by": 1,
-    "effective": 0.1545
+    "effective": 0.1542
    },
    "tone": {
     "dir": -1,
@@ -358,12 +378,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.379,
+    "recency": 0.378,
     "corroboration": 1.0,
     "track": 1.18,
     "track_note": "12/15",
     "corroborated_by": 0,
-    "effective": 0.1342
+    "effective": 0.1339
    },
    "tone": {
     "dir": 0,
@@ -382,12 +402,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.362,
+    "recency": 0.361,
     "corroboration": 1.0,
     "track": 1.178,
     "track_note": "39/49",
     "corroborated_by": 0,
-    "effective": 0.1278
+    "effective": 0.1275
    },
    "tone": {
     "dir": 1,
@@ -405,12 +425,34 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.24,
+    "recency": 0.239,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=2 样本不足",
     "corroborated_by": 0,
-    "effective": 0.0719
+    "effective": 0.0717
+   },
+   "tone": {
+    "dir": -1,
+    "bull": [],
+    "bear": [
+     "lockup"
+    ]
+   }
+  },
+  {
+   "title": "Every Fund “Has to Own Anthropic,” per Nomura’s Charlie McElligott. That’s a Crowded Trade Heading Into Its Lockups - TIKR.com",
+   "published": "Fri, 18 Dec 2026 14:40:03 GMT",
+   "source": "tikr.com",
+   "tier": 4,
+   "weight": {
+    "base": 0.0,
+    "recency": 0.974,
+    "corroboration": 1.0,
+    "track": 1.0,
+    "track_note": "n=0 样本不足",
+    "corroborated_by": 0,
+    "effective": 0.0
    },
    "tone": {
     "dir": -1,
@@ -427,31 +469,11 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.748,
+    "recency": 0.747,
     "corroboration": 1.3,
     "track": 1.0,
     "track_note": "n=0 样本不足",
     "corroborated_by": 2,
-    "effective": 0.0
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
-   "title": "Anthropic Has “Lost Nine Points of Market Share” in Six Months, per Ramp. Its Premium Valuation Assumes the Opposite - TIKR.com",
-   "published": "Fri, 18 Dec 2026 10:42:44 GMT",
-   "source": "tikr.com",
-   "tier": 4,
-   "weight": {
-    "base": 0.0,
-    "recency": 0.922,
-    "corroboration": 1.0,
-    "track": 1.0,
-    "track_note": "n=0 样本不足",
-    "corroborated_by": 0,
     "effective": 0.0
    },
    "tone": {
@@ -467,7 +489,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.374,
+    "recency": 0.373,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -491,7 +513,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.944,
+    "recency": 0.942,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -511,7 +533,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.929,
+    "recency": 0.926,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -531,31 +553,11 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.708,
+    "recency": 0.707,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
     "corroborated_by": 0,
-    "effective": 0.0
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
-   "title": "If Wall Street Is Right, Anthropic Stock Will Be Worth This Much in 2027 - The Motley Fool",
-   "published": "Thu, 17 Dec 2026 10:30:01 GMT",
-   "source": "fool.com",
-   "tier": 4,
-   "weight": {
-    "base": 0.0,
-    "recency": 0.65,
-    "corroboration": 1.15,
-    "track": 1.0,
-    "track_note": "n=0 样本不足",
-    "corroborated_by": 1,
     "effective": 0.0
    },
    "tone": {
@@ -571,7 +573,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.974,
+    "recency": 0.971,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -593,7 +595,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.354,
+    "recency": 0.353,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -613,7 +615,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.379,
+    "recency": 0.378,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -635,7 +637,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.431,
+    "recency": 0.43,
     "corroboration": 1.3,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -654,22 +656,22 @@
    "symbol": "^NDX",
    "label": "纳斯达克 100",
    "kind": "sector",
-   "price": 27642.396,
-   "pct": 5.05
+   "price": 27668.266,
+   "pct": 5.15
   },
   {
    "symbol": "NVDA",
    "label": "英伟达（AI 同业）",
    "kind": "peer",
-   "price": 137.4,
-   "pct": 7.74
+   "price": 137.49,
+   "pct": 7.81
   },
   {
    "symbol": "^TNX",
    "label": "美债 10 年期收益率",
    "kind": "rates",
-   "price": 4.987,
-   "pct": 2.63
+   "price": 4.981,
+   "pct": 2.51
   }
  ],
  "policy": [
@@ -722,12 +724,6 @@
    "tier": 3
   },
   {
-   "title": "What Howard Lutnick Won’t Say About Sending Chips to China - The New York Times",
-   "published": "Fri, 18 Dec 2026 10:01:29 GMT",
-   "source": "nytimes.com",
-   "tier": 2
-  },
-  {
    "title": "Sen. Kennedy Blasts Commerce Secy. Lutnick Over AI Chips Export Controls Enforcement - C-SPAN",
    "published": "Thu, 17 Dec 2026 20:20:23 GMT",
    "source": "c-span.org",
@@ -744,6 +740,12 @@
    "published": "Thu, 17 Dec 2026 18:08:44 GMT",
    "source": "iapp.org",
    "tier": 3
+  },
+  {
+   "title": "What are the export controls at issue in Lutnick’s testimony? - The New York Times",
+   "published": "Thu, 17 Dec 2026 23:13:23 GMT",
+   "source": "nytimes.com",
+   "tier": 2
   },
   {
    "title": "Cramer Presses Commerce Secretary Lutnick on China Chip Diversion, Export Control Enforcement and Accountability - Senator Kevin Cramer of North Dakota (.gov)",
@@ -2972,11 +2974,11 @@
      143.09
     ],
     [
-     "2026-12-18T11:20-05:00",
-     142.73
+     "2026-12-18T11:30-05:00",
+     143.645
     ]
    ],
-   "total": 4513,
+   "total": 4516,
    "persisted": true
   },
   "1h": {
@@ -5142,11 +5144,11 @@
      143.375
     ],
     [
-     "2026-12-18T11:20-05:00",
-     142.728
+     "2026-12-18T11:30-05:00",
+     143.6
     ]
    ],
-   "total": 1080,
+   "total": 1081,
    "persisted": true
   },
   "1d": {
@@ -5233,7 +5235,7 @@
     ],
     [
      "2026-12-18T09:30-05:00",
-     142.73
+     143.5824
     ]
    ],
    "total": 21,
@@ -5262,8 +5264,8 @@
      137.5
     ],
     [
-     "2026-12-18T11:20-05:00",
-     142.728
+     "2026-12-18T11:30-05:00",
+     143.5824
     ]
    ],
    "total": 6,
@@ -5276,8 +5278,8 @@
      137.5
     ],
     [
-     "2026-12-18T11:20-05:00",
-     142.74
+     "2026-12-18T11:30-05:00",
+     143.595
     ]
    ],
    "total": 2,
@@ -5564,6 +5566,12 @@
  },
  "alerts": [
   {
+   "level": "low",
+   "code": "SMALL_UP",
+   "message": "小涨 +4.47%",
+   "action": "记录，不推送。"
+  },
+  {
    "level": "info",
    "code": "UNLOCK_POST",
    "message": "解禁后第 3 天（2026-12-15 释放 303M）",
@@ -5574,7 +5582,7 @@
   "state": "ABOVE_OPEN",
   "headline": "站在首日开盘价上方",
   "evidence": [
-   "现价 $142.76：较发行价 $83 +72.0%，较首日开盘 $111.50 +28.0%",
+   "现价 $143.65：较发行价 $83 +73.1%，较首日开盘 $111.50 +28.8%",
    "一、二级信源基本面消息：无",
    "已解禁 618M 股，为 IPO 流通盘 980M 的 63%"
   ],
@@ -5602,7 +5610,7 @@
   ],
   "buy_condition_met": false
  },
- "tone_net": 0.0482,
+ "tone_net": 0.046,
  "signals": {
   "short": {
    "name": "短线",
@@ -5618,7 +5626,7 @@
    "note": "全部以当日开盘为参照，首日也成立。相对强弱把大盘波动和个股问题分开。",
    "positive": [
     {
-     "t": "日内跌幅 ≥4% 且无基本面消息（现 +28.04%，自当日开盘）",
+     "t": "日内跌幅 ≥4% 且无基本面消息（现 +28.83%，自当日开盘）",
      "on": false,
      "live": true,
      "w": 2,
@@ -5626,7 +5634,7 @@
      "id": "S_DROP"
     },
     {
-     "t": "跌幅主要来自大盘而非个股（ANT +28.0% vs 纳指100 +5.0%，相对强弱 +23.0）",
+     "t": "跌幅主要来自大盘而非个股（ANT +28.8% vs 纳指100 +5.2%，相对强弱 +23.7）",
      "on": false,
      "live": true,
      "w": 3,
@@ -5660,7 +5668,7 @@
    ],
    "negative": [
     {
-     "t": "日内涨幅 ≥4%（现 +28.04%，短线追高）",
+     "t": "日内涨幅 ≥4%（现 +28.83%，短线追高）",
      "on": true,
      "live": true,
      "w": 1,
@@ -5668,7 +5676,7 @@
      "id": "S_CHASE"
     },
     {
-     "t": "显著跑输大盘（相对强弱 +23.0，个股自身问题）",
+     "t": "显著跑输大盘（相对强弱 +23.7，个股自身问题）",
      "on": false,
      "live": true,
      "w": 3,
@@ -5708,15 +5716,15 @@
      "id": null
     }
    ],
-   "intraday_pct": 28.04,
-   "ndx_pct": 5.05,
-   "rel": 22.99,
-   "tnx": 4.987,
+   "intraday_pct": 28.83,
+   "ndx_pct": 5.15,
+   "rel": 23.68,
+   "tnx": 4.981,
    "live_refs": {
     "ipo": 83.0,
     "open": 111.5,
     "mid": 140.17000000000002,
-    "ndx": 5.05,
+    "ndx": 5.15,
     "small": 4.0,
     "high": 144.24,
     "bad": false
@@ -5776,7 +5784,7 @@
      "id": "L_DRAWDOWN"
     },
     {
-     "t": "EV/Sales < 15×（现 37×）",
+     "t": "EV/Sales < 15×（现 38×）",
      "on": false,
      "live": false,
      "w": 2,
@@ -5833,12 +5841,12 @@
     "rev_annual": 44322666666.666664,
     "cash": 232351000000.0
    },
-   "ps": 42.6,
+   "ps": 42.9,
    "pending_shares": 9897000000,
    "op_margin": -3.8,
    "ocf": 6569,
-   "ev_sales": 37.3,
-   "cash_pct": 12.3,
+   "ev_sales": 37.6,
+   "cash_pct": 12.2,
    "compute_share": 56.6
   }
  },
@@ -5856,7 +5864,7 @@
   "note": "全部以当日开盘为参照，首日也成立。相对强弱把大盘波动和个股问题分开。",
   "positive": [
    {
-    "t": "日内跌幅 ≥4% 且无基本面消息（现 +28.04%，自当日开盘）",
+    "t": "日内跌幅 ≥4% 且无基本面消息（现 +28.83%，自当日开盘）",
     "on": false,
     "live": true,
     "w": 2,
@@ -5864,7 +5872,7 @@
     "id": "S_DROP"
    },
    {
-    "t": "跌幅主要来自大盘而非个股（ANT +28.0% vs 纳指100 +5.0%，相对强弱 +23.0）",
+    "t": "跌幅主要来自大盘而非个股（ANT +28.8% vs 纳指100 +5.2%，相对强弱 +23.7）",
     "on": false,
     "live": true,
     "w": 3,
@@ -5898,7 +5906,7 @@
   ],
   "negative": [
    {
-    "t": "日内涨幅 ≥4%（现 +28.04%，短线追高）",
+    "t": "日内涨幅 ≥4%（现 +28.83%，短线追高）",
     "on": true,
     "live": true,
     "w": 1,
@@ -5906,7 +5914,7 @@
     "id": "S_CHASE"
    },
    {
-    "t": "显著跑输大盘（相对强弱 +23.0，个股自身问题）",
+    "t": "显著跑输大盘（相对强弱 +23.7，个股自身问题）",
     "on": false,
     "live": true,
     "w": 3,
@@ -5946,15 +5954,15 @@
     "id": null
    }
   ],
-  "intraday_pct": 28.04,
-  "ndx_pct": 5.05,
-  "rel": 22.99,
-  "tnx": 4.987,
+  "intraday_pct": 28.83,
+  "ndx_pct": 5.15,
+  "rel": 23.68,
+  "tnx": 4.981,
   "live_refs": {
    "ipo": 83.0,
    "open": 111.5,
    "mid": 140.17000000000002,
-   "ndx": 5.05,
+   "ndx": 5.15,
    "small": 4.0,
    "high": 144.24,
    "bad": false
@@ -6054,10 +6062,10 @@
   },
   {
    "h": "2026-12-18 11:00",
-   "price": 142.765,
+   "price": 143.645,
    "state": "ABOVE_OPEN",
    "score": 0,
-   "tone": 0.048
+   "tone": 0.046
   }
  ],
  "source_records": {
