@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T16:40:05-05:00",
+ "generated": "2026-12-21T16:50:04-05:00",
  "errors": [],
  "quote": {
   "price": 148.5,
@@ -26,12 +26,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.946,
+    "recency": 0.944,
     "corroboration": 1.45,
     "track": 1.06,
     "track_note": "9/15",
     "corroborated_by": 3,
-    "effective": 1.4542
+    "effective": 1.4507
    },
    "tone": {
     "dir": 0,
@@ -46,12 +46,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.915,
+    "recency": 0.913,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=1 样本不足",
     "corroborated_by": 0,
-    "effective": 0.5493
+    "effective": 0.5479
    },
    "tone": {
     "dir": 0,
@@ -66,12 +66,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.886,
+    "recency": 0.883,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=4 样本不足",
     "corroborated_by": 0,
-    "effective": 0.5313
+    "effective": 0.53
    },
    "tone": {
     "dir": 0,
@@ -86,12 +86,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.946,
+    "recency": 0.944,
     "corroboration": 1.45,
     "track": 1.182,
     "track_note": "41/51",
     "corroborated_by": 3,
-    "effective": 0.4866
+    "effective": 0.4854
    },
    "tone": {
     "dir": 0,
@@ -106,12 +106,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.928,
+    "recency": 0.926,
     "corroboration": 1.6,
     "track": 1.0,
     "track_note": "n=0 样本不足",
     "corroborated_by": 4,
-    "effective": 0.4457
+    "effective": 0.4446
    },
    "tone": {
     "dir": 0,
@@ -126,12 +126,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.955,
+    "recency": 0.953,
     "corroboration": 1.15,
     "track": 1.182,
     "track_note": "41/51",
     "corroborated_by": 1,
-    "effective": 0.3897
+    "effective": 0.3887
    },
    "tone": {
     "dir": 0,
@@ -146,12 +146,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.364,
+    "recency": 0.363,
     "corroboration": 1.0,
     "track": 1.06,
     "track_note": "9/15",
     "corroborated_by": 0,
-    "effective": 0.3855
+    "effective": 0.3845
    },
    "tone": {
     "dir": 0,
@@ -166,12 +166,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.883,
+    "recency": 0.88,
     "corroboration": 1.15,
     "track": 1.182,
     "track_note": "41/51",
     "corroborated_by": 1,
-    "effective": 0.36
+    "effective": 0.3591
    },
    "tone": {
     "dir": 0,
@@ -186,12 +186,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.932,
+    "recency": 0.93,
     "corroboration": 1.0,
     "track": 1.182,
     "track_note": "41/51",
     "corroborated_by": 0,
-    "effective": 0.3307
+    "effective": 0.3299
    },
    "tone": {
     "dir": 0,
@@ -206,12 +206,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.92,
+    "recency": 0.918,
     "corroboration": 1.0,
     "track": 1.182,
     "track_note": "41/51",
     "corroborated_by": 0,
-    "effective": 0.3263
+    "effective": 0.3256
    },
    "tone": {
     "dir": -1,
@@ -222,38 +222,18 @@
    }
   },
   {
-   "title": "Anthropic entering the Nasdaq-100 proves profits can wait in the AI era - Yahoo Finance",
-   "published": "Mon, 21 Dec 2026 15:40:19 GMT",
-   "source": "finance.yahoo.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.917,
-    "corroboration": 1.0,
-    "track": 1.182,
-    "track_note": "41/51",
-    "corroborated_by": 0,
-    "effective": 0.3253
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
    "title": "Anthropic Stock: Why Nasdaq 100 Boost Could Fade As More Shares Unlock - Investor's Business Daily",
    "published": "Mon, 21 Dec 2026 15:48:00 GMT",
    "source": "investors.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.919,
+    "recency": 0.917,
     "corroboration": 1.0,
     "track": 1.18,
     "track_note": "12/15",
     "corroborated_by": 0,
-    "effective": 0.3252
+    "effective": 0.3245
    },
    "tone": {
     "dir": -1,
@@ -264,18 +244,38 @@
    }
   },
   {
+   "title": "Anthropic entering the Nasdaq-100 proves profits can wait in the AI era - Yahoo Finance",
+   "published": "Mon, 21 Dec 2026 15:40:19 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.915,
+    "corroboration": 1.0,
+    "track": 1.182,
+    "track_note": "41/51",
+    "corroborated_by": 0,
+    "effective": 0.3245
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
    "title": "Nscale's Data Center for Anthropic Damaged Before Pause, Report Says - Yahoo Finance",
    "published": "Mon, 21 Dec 2026 09:46:19 GMT",
    "source": "finance.yahoo.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.842,
+    "recency": 0.84,
     "corroboration": 1.0,
     "track": 1.182,
     "track_note": "41/51",
     "corroborated_by": 0,
-    "effective": 0.2987
+    "effective": 0.298
    },
    "tone": {
     "dir": 0,
@@ -290,12 +290,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.898,
+    "recency": 0.895,
     "corroboration": 1.0,
     "track": 1.02,
     "track_note": "8/15",
     "corroborated_by": 0,
-    "effective": 0.2747
+    "effective": 0.274
    },
    "tone": {
     "dir": 0,
@@ -310,12 +310,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.908,
+    "recency": 0.906,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "6/12",
     "corroborated_by": 0,
-    "effective": 0.2724
+    "effective": 0.2717
    },
    "tone": {
     "dir": -1,
@@ -332,12 +332,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.862,
+    "recency": 0.86,
     "corroboration": 1.0,
     "track": 1.02,
     "track_note": "8/15",
     "corroborated_by": 0,
-    "effective": 0.2638
+    "effective": 0.2632
    },
    "tone": {
     "dir": 0,
@@ -352,12 +352,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.648,
+    "recency": 0.647,
     "corroboration": 1.0,
     "track": 1.182,
     "track_note": "41/51",
     "corroborated_by": 0,
-    "effective": 0.2299
+    "effective": 0.2294
    },
    "tone": {
     "dir": 0,
@@ -372,12 +372,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.352,
+    "recency": 0.351,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=4 样本不足",
     "corroborated_by": 0,
-    "effective": 0.2113
+    "effective": 0.2108
    },
    "tone": {
     "dir": 1,
@@ -394,12 +394,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.299,
+    "recency": 0.298,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=3 样本不足",
     "corroborated_by": 0,
-    "effective": 0.1792
+    "effective": 0.1788
    },
    "tone": {
     "dir": 0,
@@ -414,12 +414,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.421,
+    "recency": 0.42,
     "corroboration": 1.0,
     "track": 1.182,
     "track_note": "41/51",
     "corroborated_by": 0,
-    "effective": 0.1494
+    "effective": 0.1491
    },
    "tone": {
     "dir": 0,
@@ -434,12 +434,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.356,
+    "recency": 0.355,
     "corroboration": 1.0,
     "track": 1.182,
     "track_note": "41/51",
     "corroborated_by": 0,
-    "effective": 0.1263
+    "effective": 0.126
    },
    "tone": {
     "dir": 1,
@@ -458,12 +458,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.247,
+    "recency": 0.246,
     "corroboration": 1.0,
     "track": 1.182,
     "track_note": "41/51",
     "corroborated_by": 0,
-    "effective": 0.0875
+    "effective": 0.0873
    },
    "tone": {
     "dir": 0,
@@ -500,7 +500,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.9,
+    "recency": 0.898,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -542,7 +542,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.883,
+    "recency": 0.881,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -562,7 +562,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.878,
+    "recency": 0.876,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -582,7 +582,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.942,
+    "recency": 0.939,
     "corroboration": 1.45,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -602,7 +602,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.903,
+    "recency": 0.901,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -622,7 +622,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.951,
+    "recency": 0.948,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -3107,11 +3107,11 @@
      147.2999
     ],
     [
-     "2026-12-21T16:40-05:00",
-     147.62
+     "2026-12-21T16:50-05:00",
+     147.1602
     ]
    ],
-   "total": 4846,
+   "total": 4849,
    "persisted": true
   },
   "1h": {
@@ -5470,7 +5470,7 @@
     ],
     [
      "2026-12-21T16:00-05:00",
-     147.6101
+     147.11
     ],
     [
      "2026-12-21T16:19-05:00",
@@ -5479,9 +5479,13 @@
     [
      "2026-12-21T16:40-05:00",
      147.62
+    ],
+    [
+     "2026-12-21T16:50-05:00",
+     147.1602
     ]
    ],
-   "total": 1181,
+   "total": 1182,
    "persisted": true
   },
   "1d": {
