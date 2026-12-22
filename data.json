@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T16:10:04-05:00",
+ "generated": "2026-12-22T16:20:04-05:00",
  "errors": [],
  "quote": {
   "price": 137.85,
@@ -11,7 +11,7 @@
   "day_low": 135.12,
   "high_52w": 155.99,
   "low_52w": 73.85,
-  "volume": 147462986,
+  "volume": 148222369,
   "market_time": 1797973201,
   "currency": "USD",
   "regular_close": 137.85,
@@ -26,58 +26,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.97,
-    "corroboration": 1.3,
+    "recency": 0.968,
+    "corroboration": 1.15,
     "track": 1.075,
     "track_note": "10/16",
-    "corroborated_by": 2,
-    "effective": 1.3557
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [
-     "gain"
-    ],
-    "bear": [
-     "drop"
-    ]
-   }
-  },
-  {
-   "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test - Reuters",
-   "published": "Mon, 21 Dec 2026 22:56:17 GMT",
-   "source": "reuters.com",
-   "tier": 1,
-   "weight": {
-    "base": 1.0,
-    "recency": 0.725,
-    "corroboration": 1.0,
-    "track": 1.2,
-    "track_note": "10/12",
-    "corroborated_by": 0,
-    "effective": 0.8705
-   },
-   "tone": {
-    "dir": -1,
-    "bull": [],
-    "bear": [
-     "slump"
-    ]
-   }
-  },
-  {
-   "title": "Why Anthropic Stock Just Dropped Again - Yahoo Finance",
-   "published": "Tue, 22 Dec 2026 19:04:01 GMT",
-   "source": "finance.yahoo.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.97,
-    "corroboration": 1.3,
-    "track": 1.193,
-    "track_note": "46/56",
-    "corroborated_by": 2,
-    "effective": 0.4513
+    "corroborated_by": 1,
+    "effective": 1.1964
    },
    "tone": {
     "dir": 0,
@@ -96,12 +50,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.631,
+    "recency": 0.629,
     "corroboration": 1.0,
     "track": 1.18,
     "track_note": "4/5",
     "corroborated_by": 0,
-    "effective": 0.4465
+    "effective": 0.4455
    },
    "tone": {
     "dir": 0,
@@ -116,16 +70,82 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.67,
+    "recency": 0.669,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=3 样本不足",
     "corroborated_by": 0,
-    "effective": 0.4023
+    "effective": 0.4013
    },
    "tone": {
     "dir": 0,
     "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "Why Anthropic Stock Just Dropped Again - Yahoo Finance",
+   "published": "Tue, 22 Dec 2026 19:04:01 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.968,
+    "corroboration": 1.15,
+    "track": 1.193,
+    "track_note": "46/56",
+    "corroborated_by": 1,
+    "effective": 0.3983
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [
+     "gain"
+    ],
+    "bear": [
+     "drop"
+    ]
+   }
+  },
+  {
+   "title": "Why Anthropic Stock Is Down Today - Yahoo Finance",
+   "published": "Mon, 21 Dec 2026 17:50:02 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.672,
+    "corroboration": 1.45,
+    "track": 1.193,
+    "track_note": "46/56",
+    "corroborated_by": 3,
+    "effective": 0.3488
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "Google Jumps On Helium Release. Anthropic Hits Air Pocket - Investor's Business Daily",
+   "published": "Tue, 22 Dec 2026 19:35:00 GMT",
+   "source": "investors.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.975,
+    "corroboration": 1.0,
+    "track": 1.18,
+    "track_note": "12/15",
+    "corroborated_by": 0,
+    "effective": 0.3452
+   },
+   "tone": {
+    "dir": 1,
+    "bull": [
+     "jump"
+    ],
     "bear": []
    }
   },
@@ -136,12 +156,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.318,
+    "recency": 0.317,
     "corroboration": 1.0,
     "track": 1.075,
     "track_note": "10/16",
     "corroborated_by": 0,
-    "effective": 0.3419
+    "effective": 0.341
    },
    "tone": {
     "dir": 0,
@@ -156,12 +176,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.782,
+    "recency": 0.78,
     "corroboration": 1.15,
     "track": 1.193,
     "track_note": "46/56",
     "corroborated_by": 1,
-    "effective": 0.3216
+    "effective": 0.3209
    },
    "tone": {
     "dir": -1,
@@ -172,38 +192,18 @@
    }
   },
   {
-   "title": "Why Anthropic Stock Is Down Today - Yahoo Finance",
-   "published": "Mon, 21 Dec 2026 17:50:02 GMT",
-   "source": "finance.yahoo.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.674,
-    "corroboration": 1.3,
-    "track": 1.193,
-    "track_note": "46/56",
-    "corroborated_by": 2,
-    "effective": 0.3135
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
    "title": "Anthropic Has a New Top-Ranked Claude, So Why Did Its Stock Fall? - BeInCrypto",
    "published": "Tue, 22 Dec 2026 14:11:48 GMT",
    "source": "beincrypto.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.904,
+    "recency": 0.902,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=2 样本不足",
     "corroborated_by": 1,
-    "effective": 0.312
+    "effective": 0.3112
    },
    "tone": {
     "dir": -1,
@@ -220,12 +220,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.989,
+    "recency": 0.986,
     "corroboration": 1.0,
     "track": 1.02,
     "track_note": "8/15",
     "corroborated_by": 0,
-    "effective": 0.3025
+    "effective": 0.3018
    },
    "tone": {
     "dir": 0,
@@ -244,12 +244,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.845,
+    "recency": 0.843,
     "corroboration": 1.0,
     "track": 1.193,
     "track_note": "46/56",
     "corroborated_by": 0,
-    "effective": 0.3024
+    "effective": 0.3017
    },
    "tone": {
     "dir": -1,
@@ -266,12 +266,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.839,
+    "recency": 0.837,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=1 样本不足",
     "corroborated_by": 1,
-    "effective": 0.2893
+    "effective": 0.2886
    },
    "tone": {
     "dir": 0,
@@ -286,12 +286,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.922,
+    "recency": 0.919,
     "corroboration": 1.0,
     "track": 1.037,
     "track_note": "9/16",
     "corroborated_by": 0,
-    "effective": 0.2868
+    "effective": 0.2861
    },
    "tone": {
     "dir": -1,
@@ -308,12 +308,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.259,
+    "recency": 0.258,
     "corroboration": 1.0,
     "track": 1.075,
     "track_note": "10/16",
     "corroborated_by": 0,
-    "effective": 0.2784
+    "effective": 0.2777
    },
    "tone": {
     "dir": 0,
@@ -328,12 +328,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.908,
+    "recency": 0.906,
     "corroboration": 1.0,
     "track": 1.02,
     "track_note": "8/15",
     "corroborated_by": 0,
-    "effective": 0.2779
+    "effective": 0.2773
    },
    "tone": {
     "dir": 0,
@@ -348,12 +348,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.629,
+    "recency": 0.628,
     "corroboration": 1.15,
     "track": 1.193,
     "track_note": "46/56",
     "corroborated_by": 1,
-    "effective": 0.2589
+    "effective": 0.2582
    },
    "tone": {
     "dir": 0,
@@ -362,18 +362,18 @@
    }
   },
   {
-   "title": "META_TITLE_QUOTE - Yahoo Finance",
-   "published": "Mon, 21 Dec 2026 21:34:47 GMT",
-   "source": "finance.yahoo.com",
+   "title": "Why is Anthropic stock down today? It fell about 10% on its first day in the Nasdaq-100 - Nacionale",
+   "published": "Mon, 21 Dec 2026 16:31:39 GMT",
+   "source": "nacionale.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.711,
-    "corroboration": 1.0,
-    "track": 1.193,
-    "track_note": "46/56",
-    "corroborated_by": 0,
-    "effective": 0.2545
+    "recency": 0.66,
+    "corroboration": 1.3,
+    "track": 1.0,
+    "track_note": "n=1 样本不足",
+    "corroborated_by": 2,
+    "effective": 0.2573
    },
    "tone": {
     "dir": 0,
@@ -383,17 +383,17 @@
   },
   {
    "title": "ANT Stock Extends Slide After Nasdaq-100 Inclusion: Anthropic AI Agents Did 200X More Work In October Than March, Says Beth Kindig - Stocktwits",
-   "published": "Tue, 22 Dec 2026 04:21:40 GMT",
+   "published": "Tue, 22 Dec 2026 04:18:00 GMT",
    "source": "stocktwits.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.784,
+    "recency": 0.782,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
     "corroborated_by": 0,
-    "effective": 0.2353
+    "effective": 0.2346
    },
    "tone": {
     "dir": -1,
@@ -410,12 +410,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.655,
+    "recency": 0.654,
     "corroboration": 1.0,
     "track": 1.193,
     "track_note": "46/56",
     "corroborated_by": 0,
-    "effective": 0.2345
+    "effective": 0.2339
    },
    "tone": {
     "dir": -1,
@@ -432,12 +432,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.218,
+    "recency": 0.217,
     "corroboration": 1.0,
     "track": 1.075,
     "track_note": "10/16",
     "corroborated_by": 0,
-    "effective": 0.2338
+    "effective": 0.2333
    },
    "tone": {
     "dir": 0,
@@ -452,12 +452,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.653,
+    "recency": 0.652,
     "corroboration": 1.0,
     "track": 1.193,
     "track_note": "46/56",
     "corroborated_by": 0,
-    "effective": 0.2337
+    "effective": 0.2332
    },
    "tone": {
     "dir": 0,
@@ -472,12 +472,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.654,
+    "recency": 0.653,
     "corroboration": 1.0,
     "track": 1.18,
     "track_note": "12/15",
     "corroborated_by": 0,
-    "effective": 0.2316
+    "effective": 0.2311
    },
    "tone": {
     "dir": -1,
@@ -488,18 +488,40 @@
    }
   },
   {
+   "title": "Anthropic shares fall as stock joins Nasdaq-100 index (ANT) - Seeking Alpha",
+   "published": "Mon, 21 Dec 2026 14:58:33 GMT",
+   "source": "seekingalpha.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.645,
+    "corroboration": 1.0,
+    "track": 1.02,
+    "track_note": "8/15",
+    "corroborated_by": 0,
+    "effective": 0.1974
+   },
+   "tone": {
+    "dir": -1,
+    "bull": [],
+    "bear": [
+     "fall"
+    ]
+   }
+  },
+  {
    "title": "4 Reasons Why Anthropic Stock (ANT) Could Double in 2027 - Yahoo Finance",
    "published": "Thu, 17 Dec 2026 20:44:00 GMT",
    "source": "finance.yahoo.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.176,
+    "recency": 0.175,
     "corroboration": 1.0,
     "track": 1.193,
     "track_note": "46/56",
     "corroborated_by": 0,
-    "effective": 0.0629
+    "effective": 0.0627
    },
    "tone": {
     "dir": 0,
@@ -508,27 +530,25 @@
    }
   },
   {
-   "title": "Why Anthropic Stock Just Dropped Again - The Motley Fool",
-   "published": "Tue, 22 Dec 2026 18:44:01 GMT",
-   "source": "fool.com",
+   "title": "Michael Burry Says He's Getting Close to Shorting Anthropic After a 27% Weekly Surge. Here's What It Means for a 65-Year-Old With $150,000 in ANT Stock - 24/7 Wall St.",
+   "published": "Mon, 21 Dec 2026 14:21:00 GMT",
+   "source": "247wallst.com",
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.965,
-    "corroboration": 1.3,
+    "recency": 0.639,
+    "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
-    "corroborated_by": 2,
+    "corroborated_by": 0,
     "effective": 0.0
    },
    "tone": {
-    "dir": 0,
+    "dir": 1,
     "bull": [
-     "gain"
+     "surge"
     ],
-    "bear": [
-     "drop"
-    ]
+    "bear": []
    }
   },
   {
@@ -538,7 +558,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.629,
+    "recency": 0.627,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -558,7 +578,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.897,
+    "recency": 0.895,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -578,53 +598,11 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.671,
-    "corroboration": 1.15,
+    "recency": 0.669,
+    "corroboration": 1.3,
     "track": 1.0,
     "track_note": "n=0 样本不足",
-    "corroborated_by": 1,
-    "effective": 0.0
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
-   "title": "Michael Burry Says He's Getting Close to Shorting Anthropic After a 27% Weekly Surge. Here's What It Means for a 65-Year-Old With $150,000 in ANT Stock - 24/7 Wall St.",
-   "published": "Mon, 21 Dec 2026 14:21:00 GMT",
-   "source": "247wallst.com",
-   "tier": 4,
-   "weight": {
-    "base": 0.0,
-    "recency": 0.641,
-    "corroboration": 1.0,
-    "track": 1.0,
-    "track_note": "n=0 样本不足",
-    "corroborated_by": 0,
-    "effective": 0.0
-   },
-   "tone": {
-    "dir": 1,
-    "bull": [
-     "surge"
-    ],
-    "bear": []
-   }
-  },
-  {
-   "title": "Amazon's and Alphabet’s Anthropic Stakes Are Up 67% Since Its IPO. Here’s What That Means for Their Stocks. - The Motley Fool",
-   "published": "Tue, 22 Dec 2026 12:15:01 GMT",
-   "source": "fool.com",
-   "tier": 4,
-   "weight": {
-    "base": 0.0,
-    "recency": 0.879,
-    "corroboration": 1.0,
-    "track": 1.0,
-    "track_note": "n=0 样本不足",
-    "corroborated_by": 0,
+    "corroborated_by": 2,
     "effective": 0.0
    },
    "tone": {
@@ -640,7 +618,27 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.681,
+    "recency": 0.679,
+    "corroboration": 1.0,
+    "track": 1.0,
+    "track_note": "n=0 样本不足",
+    "corroborated_by": 0,
+    "effective": 0.0
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "Amazon's and Alphabet’s Anthropic Stakes Are Up 67% Since Its IPO. Here’s What That Means for Their Stocks. - The Motley Fool",
+   "published": "Tue, 22 Dec 2026 12:15:01 GMT",
+   "source": "fool.com",
+   "tier": 4,
+   "weight": {
+    "base": 0.0,
+    "recency": 0.877,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -709,22 +707,16 @@
    "tier": 1
   },
   {
-   "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings - AP News",
-   "published": "Mon, 21 Dec 2026 22:58:00 GMT",
-   "source": "apnews.com",
-   "tier": 1
-  },
-  {
    "title": "EU pushes back against new US export controls on AI chips - dw.com",
    "published": "Tue, 22 Dec 2026 19:38:28 GMT",
    "source": "dw.com",
    "tier": 3
   },
   {
-   "title": "Congress passes AI chip export controls package - Nextgov/FCW",
-   "published": "Mon, 21 Dec 2026 23:33:00 GMT",
-   "source": "nextgov.com",
-   "tier": 3
+   "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings - AP News",
+   "published": "Mon, 21 Dec 2026 22:58:00 GMT",
+   "source": "apnews.com",
+   "tier": 1
   },
   {
    "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know - WSJ",
@@ -733,10 +725,16 @@
    "tier": 1
   },
   {
-   "title": "House passes AI chip export restrictions, sending bill to Trump’s desk - NBC News",
-   "published": "Mon, 21 Dec 2026 21:34:35 GMT",
-   "source": "nbcnews.com",
+   "title": "Congress passes AI chip export controls package - Nextgov/FCW",
+   "published": "Mon, 21 Dec 2026 23:33:00 GMT",
+   "source": "nextgov.com",
    "tier": 3
+  },
+  {
+   "title": "AI Stocks Tumble After Congress Passes Chip-Export Bill and It Doesn’t Make Sense - Barron's",
+   "published": "Tue, 22 Dec 2026 15:49:20 GMT",
+   "source": "barrons.com",
+   "tier": 2
   },
   {
    "title": "House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk - Yahoo Finance",
@@ -745,15 +743,9 @@
    "tier": 3
   },
   {
-   "title": "Congress Passes Stricter AI Chip Export Controls - NOTUS",
-   "published": "Tue, 22 Dec 2026 04:47:58 GMT",
-   "source": "washingtonsun.com",
-   "tier": 3
-  },
-  {
-   "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil - Sky News",
-   "published": "Tue, 22 Dec 2026 04:08:01 GMT",
-   "source": "news.sky.com",
+   "title": "House passes AI chip export restrictions, sending bill to Trump’s desk - NBC News",
+   "published": "Mon, 21 Dec 2026 21:34:35 GMT",
+   "source": "nbcnews.com",
    "tier": 3
   },
   {
@@ -761,6 +753,12 @@
    "published": "Mon, 21 Dec 2026 13:02:00 GMT",
    "source": "cbsnews.com",
    "tier": 2
+  },
+  {
+   "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil - Sky News",
+   "published": "Tue, 22 Dec 2026 04:08:01 GMT",
+   "source": "news.sky.com",
+   "tier": 3
   }
  ],
  "filings": [
@@ -3001,11 +2999,11 @@
      138.9
     ],
     [
-     "2026-12-22T16:10-05:00",
-     137.5509
+     "2026-12-22T16:20-05:00",
+     137.8
     ]
    ],
-   "total": 5076,
+   "total": 5079,
    "persisted": true
   },
   "1h": {
@@ -5492,14 +5490,14 @@
     ],
     [
      "2026-12-22T16:00-05:00",
-     137.5897
+     137.7582
     ],
     [
-     "2026-12-22T16:10-05:00",
-     137.5509
+     "2026-12-22T16:20-05:00",
+     137.8
     ]
    ],
-   "total": 1242,
+   "total": 1243,
    "persisted": true
   },
   "1d": {
@@ -5968,7 +5966,7 @@
   ],
   "buy_condition_met": false
  },
- "tone_net": -0.3368,
+ "tone_net": -0.2276,
  "signals": {
   "short": {
    "name": "短线",
@@ -6016,7 +6014,7 @@
      "id": "S_ABOVE_MID"
     },
     {
-     "t": "加权新闻口径为正（现 -0.34）",
+     "t": "加权新闻口径为正（现 -0.23）",
      "on": false,
      "live": true,
      "w": 1,
@@ -6066,7 +6064,7 @@
      "id": null
     },
     {
-     "t": "加权新闻口径为负（现 -0.34）",
+     "t": "加权新闻口径为负（现 -0.23）",
      "on": true,
      "live": true,
      "w": 1,
@@ -6254,7 +6252,7 @@
     "id": "S_ABOVE_MID"
    },
    {
-    "t": "加权新闻口径为正（现 -0.34）",
+    "t": "加权新闻口径为正（现 -0.23）",
     "on": false,
     "live": true,
     "w": 1,
@@ -6304,7 +6302,7 @@
     "id": null
    },
    {
-    "t": "加权新闻口径为负（现 -0.34）",
+    "t": "加权新闻口径为负（现 -0.23）",
     "on": true,
     "live": true,
     "w": 1,
@@ -6423,7 +6421,7 @@
    "price": 137.85,
    "state": "MECHANICAL",
    "score": -1,
-   "tone": -0.337
+   "tone": -0.228
   }
  ],
  "source_records": {
