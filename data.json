@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-22T09:30:04-05:00",
+ "generated": "2026-12-22T09:40:04-05:00",
  "errors": [],
  "quote": {
-  "price": 143.605,
+  "price": 142.01,
   "prev_close": 148.5,
-  "pct_vs_prev": -3.3,
-  "pct_vs_ipo": 73.02,
-  "pct_vs_day1_open": 28.79,
-  "day_high": 143.821,
-  "day_low": 143.511,
+  "pct_vs_prev": -4.37,
+  "pct_vs_ipo": 71.1,
+  "pct_vs_day1_open": 27.36,
+  "day_high": 146.5,
+  "day_low": 142.0,
   "high_52w": 155.99,
   "low_52w": 73.85,
-  "volume": 6817314,
-  "market_time": 1797949800,
+  "volume": 17217179,
+  "market_time": 1797950405,
   "currency": "USD",
-  "regular_close": 143.605,
+  "regular_close": 142.01,
   "extended": false,
   "day_open": null
  },
@@ -26,12 +26,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.742,
+    "recency": 0.74,
     "corroboration": 1.45,
     "track": 1.06,
     "track_note": "9/15",
     "corroborated_by": 3,
-    "effective": 1.1404
+    "effective": 1.1376
    },
    "tone": {
     "dir": 0,
@@ -46,12 +46,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.799,
+    "recency": 0.797,
     "corroboration": 1.0,
     "track": 1.191,
     "track_note": "9/11",
     "corroborated_by": 0,
-    "effective": 0.9512
+    "effective": 0.9489
    },
    "tone": {
     "dir": -1,
@@ -68,12 +68,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.738,
+    "recency": 0.736,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=3 样本不足",
     "corroborated_by": 0,
-    "effective": 0.4429
+    "effective": 0.4419
    },
    "tone": {
     "dir": 0,
@@ -88,12 +88,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.742,
+    "recency": 0.74,
     "corroboration": 1.6,
     "track": 1.182,
     "track_note": "41/51",
     "corroborated_by": 4,
-    "effective": 0.4211
+    "effective": 0.4201
    },
    "tone": {
     "dir": 0,
@@ -108,12 +108,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.694,
+    "recency": 0.693,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=4 样本不足",
     "corroborated_by": 0,
-    "effective": 0.4167
+    "effective": 0.4157
    },
    "tone": {
     "dir": 0,
@@ -128,12 +128,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.861,
+    "recency": 0.858,
     "corroboration": 1.3,
     "track": 1.182,
     "track_note": "41/51",
     "corroborated_by": 2,
-    "effective": 0.3968
+    "effective": 0.3958
    },
    "tone": {
     "dir": -1,
@@ -150,12 +150,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.931,
+    "recency": 0.928,
     "corroboration": 1.15,
     "track": 1.182,
     "track_note": "41/51",
     "corroborated_by": 1,
-    "effective": 0.3796
+    "effective": 0.3787
    },
    "tone": {
     "dir": -1,
@@ -172,12 +172,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.728,
+    "recency": 0.726,
     "corroboration": 1.6,
     "track": 1.0,
     "track_note": "n=0 样本不足",
     "corroborated_by": 4,
-    "effective": 0.3495
+    "effective": 0.3486
    },
    "tone": {
     "dir": 0,
@@ -192,12 +192,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.285,
+    "recency": 0.284,
     "corroboration": 1.15,
     "track": 1.06,
     "track_note": "9/15",
     "corroborated_by": 1,
-    "effective": 0.3476
+    "effective": 0.3468
    },
    "tone": {
     "dir": 0,
@@ -212,12 +212,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.911,
+    "recency": 0.909,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=2 样本不足",
     "corroborated_by": 1,
-    "effective": 0.3142
+    "effective": 0.3135
    },
    "tone": {
     "dir": -1,
@@ -234,12 +234,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.863,
+    "recency": 0.861,
     "corroboration": 1.0,
     "track": 1.182,
     "track_note": "41/51",
     "corroborated_by": 0,
-    "effective": 0.3061
+    "effective": 0.3054
    },
    "tone": {
     "dir": -1,
@@ -256,12 +256,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.98,
+    "recency": 0.978,
     "corroboration": 1.0,
     "track": 1.023,
     "track_note": "7/13",
     "corroborated_by": 0,
-    "effective": 0.3008
+    "effective": 0.3001
    },
    "tone": {
     "dir": 0,
@@ -276,12 +276,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.693,
+    "recency": 0.691,
     "corroboration": 1.15,
     "track": 1.182,
     "track_note": "41/51",
     "corroborated_by": 1,
-    "effective": 0.2825
+    "effective": 0.2818
    },
    "tone": {
     "dir": 0,
@@ -296,12 +296,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.785,
+    "recency": 0.783,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=3 样本不足",
     "corroborated_by": 1,
-    "effective": 0.2708
+    "effective": 0.2701
    },
    "tone": {
     "dir": -1,
@@ -318,12 +318,32 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.863,
+    "recency": 0.861,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
     "corroborated_by": 0,
-    "effective": 0.259
+    "effective": 0.2584
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "Anthropic entering the Nasdaq-100 proves profits can wait in the AI era - Yahoo Finance",
+   "published": "Mon, 21 Dec 2026 15:40:19 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.717,
+    "corroboration": 1.0,
+    "track": 1.182,
+    "track_note": "41/51",
+    "corroborated_by": 0,
+    "effective": 0.2545
    },
    "tone": {
     "dir": 0,
@@ -338,12 +358,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.72,
+    "recency": 0.719,
     "corroboration": 1.0,
     "track": 1.18,
     "track_note": "12/15",
     "corroborated_by": 0,
-    "effective": 0.2551
+    "effective": 0.2544
    },
    "tone": {
     "dir": -1,
@@ -354,38 +374,18 @@
    }
   },
   {
-   "title": "Anthropic entering the Nasdaq-100 proves profits can wait in the AI era - Yahoo Finance",
-   "published": "Mon, 21 Dec 2026 15:40:19 GMT",
-   "source": "finance.yahoo.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.719,
-    "corroboration": 1.0,
-    "track": 1.182,
-    "track_note": "41/51",
-    "corroborated_by": 0,
-    "effective": 0.2551
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
    "title": "Should You Buy Anthropic Stock Ahead of 2027? The Answer Might Surprise You. - Nasdaq",
    "published": "Fri, 18 Dec 2026 11:32:00 GMT",
    "source": "nasdaq.com",
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.24,
+    "recency": 0.239,
     "corroboration": 1.0,
     "track": 1.06,
     "track_note": "9/15",
     "corroborated_by": 0,
-    "effective": 0.2539
+    "effective": 0.2533
    },
    "tone": {
     "dir": 0,
@@ -400,12 +400,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.797,
+    "recency": 0.795,
     "corroboration": 1.0,
     "track": 1.023,
     "track_note": "7/13",
     "corroborated_by": 0,
-    "effective": 0.2446
+    "effective": 0.244
    },
    "tone": {
     "dir": 1,
@@ -422,12 +422,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.183,
+    "recency": 0.182,
     "corroboration": 1.0,
     "track": 1.06,
     "track_note": "9/15",
     "corroborated_by": 0,
-    "effective": 0.1937
+    "effective": 0.1932
    },
    "tone": {
     "dir": 0,
@@ -447,7 +447,7 @@
     "track": 1.182,
     "track_note": "41/51",
     "corroborated_by": 1,
-    "effective": 0.0789
+    "effective": 0.0787
    },
    "tone": {
     "dir": 0,
@@ -462,12 +462,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.062,
+    "recency": 0.061,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=2 样本不足",
     "corroborated_by": 0,
-    "effective": 0.0185
+    "effective": 0.0184
    },
    "tone": {
     "dir": -1,
@@ -484,7 +484,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.706,
+    "recency": 0.704,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -506,7 +506,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.738,
+    "recency": 0.737,
     "corroboration": 1.45,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -526,7 +526,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.987,
+    "recency": 0.985,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -566,7 +566,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.968,
+    "recency": 0.966,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -586,7 +586,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.746,
+    "recency": 0.744,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -606,7 +606,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.398,
+    "recency": 0.397,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -626,7 +626,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.708,
+    "recency": 0.707,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -645,31 +645,25 @@
    "symbol": "^NDX",
    "label": "纳斯达克 100",
    "kind": "sector",
-   "price": 27897.916,
-   "pct": 8.43
+   "price": 27467.338,
+   "pct": 6.76
   },
   {
    "symbol": "NVDA",
    "label": "英伟达（AI 同业）",
    "kind": "peer",
-   "price": 135.12,
-   "pct": 13.34
+   "price": 135.26,
+   "pct": 13.45
   },
   {
    "symbol": "^TNX",
    "label": "美债 10 年期收益率",
    "kind": "rates",
-   "price": 5.024,
-   "pct": 2.64
+   "price": 5.02,
+   "pct": 2.55
   }
  ],
  "policy": [
-  {
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal - BBC",
-   "published": "Tue, 22 Dec 2026 12:47:12 GMT",
-   "source": "bbc.com",
-   "tier": 2
-  },
   {
    "title": "Chip stocks fall after House passes bill tightening AI export controls - CNBC",
    "published": "Tue, 22 Dec 2026 07:49:33 GMT",
@@ -677,16 +671,22 @@
    "tier": 2
   },
   {
-   "title": "US House approves broad chips export-control legislation, sends bill to Trump - Reuters",
-   "published": "Tue, 22 Dec 2026 10:33:10 GMT",
-   "source": "reuters.com",
-   "tier": 1
+   "title": "China and EU criticise US move to restrict AI chip exports - BBC",
+   "published": "Tue, 22 Dec 2026 14:04:29 GMT",
+   "source": "bbc.com",
+   "tier": 2
   },
   {
    "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls - NPR",
    "published": "Tue, 22 Dec 2026 13:19:50 GMT",
    "source": "npr.org",
    "tier": 2
+  },
+  {
+   "title": "US House approves broad chips export-control legislation, sends bill to Trump - Reuters",
+   "published": "Tue, 22 Dec 2026 10:33:10 GMT",
+   "source": "reuters.com",
+   "tier": 1
   },
   {
    "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings - AP News",
@@ -707,15 +707,21 @@
    "tier": 3
   },
   {
+   "title": "House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk - Yahoo Finance",
+   "published": "Tue, 22 Dec 2026 09:25:53 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3
+  },
+  {
    "title": "Congress Passes Stricter AI Chip Export Controls - NOTUS",
    "published": "Tue, 22 Dec 2026 04:47:58 GMT",
    "source": "washingtonsun.com",
    "tier": 3
   },
   {
-   "title": "House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk - Yahoo Finance",
-   "published": "Tue, 22 Dec 2026 09:25:53 GMT",
-   "source": "finance.yahoo.com",
+   "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil - Sky News",
+   "published": "Tue, 22 Dec 2026 04:08:01 GMT",
+   "source": "news.sky.com",
    "tier": 3
   },
   {
@@ -725,27 +731,21 @@
    "tier": 2
   },
   {
-   "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil - Sky News",
-   "published": "Tue, 22 Dec 2026 04:08:01 GMT",
-   "source": "news.sky.com",
-   "tier": 3
-  },
-  {
    "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump - The Guardian",
    "published": "Mon, 21 Dec 2026 21:56:00 GMT",
    "source": "theguardian.com",
    "tier": 2
   },
   {
-   "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - ABC News - Breaking News, Latest News and Videos",
-   "published": "Sun, 20 Dec 2026 20:24:28 GMT",
-   "source": "abcnews.com",
-   "tier": 3
-  },
-  {
    "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout - CNBC",
    "published": "Mon, 21 Dec 2026 19:15:23 GMT",
    "source": "cnbc.com",
+   "tier": 2
+  },
+  {
+   "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill - NPR",
+   "published": "Mon, 21 Dec 2026 22:29:58 GMT",
+   "source": "npr.org",
    "tier": 2
   }
  ],
@@ -3159,11 +3159,11 @@
      143.763
     ],
     [
-     "2026-12-22T09:30-05:00",
-     143.542
+     "2026-12-22T09:40-05:00",
+     142.0001
     ]
    ],
-   "total": 4958,
+   "total": 4960,
    "persisted": true
   },
   "1h": {
@@ -5561,11 +5561,11 @@
      143.78
     ],
     [
-     "2026-12-22T09:30-05:00",
-     143.542
+     "2026-12-22T09:40-05:00",
+     142.005
     ]
    ],
-   "total": 1196,
+   "total": 1197,
    "persisted": true
   },
   "1d": {
@@ -5657,9 +5657,13 @@
     [
      "2026-12-21T09:30-05:00",
      148.5
+    ],
+    [
+     "2026-12-22T09:30-05:00",
+     142.005
     ]
    ],
-   "total": 22,
+   "total": 23,
    "persisted": true
   },
   "1wk": {
@@ -5689,8 +5693,8 @@
      148.5
     ],
     [
-     "2026-12-22T09:30-05:00",
-     143.542
+     "2026-12-22T09:40-05:00",
+     142.0
     ]
    ],
    "total": 7,
@@ -5703,8 +5707,8 @@
      155.07
     ],
     [
-     "2026-12-22T09:30-05:00",
-     143.542
+     "2026-12-22T09:40-05:00",
+     142.005
     ]
    ],
    "total": 2,
@@ -5989,13 +5993,20 @@
    }
   }
  },
- "alerts": [],
+ "alerts": [
+  {
+   "level": "low",
+   "code": "SMALL_DOWN",
+   "message": "小跌 -4.37%",
+   "action": "记录，不推送。"
+  }
+ ],
  "read": {
   "state": "ABOVE_OPEN",
   "headline": "站在首日开盘价上方",
   "evidence": [
-   "现价 $143.60：较发行价 $83 +73.0%，较首日开盘 $111.50 +28.8%",
-   "较上市后最高 $155.99 回撤 7.9%",
+   "现价 $142.01：较发行价 $83 +71.1%，较首日开盘 $111.50 +27.4%",
+   "较上市后最高 $155.99 回撤 9.0%",
    "一、二级信源基本面消息：无",
    "已解禁 618M 股，为 IPO 流通盘 980M 的 63%"
   ],
@@ -6039,7 +6050,7 @@
    "note": "全部以当日开盘为参照，首日也成立。相对强弱把大盘波动和个股问题分开。",
    "positive": [
     {
-     "t": "日内跌幅 ≥4% 且无基本面消息（现 +28.79%，自当日开盘）",
+     "t": "日内跌幅 ≥4% 且无基本面消息（现 +27.36%，自当日开盘）",
      "on": false,
      "live": true,
      "w": 2,
@@ -6047,7 +6058,7 @@
      "id": "S_DROP"
     },
     {
-     "t": "跌幅主要来自大盘而非个股（ANT +28.8% vs 纳指100 +8.4%，相对强弱 +20.4）",
+     "t": "跌幅主要来自大盘而非个股（ANT +27.4% vs 纳指100 +6.8%，相对强弱 +20.6）",
      "on": false,
      "live": true,
      "w": 3,
@@ -6081,7 +6092,7 @@
    ],
    "negative": [
     {
-     "t": "日内涨幅 ≥4%（现 +28.79%，短线追高）",
+     "t": "日内涨幅 ≥4%（现 +27.36%，短线追高）",
      "on": true,
      "live": true,
      "w": 1,
@@ -6089,7 +6100,7 @@
      "id": "S_CHASE"
     },
     {
-     "t": "显著跑输大盘（相对强弱 +20.4，个股自身问题）",
+     "t": "显著跑输大盘（相对强弱 +20.6，个股自身问题）",
      "on": false,
      "live": true,
      "w": 3,
@@ -6129,15 +6140,15 @@
      "id": null
     }
    ],
-   "intraday_pct": 28.79,
-   "ndx_pct": 8.43,
-   "rel": 20.36,
-   "tnx": 5.024,
+   "intraday_pct": 27.36,
+   "ndx_pct": 6.76,
+   "rel": 20.6,
+   "tnx": 5.02,
    "live_refs": {
     "ipo": 83.0,
     "open": 111.5,
-    "mid": 143.666,
-    "ndx": 8.43,
+    "mid": 144.25,
+    "ndx": 6.76,
     "small": 4.0,
     "high": 155.99,
     "bad": false
@@ -6197,7 +6208,7 @@
      "id": "L_DRAWDOWN"
     },
     {
-     "t": "EV/Sales < 15×（现 38×）",
+     "t": "EV/Sales < 15×（现 37×）",
      "on": false,
      "live": false,
      "w": 2,
@@ -6231,7 +6242,7 @@
      "id": null
     },
     {
-     "t": "市销率 43× 高于 30×",
+     "t": "市销率 42× 高于 30×",
      "on": true,
      "live": false,
      "w": 2,
@@ -6254,12 +6265,12 @@
     "rev_annual": 44322666666.666664,
     "cash": 232351000000.0
    },
-   "ps": 42.9,
+   "ps": 42.4,
    "pending_shares": 9897000000,
    "op_margin": -3.8,
    "ocf": 6569,
-   "ev_sales": 37.6,
-   "cash_pct": 12.2,
+   "ev_sales": 37.1,
+   "cash_pct": 12.4,
    "compute_share": 56.6
   }
  },
@@ -6277,7 +6288,7 @@
   "note": "全部以当日开盘为参照，首日也成立。相对强弱把大盘波动和个股问题分开。",
   "positive": [
    {
-    "t": "日内跌幅 ≥4% 且无基本面消息（现 +28.79%，自当日开盘）",
+    "t": "日内跌幅 ≥4% 且无基本面消息（现 +27.36%，自当日开盘）",
     "on": false,
     "live": true,
     "w": 2,
@@ -6285,7 +6296,7 @@
     "id": "S_DROP"
    },
    {
-    "t": "跌幅主要来自大盘而非个股（ANT +28.8% vs 纳指100 +8.4%，相对强弱 +20.4）",
+    "t": "跌幅主要来自大盘而非个股（ANT +27.4% vs 纳指100 +6.8%，相对强弱 +20.6）",
     "on": false,
     "live": true,
     "w": 3,
@@ -6319,7 +6330,7 @@
   ],
   "negative": [
    {
-    "t": "日内涨幅 ≥4%（现 +28.79%，短线追高）",
+    "t": "日内涨幅 ≥4%（现 +27.36%，短线追高）",
     "on": true,
     "live": true,
     "w": 1,
@@ -6327,7 +6338,7 @@
     "id": "S_CHASE"
    },
    {
-    "t": "显著跑输大盘（相对强弱 +20.4，个股自身问题）",
+    "t": "显著跑输大盘（相对强弱 +20.6，个股自身问题）",
     "on": false,
     "live": true,
     "w": 3,
@@ -6367,15 +6378,15 @@
     "id": null
    }
   ],
-  "intraday_pct": 28.79,
-  "ndx_pct": 8.43,
-  "rel": 20.36,
-  "tnx": 5.024,
+  "intraday_pct": 27.36,
+  "ndx_pct": 6.76,
+  "rel": 20.6,
+  "tnx": 5.02,
   "live_refs": {
    "ipo": 83.0,
    "open": 111.5,
-   "mid": 143.666,
-   "ndx": 8.43,
+   "mid": 144.25,
+   "ndx": 6.76,
    "small": 4.0,
    "high": 155.99,
    "bad": false
@@ -6475,7 +6486,7 @@
   },
   {
    "h": "2026-12-22 09:00",
-   "price": 143.605,
+   "price": 142.01,
    "state": "ABOVE_OPEN",
    "score": -1,
    "tone": -0.336
@@ -6543,8 +6554,8 @@
    "hits": 1
   },
   "benzinga.com": {
-   "n": 15,
-   "hits": 8
+   "n": 16,
+   "hits": 9
   },
   "tipranks.com": {
    "n": 7,
@@ -6656,7 +6667,7 @@
   "recency": "0.5 ^ (age_hours / 48)",
   "corroboration": "1 + 0.15 x (independent sources carrying the same story), capped 1.6x",
   "track_record": "0.7..1.3x from hit rate; frozen at 1.0 until n>=5. A 'hit' = this source published an item that was followed within 24h by a move of 4% or more. It measures surfacing market-moving information, not being right.",
-  "pending_observations": 17
+  "pending_observations": 16
  },
  "next_unlock": {
   "date": "2027-01-05",
