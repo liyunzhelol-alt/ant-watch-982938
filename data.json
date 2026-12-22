@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T16:20:04-05:00",
+ "generated": "2026-12-22T16:30:04-05:00",
  "errors": [],
  "quote": {
   "price": 137.85,
@@ -26,12 +26,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.968,
+    "recency": 0.965,
     "corroboration": 1.15,
     "track": 1.075,
     "track_note": "10/16",
     "corroborated_by": 1,
-    "effective": 1.1964
+    "effective": 1.1935
    },
    "tone": {
     "dir": 0,
@@ -50,12 +50,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.629,
+    "recency": 0.628,
     "corroboration": 1.0,
     "track": 1.18,
     "track_note": "4/5",
     "corroborated_by": 0,
-    "effective": 0.4455
+    "effective": 0.4444
    },
    "tone": {
     "dir": 0,
@@ -70,12 +70,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.669,
+    "recency": 0.667,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=3 样本不足",
     "corroborated_by": 0,
-    "effective": 0.4013
+    "effective": 0.4003
    },
    "tone": {
     "dir": 0,
@@ -90,12 +90,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.968,
+    "recency": 0.965,
     "corroboration": 1.15,
     "track": 1.193,
     "track_note": "46/56",
     "corroborated_by": 1,
-    "effective": 0.3983
+    "effective": 0.3973
    },
    "tone": {
     "dir": 0,
@@ -114,12 +114,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.672,
+    "recency": 0.671,
     "corroboration": 1.45,
     "track": 1.193,
     "track_note": "46/56",
     "corroborated_by": 3,
-    "effective": 0.3488
+    "effective": 0.348
    },
    "tone": {
     "dir": 0,
@@ -134,12 +134,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.975,
+    "recency": 0.973,
     "corroboration": 1.0,
     "track": 1.18,
     "track_note": "12/15",
     "corroborated_by": 0,
-    "effective": 0.3452
+    "effective": 0.3443
    },
    "tone": {
     "dir": 1,
@@ -156,12 +156,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.317,
+    "recency": 0.316,
     "corroboration": 1.0,
     "track": 1.075,
     "track_note": "10/16",
     "corroborated_by": 0,
-    "effective": 0.341
+    "effective": 0.3402
    },
    "tone": {
     "dir": 0,
@@ -176,12 +176,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.78,
+    "recency": 0.778,
     "corroboration": 1.15,
     "track": 1.193,
     "track_note": "46/56",
     "corroborated_by": 1,
-    "effective": 0.3209
+    "effective": 0.3201
    },
    "tone": {
     "dir": -1,
@@ -198,12 +198,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.902,
+    "recency": 0.9,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=2 样本不足",
     "corroborated_by": 1,
-    "effective": 0.3112
+    "effective": 0.3105
    },
    "tone": {
     "dir": -1,
@@ -220,12 +220,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.986,
+    "recency": 0.984,
     "corroboration": 1.0,
     "track": 1.02,
     "track_note": "8/15",
     "corroborated_by": 0,
-    "effective": 0.3018
+    "effective": 0.3011
    },
    "tone": {
     "dir": 0,
@@ -244,12 +244,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.843,
+    "recency": 0.841,
     "corroboration": 1.0,
     "track": 1.193,
     "track_note": "46/56",
     "corroborated_by": 0,
-    "effective": 0.3017
+    "effective": 0.301
    },
    "tone": {
     "dir": -1,
@@ -266,12 +266,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.837,
+    "recency": 0.835,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=1 样本不足",
     "corroborated_by": 1,
-    "effective": 0.2886
+    "effective": 0.2879
    },
    "tone": {
     "dir": 0,
@@ -286,12 +286,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.919,
+    "recency": 0.917,
     "corroboration": 1.0,
     "track": 1.037,
     "track_note": "9/16",
     "corroborated_by": 0,
-    "effective": 0.2861
+    "effective": 0.2854
    },
    "tone": {
     "dir": -1,
@@ -313,7 +313,7 @@
     "track": 1.075,
     "track_note": "10/16",
     "corroborated_by": 0,
-    "effective": 0.2777
+    "effective": 0.2771
    },
    "tone": {
     "dir": 0,
@@ -328,12 +328,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.906,
+    "recency": 0.904,
     "corroboration": 1.0,
     "track": 1.02,
     "track_note": "8/15",
     "corroborated_by": 0,
-    "effective": 0.2773
+    "effective": 0.2766
    },
    "tone": {
     "dir": 0,
@@ -348,12 +348,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.628,
+    "recency": 0.626,
     "corroboration": 1.15,
     "track": 1.193,
     "track_note": "46/56",
     "corroborated_by": 1,
-    "effective": 0.2582
+    "effective": 0.2576
    },
    "tone": {
     "dir": 0,
@@ -368,12 +368,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.66,
+    "recency": 0.658,
     "corroboration": 1.3,
     "track": 1.0,
     "track_note": "n=1 样本不足",
     "corroborated_by": 2,
-    "effective": 0.2573
+    "effective": 0.2567
    },
    "tone": {
     "dir": 0,
@@ -388,12 +388,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.782,
+    "recency": 0.78,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
     "corroborated_by": 0,
-    "effective": 0.2346
+    "effective": 0.234
    },
    "tone": {
     "dir": -1,
@@ -410,12 +410,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.654,
+    "recency": 0.652,
     "corroboration": 1.0,
     "track": 1.193,
     "track_note": "46/56",
     "corroborated_by": 0,
-    "effective": 0.2339
+    "effective": 0.2334
    },
    "tone": {
     "dir": -1,
@@ -432,12 +432,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.217,
+    "recency": 0.216,
     "corroboration": 1.0,
     "track": 1.075,
     "track_note": "10/16",
     "corroborated_by": 0,
-    "effective": 0.2333
+    "effective": 0.2327
    },
    "tone": {
     "dir": 0,
@@ -452,12 +452,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.652,
+    "recency": 0.65,
     "corroboration": 1.0,
     "track": 1.193,
     "track_note": "46/56",
     "corroborated_by": 0,
-    "effective": 0.2332
+    "effective": 0.2326
    },
    "tone": {
     "dir": 0,
@@ -472,12 +472,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.653,
+    "recency": 0.651,
     "corroboration": 1.0,
     "track": 1.18,
     "track_note": "12/15",
     "corroborated_by": 0,
-    "effective": 0.2311
+    "effective": 0.2305
    },
    "tone": {
     "dir": -1,
@@ -494,12 +494,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.645,
+    "recency": 0.644,
     "corroboration": 1.0,
     "track": 1.02,
     "track_note": "8/15",
     "corroborated_by": 0,
-    "effective": 0.1974
+    "effective": 0.1969
    },
    "tone": {
     "dir": -1,
@@ -521,7 +521,7 @@
     "track": 1.193,
     "track_note": "46/56",
     "corroborated_by": 0,
-    "effective": 0.0627
+    "effective": 0.0626
    },
    "tone": {
     "dir": 0,
@@ -536,7 +536,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.639,
+    "recency": 0.638,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -558,7 +558,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.627,
+    "recency": 0.626,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -578,7 +578,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.895,
+    "recency": 0.892,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -598,7 +598,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.669,
+    "recency": 0.667,
     "corroboration": 1.3,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -618,7 +618,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.679,
+    "recency": 0.677,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -638,7 +638,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.877,
+    "recency": 0.875,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -2999,11 +2999,15 @@
      138.9
     ],
     [
-     "2026-12-22T16:20-05:00",
-     137.8
+     "2026-12-22T16:25-05:00",
+     138.48
+    ],
+    [
+     "2026-12-22T16:30-05:00",
+     138.4782
     ]
    ],
-   "total": 5079,
+   "total": 5082,
    "persisted": true
   },
   "1h": {
@@ -5490,14 +5494,18 @@
     ],
     [
      "2026-12-22T16:00-05:00",
-     137.7582
+     138.48
     ],
     [
      "2026-12-22T16:20-05:00",
      137.8
+    ],
+    [
+     "2026-12-22T16:30-05:00",
+     138.48
     ]
    ],
-   "total": 1243,
+   "total": 1244,
    "persisted": true
   },
   "1d": {
