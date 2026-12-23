@@ -1,48 +1,24 @@
 {
- "generated": "2026-12-23T11:00:05-05:00",
+ "generated": "2026-12-23T11:10:05-05:00",
  "errors": [],
  "quote": {
-  "price": 149.45,
+  "price": 149.43,
   "prev_close": 148.5,
-  "pct_vs_prev": 0.64,
-  "pct_vs_ipo": 80.06,
-  "pct_vs_day1_open": 34.04,
+  "pct_vs_prev": 0.63,
+  "pct_vs_ipo": 80.04,
+  "pct_vs_day1_open": 34.02,
   "day_high": 152.4,
   "day_low": 140.45,
   "high_52w": 155.99,
   "low_52w": 73.85,
-  "volume": 73269244,
-  "market_time": 1798041604,
+  "volume": 76120546,
+  "market_time": 1798042205,
   "currency": "USD",
-  "regular_close": 149.45,
+  "regular_close": 149.43,
   "extended": false,
   "day_open": null
  },
  "news": [
-  {
-   "title": "Why Anthropic Stock Just Dropped Again - Nasdaq",
-   "published": "Tue, 22 Dec 2026 19:04:00 GMT",
-   "source": "nasdaq.com",
-   "tier": 1,
-   "weight": {
-    "base": 1.0,
-    "recency": 0.739,
-    "corroboration": 1.3,
-    "track": 1.075,
-    "track_note": "10/16",
-    "corroborated_by": 2,
-    "effective": 1.0329
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [
-     "gain"
-    ],
-    "bear": [
-     "drop"
-    ]
-   }
-  },
   {
    "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test - Reuters",
    "published": "Mon, 21 Dec 2026 22:56:17 GMT",
@@ -50,12 +26,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.553,
+    "recency": 0.551,
     "corroboration": 1.0,
     "track": 1.2,
     "track_note": "10/12",
     "corroborated_by": 0,
-    "effective": 0.6632
+    "effective": 0.6616
    },
    "tone": {
     "dir": -1,
@@ -66,18 +42,64 @@
    }
   },
   {
+   "title": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak - Bloomberg.com",
+   "published": "Mon, 21 Dec 2026 21:04:10 GMT",
+   "source": "bloomberg.com",
+   "tier": 1,
+   "weight": {
+    "base": 1.0,
+    "recency": 0.537,
+    "corroboration": 1.0,
+    "track": 1.214,
+    "track_note": "6/7",
+    "corroborated_by": 0,
+    "effective": 0.6517
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [
+     "win"
+    ],
+    "bear": [
+     "drop"
+    ]
+   }
+  },
+  {
+   "title": "Anthropic Stock Can Gain Another 30%, According to Citi - Barron's",
+   "published": "Wed, 23 Dec 2026 15:09:00 GMT",
+   "source": "barrons.com",
+   "tier": 2,
+   "weight": {
+    "base": 0.6,
+    "recency": 0.985,
+    "corroboration": 1.0,
+    "track": 1.1,
+    "track_note": "4/6",
+    "corroborated_by": 0,
+    "effective": 0.6504
+   },
+   "tone": {
+    "dir": 1,
+    "bull": [
+     "gain"
+    ],
+    "bear": []
+   }
+  },
+  {
    "title": "Anthropic Stock Can’t Hold Its $2 Trillion Valuation—and That Makes Total Sense - Barron's",
    "published": "Tue, 22 Dec 2026 18:21:00 GMT",
    "source": "barrons.com",
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.731,
+    "recency": 0.73,
     "corroboration": 1.0,
-    "track": 1.06,
-    "track_note": "3/5",
+    "track": 1.1,
+    "track_note": "4/6",
     "corroborated_by": 0,
-    "effective": 0.4652
+    "effective": 0.4816
    },
    "tone": {
     "dir": 0,
@@ -92,12 +114,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.984,
+    "recency": 0.981,
     "corroboration": 1.15,
     "track": 1.195,
     "track_note": "47/57",
     "corroborated_by": 1,
-    "effective": 0.4054
+    "effective": 0.4044
    },
    "tone": {
     "dir": 0,
@@ -116,12 +138,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.989,
+    "recency": 0.987,
     "corroboration": 1.0,
     "track": 1.18,
     "track_note": "12/15",
     "corroborated_by": 0,
-    "effective": 0.3502
+    "effective": 0.3493
    },
    "tone": {
     "dir": 0,
@@ -134,18 +156,58 @@
    }
   },
   {
+   "title": "Dan Ives sees Anthropic stock hitting $200, but there's a catch - Yahoo Finance",
+   "published": "Wed, 23 Dec 2026 13:09:48 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.958,
+    "corroboration": 1.0,
+    "track": 1.195,
+    "track_note": "47/57",
+    "corroborated_by": 0,
+    "effective": 0.3432
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "Anthropic Stock: Key Dates To Watch After Its Nasdaq 100 Entry - Investopedia",
+   "published": "Mon, 21 Dec 2026 17:29:00 GMT",
+   "source": "investopedia.com",
+   "tier": 2,
+   "weight": {
+    "base": 0.6,
+    "recency": 0.51,
+    "corroboration": 1.0,
+    "track": 1.0,
+    "track_note": "n=3 样本不足",
+    "corroborated_by": 0,
+    "effective": 0.3057
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
    "title": "Why Anthropic Stock Just Dropped Again - Yahoo Finance",
    "published": "Tue, 22 Dec 2026 19:04:01 GMT",
    "source": "finance.yahoo.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.739,
-    "corroboration": 1.3,
+    "recency": 0.737,
+    "corroboration": 1.15,
     "track": 1.195,
     "track_note": "47/57",
-    "corroborated_by": 2,
-    "effective": 0.3444
+    "corroborated_by": 1,
+    "effective": 0.3039
    },
    "tone": {
     "dir": 0,
@@ -158,100 +220,18 @@
    }
   },
   {
-   "title": "Dan Ives sees Anthropic stock hitting $200, but there's a catch - Yahoo Finance",
-   "published": "Wed, 23 Dec 2026 13:09:48 GMT",
-   "source": "finance.yahoo.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.96,
-    "corroboration": 1.0,
-    "track": 1.195,
-    "track_note": "47/57",
-    "corroborated_by": 0,
-    "effective": 0.344
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
-   "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors - CNBC",
-   "published": "Mon, 21 Dec 2026 13:15:01 GMT",
-   "source": "cnbc.com",
-   "tier": 2,
-   "weight": {
-    "base": 0.6,
-    "recency": 0.481,
-    "corroboration": 1.0,
-    "track": 1.18,
-    "track_note": "4/5",
-    "corroborated_by": 0,
-    "effective": 0.3402
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
-   "title": "Stock Market Today: Dow Rises Ahead Of Key Inflation Report; Anthropic Bounces After Sell-Off (Live Coverage) - Investor's Business Daily",
-   "published": "Wed, 23 Dec 2026 12:59:00 GMT",
-   "source": "investors.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.957,
-    "corroboration": 1.0,
-    "track": 1.18,
-    "track_note": "12/15",
-    "corroborated_by": 0,
-    "effective": 0.3389
-   },
-   "tone": {
-    "dir": -1,
-    "bull": [],
-    "bear": [
-     "sell-off"
-    ]
-   }
-  },
-  {
-   "title": "Anthropic Stock: Key Dates To Watch After Its Nasdaq 100 Entry - Investopedia",
-   "published": "Mon, 21 Dec 2026 17:29:00 GMT",
-   "source": "investopedia.com",
-   "tier": 2,
-   "weight": {
-    "base": 0.6,
-    "recency": 0.511,
-    "corroboration": 1.0,
-    "track": 1.0,
-    "track_note": "n=3 样本不足",
-    "corroborated_by": 0,
-    "effective": 0.3065
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
    "title": "Anthropic AI agents cheated, hid evidence and produced 600K-word confessions (ANT) - Seeking Alpha",
    "published": "Wed, 23 Dec 2026 11:12:14 GMT",
    "source": "seekingalpha.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.933,
+    "recency": 0.931,
     "corroboration": 1.0,
     "track": 1.053,
     "track_note": "10/17",
     "corroborated_by": 0,
-    "effective": 0.2947
+    "effective": 0.294
    },
    "tone": {
     "dir": 0,
@@ -271,7 +251,7 @@
     "track": 1.075,
     "track_note": "10/16",
     "corroborated_by": 0,
-    "effective": 0.2605
+    "effective": 0.2598
    },
    "tone": {
     "dir": 0,
@@ -286,12 +266,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.644,
+    "recency": 0.642,
     "corroboration": 1.0,
     "track": 1.195,
     "track_note": "47/57",
     "corroborated_by": 0,
-    "effective": 0.2308
+    "effective": 0.2302
    },
    "tone": {
     "dir": -1,
@@ -308,12 +288,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.737,
+    "recency": 0.735,
     "corroboration": 1.0,
     "track": 1.043,
     "track_note": "4/7",
     "corroborated_by": 0,
-    "effective": 0.2306
+    "effective": 0.23
    },
    "tone": {
     "dir": 0,
@@ -333,27 +313,7 @@
     "track": 1.075,
     "track_note": "10/16",
     "corroborated_by": 0,
-    "effective": 0.2121
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
-   "title": "Anthropic Stockholders: Circle January 5 if You Own ANT Stock - Yahoo Finance",
-   "published": "Mon, 21 Dec 2026 13:03:58 GMT",
-   "source": "finance.yahoo.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.479,
-    "corroboration": 1.15,
-    "track": 1.195,
-    "track_note": "47/57",
-    "corroborated_by": 1,
-    "effective": 0.1975
+    "effective": 0.2116
    },
    "tone": {
     "dir": 0,
@@ -368,12 +328,32 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.513,
-    "corroboration": 1.0,
+    "recency": 0.512,
+    "corroboration": 1.15,
     "track": 1.195,
     "track_note": "47/57",
-    "corroborated_by": 0,
-    "effective": 0.184
+    "corroborated_by": 1,
+    "effective": 0.2111
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "Anthropic Stockholders: Circle January 5 if You Own ANT Stock - Yahoo Finance",
+   "published": "Mon, 21 Dec 2026 13:03:58 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.478,
+    "corroboration": 1.15,
+    "track": 1.195,
+    "track_note": "47/57",
+    "corroborated_by": 1,
+    "effective": 0.1971
    },
    "tone": {
     "dir": 0,
@@ -388,12 +368,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.499,
+    "recency": 0.498,
     "corroboration": 1.0,
     "track": 1.195,
     "track_note": "47/57",
     "corroborated_by": 0,
-    "effective": 0.1789
+    "effective": 0.1785
    },
    "tone": {
     "dir": -1,
@@ -404,18 +384,40 @@
    }
   },
   {
+   "title": "Why is Anthropic stock falling ahead of its Nasdaq 100 inclusion? - TradingView",
+   "published": "Mon, 21 Dec 2026 12:59:09 GMT",
+   "source": "tradingview.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.478,
+    "corroboration": 1.0,
+    "track": 1.233,
+    "track_note": "8/9",
+    "corroborated_by": 0,
+    "effective": 0.1767
+   },
+   "tone": {
+    "dir": -1,
+    "bull": [],
+    "bear": [
+     "fall"
+    ]
+   }
+  },
+  {
    "title": "Anthropic Stock: Why Nasdaq 100 Boost Could Fade As More Shares Unlock - Investor's Business Daily",
    "published": "Mon, 21 Dec 2026 15:48:00 GMT",
    "source": "investors.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.499,
+    "recency": 0.497,
     "corroboration": 1.0,
     "track": 1.18,
     "track_note": "12/15",
     "corroborated_by": 0,
-    "effective": 0.1765
+    "effective": 0.1761
    },
    "tone": {
     "dir": -1,
@@ -432,12 +434,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.483,
+    "recency": 0.482,
     "corroboration": 1.0,
     "track": 1.195,
     "track_note": "47/57",
     "corroborated_by": 0,
-    "effective": 0.1731
+    "effective": 0.1727
    },
    "tone": {
     "dir": -1,
@@ -454,12 +456,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.46,
+    "recency": 0.459,
     "corroboration": 1.0,
     "track": 1.195,
     "track_note": "47/57",
     "corroborated_by": 0,
-    "effective": 0.165
+    "effective": 0.1646
    },
    "tone": {
     "dir": 0,
@@ -474,12 +476,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.493,
+    "recency": 0.491,
     "corroboration": 1.0,
     "track": 1.053,
     "track_note": "10/17",
     "corroborated_by": 0,
-    "effective": 0.1556
+    "effective": 0.1552
    },
    "tone": {
     "dir": -1,
@@ -496,12 +498,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.273,
+    "recency": 0.272,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=2 样本不足",
     "corroborated_by": 0,
-    "effective": 0.0818
+    "effective": 0.0816
    },
    "tone": {
     "dir": 0,
@@ -521,34 +523,12 @@
     "track": 1.195,
     "track_note": "47/57",
     "corroborated_by": 0,
-    "effective": 0.048
+    "effective": 0.0479
    },
    "tone": {
     "dir": 0,
     "bull": [],
     "bear": []
-   }
-  },
-  {
-   "title": "Anthropic’s first share lockup period is expiring: What it means for ANT stock - Fast Company",
-   "published": "Mon, 14 Dec 2026 08:00:00 GMT",
-   "source": "fastcompany.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.039,
-    "corroboration": 1.0,
-    "track": 1.0,
-    "track_note": "n=2 样本不足",
-    "corroborated_by": 0,
-    "effective": 0.0118
-   },
-   "tone": {
-    "dir": -1,
-    "bull": [],
-    "bear": [
-     "lockup"
-    ]
    }
   },
   {
@@ -558,7 +538,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.977,
+    "recency": 0.974,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -578,7 +558,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.488,
+    "recency": 0.487,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -594,13 +574,57 @@
    }
   },
   {
+   "title": "Why Anthropic Stock Is Down Today - The Motley Fool",
+   "published": "Mon, 21 Dec 2026 17:30:02 GMT",
+   "source": "fool.com",
+   "tier": 4,
+   "weight": {
+    "base": 0.0,
+    "recency": 0.51,
+    "corroboration": 1.15,
+    "track": 1.0,
+    "track_note": "n=0 样本不足",
+    "corroborated_by": 1,
+    "effective": 0.0
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "Why Anthropic Stock Just Dropped Again - The Motley Fool",
+   "published": "Tue, 22 Dec 2026 18:44:01 GMT",
+   "source": "fool.com",
+   "tier": 4,
+   "weight": {
+    "base": 0.0,
+    "recency": 0.734,
+    "corroboration": 1.15,
+    "track": 1.0,
+    "track_note": "n=0 样本不足",
+    "corroborated_by": 1,
+    "effective": 0.0
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [
+     "gain"
+    ],
+    "bear": [
+     "drop"
+    ]
+   }
+  },
+  {
    "title": "Dan Ives Just Set a $200 Bull Case for Anthropic. Today ANT Stock Is Climbing 7% as He Says It Keeps Shipping Product 'Without Cutting Price' - 24/7 Wall St.",
    "published": "Wed, 23 Dec 2026 14:51:00 GMT",
    "source": "247wallst.com",
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.983,
+    "recency": 0.981,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -618,37 +642,13 @@
    }
   },
   {
-   "title": "Why Anthropic Stock Just Dropped Again - The Motley Fool",
-   "published": "Tue, 22 Dec 2026 18:44:01 GMT",
-   "source": "fool.com",
-   "tier": 4,
-   "weight": {
-    "base": 0.0,
-    "recency": 0.736,
-    "corroboration": 1.3,
-    "track": 1.0,
-    "track_note": "n=0 样本不足",
-    "corroborated_by": 2,
-    "effective": 0.0
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [
-     "gain"
-    ],
-    "bear": [
-     "drop"
-    ]
-   }
-  },
-  {
    "title": "Anthropic Stockholders: Circle January 5 if You Own ANT Stock - 24/7 Wall St.",
    "published": "Mon, 21 Dec 2026 13:03:00 GMT",
    "source": "247wallst.com",
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.479,
+    "recency": 0.478,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -667,22 +667,22 @@
    "symbol": "^NDX",
    "label": "纳斯达克 100",
    "kind": "sector",
-   "price": 27602.393,
-   "pct": 5.14
+   "price": 27626.8,
+   "pct": 5.23
   },
   {
    "symbol": "NVDA",
    "label": "英伟达（AI 同业）",
    "kind": "peer",
-   "price": 135.57,
-   "pct": 9.97
+   "price": 135.91,
+   "pct": 10.24
   },
   {
    "symbol": "^TNX",
    "label": "美债 10 年期收益率",
    "kind": "rates",
-   "price": 5.022,
-   "pct": 1.03
+   "price": 5.024,
+   "pct": 1.07
   }
  ],
  "policy": [
@@ -3069,11 +3069,11 @@
      149.84
     ],
     [
-     "2026-12-23T11:00-05:00",
-     149.49
+     "2026-12-23T11:10-05:00",
+     149.405
     ]
    ],
-   "total": 5223,
+   "total": 5226,
    "persisted": true
   },
   "1h": {
@@ -5619,11 +5619,11 @@
      149.895
     ],
     [
-     "2026-12-23T11:00-05:00",
-     149.5401
+     "2026-12-23T11:10-05:00",
+     149.405
     ]
    ],
-   "total": 1270,
+   "total": 1271,
    "persisted": true
   },
   "1d": {
@@ -5722,7 +5722,7 @@
     ],
     [
      "2026-12-23T09:30-05:00",
-     149.5401
+     149.4099
     ]
    ],
    "total": 24,
@@ -5755,8 +5755,8 @@
      148.5
     ],
     [
-     "2026-12-23T11:00-05:00",
-     149.5392
+     "2026-12-23T11:10-05:00",
+     149.4099
     ]
    ],
    "total": 7,
@@ -5769,8 +5769,8 @@
      148.5
     ],
     [
-     "2026-12-23T11:00-05:00",
-     149.5401
+     "2026-12-23T11:10-05:00",
+     149.4099
     ]
    ],
    "total": 2,
@@ -6060,7 +6060,7 @@
   "state": "ABOVE_OPEN",
   "headline": "站在首日开盘价上方",
   "evidence": [
-   "现价 $149.45：较发行价 $83 +80.1%，较首日开盘 $111.50 +34.0%",
+   "现价 $149.43：较发行价 $83 +80.0%，较首日开盘 $111.50 +34.0%",
    "一、二级信源基本面消息：无",
    "已解禁 618M 股，为 IPO 流通盘 980M 的 63%"
   ],
@@ -6088,7 +6088,7 @@
   ],
   "buy_condition_met": false
  },
- "tone_net": -0.2682,
+ "tone_net": -0.1586,
  "signals": {
   "short": {
    "name": "短线",
@@ -6104,7 +6104,7 @@
    "note": "全部以当日开盘为参照，首日也成立。相对强弱把大盘波动和个股问题分开。",
    "positive": [
     {
-     "t": "日内跌幅 ≥4% 且无基本面消息（现 +34.04%，自当日开盘）",
+     "t": "日内跌幅 ≥4% 且无基本面消息（现 +34.02%，自当日开盘）",
      "on": false,
      "live": true,
      "w": 2,
@@ -6112,7 +6112,7 @@
      "id": "S_DROP"
     },
     {
-     "t": "跌幅主要来自大盘而非个股（ANT +34.0% vs 纳指100 +5.1%，相对强弱 +28.9）",
+     "t": "跌幅主要来自大盘而非个股（ANT +34.0% vs 纳指100 +5.2%，相对强弱 +28.8）",
      "on": false,
      "live": true,
      "w": 3,
@@ -6136,7 +6136,7 @@
      "id": "S_ABOVE_MID"
     },
     {
-     "t": "加权新闻口径为正（现 -0.27）",
+     "t": "加权新闻口径为正（现 -0.16）",
      "on": false,
      "live": true,
      "w": 1,
@@ -6146,7 +6146,7 @@
    ],
    "negative": [
     {
-     "t": "日内涨幅 ≥4%（现 +34.04%，短线追高）",
+     "t": "日内涨幅 ≥4%（现 +34.02%，短线追高）",
      "on": true,
      "live": true,
      "w": 1,
@@ -6154,7 +6154,7 @@
      "id": "S_CHASE"
     },
     {
-     "t": "显著跑输大盘（相对强弱 +28.9，个股自身问题）",
+     "t": "显著跑输大盘（相对强弱 +28.8，个股自身问题）",
      "on": false,
      "live": true,
      "w": 3,
@@ -6186,7 +6186,7 @@
      "id": null
     },
     {
-     "t": "加权新闻口径为负（现 -0.27）",
+     "t": "加权新闻口径为负（现 -0.16）",
      "on": true,
      "live": true,
      "w": 1,
@@ -6194,15 +6194,15 @@
      "id": null
     }
    ],
-   "intraday_pct": 34.04,
-   "ndx_pct": 5.14,
-   "rel": 28.9,
-   "tnx": 5.022,
+   "intraday_pct": 34.02,
+   "ndx_pct": 5.23,
+   "rel": 28.79,
+   "tnx": 5.024,
    "live_refs": {
     "ipo": 83.0,
     "open": 111.5,
     "mid": 146.425,
-    "ndx": 5.14,
+    "ndx": 5.23,
     "small": 4.0,
     "high": 155.99,
     "bad": false
@@ -6342,7 +6342,7 @@
   "note": "全部以当日开盘为参照，首日也成立。相对强弱把大盘波动和个股问题分开。",
   "positive": [
    {
-    "t": "日内跌幅 ≥4% 且无基本面消息（现 +34.04%，自当日开盘）",
+    "t": "日内跌幅 ≥4% 且无基本面消息（现 +34.02%，自当日开盘）",
     "on": false,
     "live": true,
     "w": 2,
@@ -6350,7 +6350,7 @@
     "id": "S_DROP"
    },
    {
-    "t": "跌幅主要来自大盘而非个股（ANT +34.0% vs 纳指100 +5.1%，相对强弱 +28.9）",
+    "t": "跌幅主要来自大盘而非个股（ANT +34.0% vs 纳指100 +5.2%，相对强弱 +28.8）",
     "on": false,
     "live": true,
     "w": 3,
@@ -6374,7 +6374,7 @@
     "id": "S_ABOVE_MID"
    },
    {
-    "t": "加权新闻口径为正（现 -0.27）",
+    "t": "加权新闻口径为正（现 -0.16）",
     "on": false,
     "live": true,
     "w": 1,
@@ -6384,7 +6384,7 @@
   ],
   "negative": [
    {
-    "t": "日内涨幅 ≥4%（现 +34.04%，短线追高）",
+    "t": "日内涨幅 ≥4%（现 +34.02%，短线追高）",
     "on": true,
     "live": true,
     "w": 1,
@@ -6392,7 +6392,7 @@
     "id": "S_CHASE"
    },
    {
-    "t": "显著跑输大盘（相对强弱 +28.9，个股自身问题）",
+    "t": "显著跑输大盘（相对强弱 +28.8，个股自身问题）",
     "on": false,
     "live": true,
     "w": 3,
@@ -6424,7 +6424,7 @@
     "id": null
    },
    {
-    "t": "加权新闻口径为负（现 -0.27）",
+    "t": "加权新闻口径为负（现 -0.16）",
     "on": true,
     "live": true,
     "w": 1,
@@ -6432,15 +6432,15 @@
     "id": null
    }
   ],
-  "intraday_pct": 34.04,
-  "ndx_pct": 5.14,
-  "rel": 28.9,
-  "tnx": 5.022,
+  "intraday_pct": 34.02,
+  "ndx_pct": 5.23,
+  "rel": 28.79,
+  "tnx": 5.024,
   "live_refs": {
    "ipo": 83.0,
    "open": 111.5,
    "mid": 146.425,
-   "ndx": 5.14,
+   "ndx": 5.23,
    "small": 4.0,
    "high": 155.99,
    "bad": false
@@ -6540,10 +6540,10 @@
   },
   {
    "h": "2026-12-23 11:00",
-   "price": 149.45,
+   "price": 149.43,
    "state": "ABOVE_OPEN",
    "score": 0,
-   "tone": -0.268
+   "tone": -0.159
   }
  ],
  "source_records": {
@@ -6608,8 +6608,8 @@
    "hits": 1
   },
   "benzinga.com": {
-   "n": 17,
-   "hits": 10
+   "n": 18,
+   "hits": 11
   },
   "tipranks.com": {
    "n": 7,
@@ -6628,8 +6628,8 @@
    "hits": 2
   },
   "barrons.com": {
-   "n": 5,
-   "hits": 3
+   "n": 6,
+   "hits": 4
   },
   "morningstar.com": {
    "n": 1,
@@ -6725,7 +6725,7 @@
   "recency": "0.5 ^ (age_hours / 48)",
   "corroboration": "1 + 0.15 x (independent sources carrying the same story), capped 1.6x",
   "track_record": "0.7..1.3x from hit rate; frozen at 1.0 until n>=5. A 'hit' = this source published an item that was followed within 24h by a move of 4% or more. It measures surfacing market-moving information, not being right.",
-  "pending_observations": 10
+  "pending_observations": 9
  },
  "next_unlock": {
   "date": "2027-01-05",
