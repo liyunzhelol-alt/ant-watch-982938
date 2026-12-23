@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T20:15:05-05:00",
+ "generated": "2026-12-23T09:00:06-05:00",
  "errors": [],
  "quote": {
   "price": 137.85,
@@ -26,12 +26,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.915,
+    "recency": 0.761,
     "corroboration": 1.15,
     "track": 1.075,
     "track_note": "10/16",
     "corroborated_by": 1,
-    "effective": 1.1306
+    "effective": 0.9405
    },
    "tone": {
     "dir": 0,
@@ -50,12 +50,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.684,
+    "recency": 0.569,
     "corroboration": 1.0,
     "track": 1.2,
     "track_note": "10/12",
     "corroborated_by": 0,
-    "effective": 0.8206
+    "effective": 0.6826
    },
    "tone": {
     "dir": -1,
@@ -72,12 +72,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.595,
+    "recency": 0.495,
     "corroboration": 1.0,
     "track": 1.18,
     "track_note": "4/5",
     "corroborated_by": 0,
-    "effective": 0.421
+    "effective": 0.3502
    },
    "tone": {
     "dir": 0,
@@ -92,12 +92,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.632,
+    "recency": 0.526,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=3 样本不足",
     "corroborated_by": 0,
-    "effective": 0.3792
+    "effective": 0.3155
    },
    "tone": {
     "dir": 0,
@@ -112,12 +112,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.915,
+    "recency": 0.761,
     "corroboration": 1.15,
     "track": 1.193,
     "track_note": "46/56",
     "corroborated_by": 1,
-    "effective": 0.3764
+    "effective": 0.3131
    },
    "tone": {
     "dir": 0,
@@ -136,12 +136,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.968,
+    "recency": 0.805,
     "corroboration": 1.0,
     "track": 1.18,
     "track_note": "12/15",
     "corroborated_by": 0,
-    "effective": 0.3428
+    "effective": 0.2851
    },
    "tone": {
     "dir": -1,
@@ -159,12 +159,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.969,
+    "recency": 0.806,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=1 样本不足",
     "corroborated_by": 1,
-    "effective": 0.3344
+    "effective": 0.2782
    },
    "tone": {
     "dir": 0,
@@ -179,12 +179,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.635,
+    "recency": 0.528,
     "corroboration": 1.45,
     "track": 1.193,
     "track_note": "46/56",
     "corroborated_by": 3,
-    "effective": 0.3296
+    "effective": 0.2742
    },
    "tone": {
     "dir": 0,
@@ -199,12 +199,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.3,
+    "recency": 0.249,
     "corroboration": 1.0,
     "track": 1.075,
     "track_note": "10/16",
     "corroborated_by": 0,
-    "effective": 0.3223
+    "effective": 0.2681
    },
    "tone": {
     "dir": 0,
@@ -219,12 +219,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.899,
+    "recency": 0.748,
     "corroboration": 1.0,
     "track": 1.193,
     "track_note": "46/56",
     "corroborated_by": 0,
-    "effective": 0.3218
+    "effective": 0.2677
    },
    "tone": {
     "dir": -1,
@@ -241,12 +241,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.953,
+    "recency": 0.793,
     "corroboration": 1.0,
-    "track": 1.02,
-    "track_note": "8/15",
+    "track": 1.037,
+    "track_note": "9/16",
     "corroborated_by": 0,
-    "effective": 0.2917
+    "effective": 0.2468
    },
    "tone": {
     "dir": 0,
@@ -261,12 +261,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.948,
+    "recency": 0.789,
     "corroboration": 1.0,
-    "track": 1.02,
-    "track_note": "8/15",
+    "track": 1.037,
+    "track_note": "9/16",
     "corroborated_by": 0,
-    "effective": 0.2901
+    "effective": 0.2455
    },
    "tone": {
     "dir": 0,
@@ -281,12 +281,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.932,
+    "recency": 0.775,
     "corroboration": 1.0,
-    "track": 1.02,
-    "track_note": "8/15",
+    "track": 1.037,
+    "track_note": "9/16",
     "corroborated_by": 0,
-    "effective": 0.2852
+    "effective": 0.2413
    },
    "tone": {
     "dir": 0,
@@ -305,12 +305,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.797,
+    "recency": 0.663,
     "corroboration": 1.0,
     "track": 1.193,
     "track_note": "46/56",
     "corroborated_by": 0,
-    "effective": 0.2851
+    "effective": 0.2372
    },
    "tone": {
     "dir": -1,
@@ -327,12 +327,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.869,
+    "recency": 0.723,
     "corroboration": 1.0,
     "track": 1.037,
     "track_note": "9/16",
     "corroborated_by": 0,
-    "effective": 0.2704
+    "effective": 0.2249
    },
    "tone": {
     "dir": -1,
@@ -349,12 +349,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.737,
+    "recency": 0.613,
     "corroboration": 1.0,
     "track": 1.193,
     "track_note": "46/56",
     "corroborated_by": 0,
-    "effective": 0.2637
+    "effective": 0.2193
    },
    "tone": {
     "dir": -1,
@@ -371,12 +371,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.244,
+    "recency": 0.203,
     "corroboration": 1.0,
     "track": 1.075,
     "track_note": "10/16",
     "corroborated_by": 0,
-    "effective": 0.2625
+    "effective": 0.2183
    },
    "tone": {
     "dir": 0,
@@ -391,12 +391,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.623,
+    "recency": 0.519,
     "corroboration": 1.3,
     "track": 1.0,
     "track_note": "n=1 样本不足",
     "corroborated_by": 2,
-    "effective": 0.2431
+    "effective": 0.2022
    },
    "tone": {
     "dir": 0,
@@ -411,12 +411,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.618,
+    "recency": 0.514,
     "corroboration": 1.0,
     "track": 1.193,
     "track_note": "46/56",
     "corroborated_by": 0,
-    "effective": 0.2211
+    "effective": 0.1839
    },
    "tone": {
     "dir": -1,
@@ -433,12 +433,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.205,
+    "recency": 0.171,
     "corroboration": 1.0,
     "track": 1.075,
     "track_note": "10/16",
     "corroborated_by": 0,
-    "effective": 0.2204
+    "effective": 0.1834
    },
    "tone": {
     "dir": 0,
@@ -453,12 +453,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.616,
+    "recency": 0.512,
     "corroboration": 1.0,
     "track": 1.193,
     "track_note": "46/56",
     "corroborated_by": 0,
-    "effective": 0.2203
+    "effective": 0.1833
    },
    "tone": {
     "dir": 0,
@@ -473,12 +473,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.617,
+    "recency": 0.513,
     "corroboration": 1.0,
     "track": 1.18,
     "track_note": "12/15",
     "corroborated_by": 0,
-    "effective": 0.2184
+    "effective": 0.1817
    },
    "tone": {
     "dir": -1,
@@ -495,12 +495,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.598,
+    "recency": 0.497,
     "corroboration": 1.0,
     "track": 1.193,
     "track_note": "46/56",
     "corroborated_by": 0,
-    "effective": 0.2139
+    "effective": 0.1779
    },
    "tone": {
     "dir": -1,
@@ -517,12 +517,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.593,
+    "recency": 0.493,
     "corroboration": 1.0,
     "track": 1.193,
     "track_note": "46/56",
     "corroborated_by": 0,
-    "effective": 0.2122
+    "effective": 0.1765
    },
    "tone": {
     "dir": 0,
@@ -537,12 +537,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.61,
+    "recency": 0.507,
     "corroboration": 1.0,
-    "track": 1.02,
-    "track_note": "8/15",
+    "track": 1.037,
+    "track_note": "9/16",
     "corroborated_by": 0,
-    "effective": 0.1865
+    "effective": 0.1578
    },
    "tone": {
     "dir": -1,
@@ -559,7 +559,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.604,
+    "recency": 0.503,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -581,7 +581,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.632,
+    "recency": 0.526,
     "corroboration": 1.3,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -601,7 +601,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.956,
+    "recency": 0.795,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -623,7 +623,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.845,
+    "recency": 0.703,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -643,7 +643,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.642,
+    "recency": 0.534,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -676,52 +676,28 @@
    "symbol": "^TNX",
    "label": "美债 10 年期收益率",
    "kind": "rates",
-   "price": 5.011,
-   "pct": 2.37
+   "price": 5.024,
+   "pct": 1.07
   }
  ],
  "policy": [
   {
-   "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls - NPR",
-   "published": "Tue, 22 Dec 2026 13:19:50 GMT",
-   "source": "npr.org",
-   "tier": 2
+   "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War - WSJ",
+   "published": "Wed, 23 Dec 2026 08:58:02 GMT",
+   "source": "wsj.com",
+   "tier": 1
   },
   {
-   "title": "Chip stocks fall after House passes bill tightening AI export controls - CNBC",
-   "published": "Tue, 22 Dec 2026 07:49:33 GMT",
+   "title": "Trump leaves open whether he’ll sign AI chip export control bill - CNBC",
+   "published": "Tue, 22 Dec 2026 22:15:00 GMT",
    "source": "cnbc.com",
    "tier": 2
   },
   {
-   "title": "China and EU criticise US move to restrict AI chip exports - BBC",
-   "published": "Tue, 22 Dec 2026 14:38:28 GMT",
-   "source": "bbc.com",
-   "tier": 2
-  },
-  {
-   "title": "EU pushes back against new US export controls on AI chips - dw.com",
-   "published": "Tue, 22 Dec 2026 20:45:01 GMT",
-   "source": "dw.com",
-   "tier": 3
-  },
-  {
-   "title": "Trump says he’s undecided on AI chip export ban passed by Congress - Politico",
-   "published": "Tue, 22 Dec 2026 23:54:00 GMT",
-   "source": "politico.com",
-   "tier": 3
-  },
-  {
-   "title": "US House approves broad chips export-control legislation, sends bill to Trump - Reuters",
-   "published": "Tue, 22 Dec 2026 10:33:10 GMT",
+   "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill - Reuters",
+   "published": "Wed, 23 Dec 2026 10:10:56 GMT",
    "source": "reuters.com",
    "tier": 1
-  },
-  {
-   "title": "House Sends AI Chip Export Controls Bill to Trump - MeriTalk",
-   "published": "Tue, 22 Dec 2026 19:02:53 GMT",
-   "source": "meritalk.com",
-   "tier": 3
   },
   {
    "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings - AP News",
@@ -730,15 +706,9 @@
    "tier": 1
   },
   {
-   "title": "Congress passes AI chip export controls amid fallout from Nvidia scandal - Yahoo",
-   "published": "Tue, 22 Dec 2026 13:16:37 GMT",
-   "source": "yahoo.com",
-   "tier": 3
-  },
-  {
-   "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil - Sky News",
-   "published": "Tue, 22 Dec 2026 11:23:14 GMT",
-   "source": "news.sky.com",
+   "title": "What a new bill to restrict AI chip exports means for the U.S. and China - PBS",
+   "published": "Tue, 22 Dec 2026 23:45:05 GMT",
+   "source": "pbs.org",
    "tier": 3
   },
   {
@@ -748,16 +718,46 @@
    "tier": 3
   },
   {
-   "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know - WSJ",
-   "published": "Tue, 22 Dec 2026 13:24:00 GMT",
-   "source": "wsj.com",
-   "tier": 1
+   "title": "'We'll see': Trump noncommittal on signing chip export control bill that Congress passed unanimously - ABC News - Breaking News, Latest News and Videos",
+   "published": "Tue, 22 Dec 2026 23:44:37 GMT",
+   "source": "abcnews.com",
+   "tier": 3
+  },
+  {
+   "title": "Trump says he’s undecided on AI chip export restrictions passed by Congress - Politico",
+   "published": "Tue, 22 Dec 2026 23:54:00 GMT",
+   "source": "politico.com",
+   "tier": 3
+  },
+  {
+   "title": "China and EU criticise US move to restrict AI chip exports - BBC",
+   "published": "Tue, 22 Dec 2026 14:38:28 GMT",
+   "source": "bbc.com",
+   "tier": 2
+  },
+  {
+   "title": "Congress Just Passed ‘Significant’ New Export-Control Legislation. Here’s What It Would Do. - Kharon",
+   "published": "Tue, 22 Dec 2026 22:03:51 GMT",
+   "source": "kharon.com",
+   "tier": 3
+  },
+  {
+   "title": "Trump signals hesitation over signing chip export control bill - Yahoo Finance",
+   "published": "Wed, 23 Dec 2026 11:13:45 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3
   },
   {
    "title": "House passes AI chip export restrictions, sending bill to Trump’s desk - NBC News",
    "published": "Mon, 21 Dec 2026 21:34:35 GMT",
    "source": "nbcnews.com",
    "tier": 3
+  },
+  {
+   "title": "AI Stocks Tumble After Congress Passes Chip-Export Bill and It Doesn’t Make Sense - Barron's",
+   "published": "Tue, 22 Dec 2026 18:45:14 GMT",
+   "source": "barrons.com",
+   "tier": 2
   },
   {
    "title": "Congress approves legislation tightening AI export controls in wake of Nvidia scandal - CBS News",
@@ -3024,11 +3024,35 @@
      139.71
     ],
     [
-     "2026-12-22T19:59-05:00",
-     139.7014
+     "2026-12-23T04:15-05:00",
+     139.75
+    ],
+    [
+     "2026-12-23T05:05-05:00",
+     141.03
+    ],
+    [
+     "2026-12-23T05:55-05:00",
+     141.05
+    ],
+    [
+     "2026-12-23T06:45-05:00",
+     141.04
+    ],
+    [
+     "2026-12-23T07:35-05:00",
+     140.8299
+    ],
+    [
+     "2026-12-23T08:25-05:00",
+     141.1501
+    ],
+    [
+     "2026-12-23T09:00-05:00",
+     139.6
     ]
    ],
-   "total": 5127,
+   "total": 5188,
    "persisted": true
   },
   "1h": {
@@ -5407,15 +5431,15 @@
     ],
     [
      "2026-12-22T04:00-05:00",
-     145.7
+     146.0131
     ],
     [
      "2026-12-22T06:00-05:00",
-     144.57
+     144.4025
     ],
     [
      "2026-12-22T08:00-05:00",
-     143.83
+     142.88
     ],
     [
      "2026-12-22T09:00-05:00",
@@ -5534,11 +5558,23 @@
      139.7014
     ],
     [
-     "2026-12-22T19:59-05:00",
-     139.7014
+     "2026-12-23T04:00-05:00",
+     140.91
+    ],
+    [
+     "2026-12-23T06:00-05:00",
+     140.55
+    ],
+    [
+     "2026-12-23T08:00-05:00",
+     139.5499
+    ],
+    [
+     "2026-12-23T09:00-05:00",
+     139.6
     ]
    ],
-   "total": 1250,
+   "total": 1256,
    "persisted": true
   },
   "1d": {
@@ -5677,7 +5713,7 @@
    "points": [
     [
      "2026-12-01T00:00-05:00",
-     155.07
+     148.5
     ],
     [
      "2026-12-22T16:00-05:00",
@@ -6007,7 +6043,7 @@
   ],
   "buy_condition_met": false
  },
- "tone_net": -0.3715,
+ "tone_net": -0.3711,
  "signals": {
   "short": {
    "name": "短线",
@@ -6116,7 +6152,7 @@
    "intraday_pct": 23.63,
    "ndx_pct": 7.0,
    "rel": 16.63,
-   "tnx": 5.011,
+   "tnx": 5.024,
    "live_refs": {
     "ipo": 83.0,
     "open": 111.5,
@@ -6354,7 +6390,7 @@
   "intraday_pct": 23.63,
   "ndx_pct": 7.0,
   "rel": 16.63,
-  "tnx": 5.011,
+  "tnx": 5.024,
   "live_refs": {
    "ipo": 83.0,
    "open": 111.5,
@@ -6366,13 +6402,6 @@
   }
  },
  "hourly": [
-  {
-   "h": "2026-12-21 13:00",
-   "price": 144.33,
-   "state": "ABOVE_OPEN",
-   "score": 0,
-   "tone": -0.067
-  },
   {
    "h": "2026-12-21 14:00",
    "price": 145.171,
@@ -6463,6 +6492,13 @@
    "state": "MECHANICAL",
    "score": -1,
    "tone": -0.372
+  },
+  {
+   "h": "2026-12-23 09:00",
+   "price": 137.85,
+   "state": "MECHANICAL",
+   "score": -1,
+   "tone": -0.371
   }
  ],
  "source_records": {
@@ -6571,8 +6607,8 @@
    "hits": 3
   },
   "seekingalpha.com": {
-   "n": 15,
-   "hits": 8
+   "n": 16,
+   "hits": 9
   },
   "aroundprague.cz": {
    "n": 1,
@@ -6644,7 +6680,7 @@
   "recency": "0.5 ^ (age_hours / 48)",
   "corroboration": "1 + 0.15 x (independent sources carrying the same story), capped 1.6x",
   "track_record": "0.7..1.3x from hit rate; frozen at 1.0 until n>=5. A 'hit' = this source published an item that was followed within 24h by a move of 4% or more. It measures surfacing market-moving information, not being right.",
-  "pending_observations": 11
+  "pending_observations": 10
  },
  "next_unlock": {
   "date": "2027-01-05",
@@ -6652,6 +6688,6 @@
   "anchor": "fixed",
   "who": "48th day after prospectus",
   "note": "174m Class A + 129m Class N",
-  "days_away": 14
+  "days_away": 13
  }
 }
