@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T08:07:27-05:00",
+ "generated": "2026-12-24T10:06:31-05:00",
  "config_created": "2026-11-21",
  "errors": [],
  "series": {
@@ -2466,16 +2466,16 @@
    "key": true,
    "dir": "up_is_stress",
    "value": 181000.0,
-   "date": "2026-12-12",
-   "n": 3128,
+   "date": "2026-12-19",
+   "n": 3129,
    "pctile_full": 0.4,
-   "pctile_1y": 3.9,
-   "z_1y": -2.21,
+   "pctile_1y": 5.8,
+   "z_1y": -2.1,
    "min_1y": 181000.0,
    "max_1y": 230000.0,
-   "chg_1": -14000.0,
+   "chg_1": 0.0,
    "chg_5": -21000.0,
-   "chg_20": -17000.0,
+   "chg_20": -19000.0,
    "hist_min": 162000.0,
    "hist_max": 6137000.0,
    "spark": [
@@ -3098,6 +3098,10 @@
     [
      "2026-12-12",
      181000.0
+    ],
+    [
+     "2026-12-19",
+     181000.0
     ]
    ]
   },
@@ -3108,17 +3112,17 @@
    "group": "labor",
    "key": true,
    "dir": "up_is_stress",
-   "value": 187000.0,
-   "date": "2026-12-12",
-   "n": 3125,
-   "pctile_full": 0.7,
-   "pctile_1y": 2.0,
-   "z_1y": -2.29,
-   "min_1y": 187000.0,
+   "value": 184500.0,
+   "date": "2026-12-19",
+   "n": 3126,
+   "pctile_full": 0.5,
+   "pctile_1y": 1.9,
+   "z_1y": -2.4,
+   "min_1y": 184500.0,
    "max_1y": 224500.0,
-   "chg_1": -5250.0,
-   "chg_5": -8750.0,
-   "chg_20": -16250.0,
+   "chg_1": -2500.0,
+   "chg_5": -13000.0,
+   "chg_20": -14500.0,
    "hist_min": 179000.0,
    "hist_max": 5288250.0,
    "spark": [
@@ -3741,6 +3745,10 @@
     [
      "2026-12-12",
      187000.0
+    ],
+    [
+     "2026-12-19",
+     184500.0
     ]
    ]
   },
@@ -3751,17 +3759,17 @@
    "group": "labor",
    "key": false,
    "dir": "up_is_stress",
-   "value": 1683000.0,
-   "date": "2026-12-05",
-   "n": 3127,
-   "pctile_full": 10.6,
-   "pctile_1y": 4.0,
-   "z_1y": -1.7,
-   "min_1y": 1653000.0,
+   "value": 1652000.0,
+   "date": "2026-12-12",
+   "n": 3128,
+   "pctile_full": 9.5,
+   "pctile_1y": 2.0,
+   "z_1y": -2.1,
+   "min_1y": 1652000.0,
    "max_1y": 1900000.0,
-   "chg_1": 30000.0,
-   "chg_5": -10000.0,
-   "chg_20": -94000.0,
+   "chg_1": -19000.0,
+   "chg_5": -140000.0,
+   "chg_20": -147000.0,
    "hist_min": 988000.0,
    "hist_max": 23130000.0,
    "spark": null
@@ -6983,16 +6991,16 @@
    "group": "funding",
    "key": false,
    "dir": "neutral",
-   "value": 4.17,
-   "date": "2026-12-22",
-   "n": 2178,
-   "pctile_full": 67.4,
-   "pctile_1y": 98.8,
-   "z_1y": 3.04,
+   "value": 4.19,
+   "date": "2026-12-23",
+   "n": 2179,
+   "pctile_full": 67.7,
+   "pctile_1y": 99.6,
+   "z_1y": 3.11,
    "min_1y": 3.5,
    "max_1y": 4.2,
-   "chg_1": 0.0,
-   "chg_5": -0.03,
+   "chg_1": 0.02,
+   "chg_5": 0.01,
    "chg_20": 0.25,
    "hist_min": 0.01,
    "hist_max": 5.4,
@@ -7068,13 +7076,13 @@
  "quotes": {
   "^VIX": {
    "symbol": "^VIX",
-   "price": 15.62,
-   "pct_1d": -0.38,
-   "pct_5d": -23.36,
-   "pct_20d": -41.72,
+   "price": 15.29,
+   "pct_1d": -2.49,
+   "pct_5d": -24.98,
+   "pct_20d": -42.95,
    "high_6mo": 35.88999938964844,
-   "drawdown_6mo": 56.48,
-   "ma20": 20.8,
+   "drawdown_6mo": 57.4,
+   "ma20": 20.79,
    "above_ma20": false,
    "high_52w": 40.03,
    "low_52w": 13.52,
@@ -7085,16 +7093,16 @@
   },
   "^MOVE": {
    "symbol": "^MOVE",
-   "price": 85.047,
-   "pct_1d": -2.12,
-   "pct_5d": -1.75,
-   "pct_20d": -13.95,
+   "price": 83.6794,
+   "pct_1d": -1.61,
+   "pct_5d": -4.74,
+   "pct_20d": -14.21,
    "high_6mo": 113.5999984741211,
-   "drawdown_6mo": 25.13,
-   "ma20": 90.29,
+   "drawdown_6mo": 26.34,
+   "ma20": 89.6,
    "above_ma20": false,
    "high_52w": 115.02,
-   "low_52w": 0.0,
+   "low_52w": 55.77,
    "spark": null,
    "label": "MOVE 债市波动率",
    "group": "vol",
@@ -7102,13 +7110,13 @@
   },
   "^GSPC": {
    "symbol": "^GSPC",
-   "price": 7378.44,
-   "pct_1d": 0.82,
-   "pct_5d": 5.8,
-   "pct_20d": 2.46,
+   "price": 7427.71,
+   "pct_1d": 0.67,
+   "pct_5d": 3.21,
+   "pct_20d": 3.41,
    "high_6mo": 7818.93017578125,
-   "drawdown_6mo": 5.63,
-   "ma20": 7228.98,
+   "drawdown_6mo": 5.0,
+   "ma20": 7241.23,
    "above_ma20": true,
    "high_52w": 7844.52,
    "low_52w": 6316.91,
@@ -7368,6 +7376,10 @@
     [
      "2026-12-22",
      99.45
+    ],
+    [
+     "2026-12-24",
+     100.94
     ]
    ],
    "label": "标普 500",
@@ -7376,13 +7388,13 @@
   },
   "^NDX": {
    "symbol": "^NDX",
-   "price": 27865.043,
-   "pct_1d": 1.22,
-   "pct_5d": 6.14,
-   "pct_20d": 6.3,
+   "price": 28084.139,
+   "pct_1d": 0.79,
+   "pct_5d": 2.47,
+   "pct_20d": 7.82,
    "high_6mo": 31224.470703125,
-   "drawdown_6mo": 10.76,
-   "ma20": 26899.22,
+   "drawdown_6mo": 10.06,
+   "ma20": 27001.08,
    "above_ma20": true,
    "high_52w": 31361.37,
    "low_52w": 22841.42,
@@ -7393,14 +7405,14 @@
   },
   "^RUT": {
    "symbol": "^RUT",
-   "price": 2688.78,
-   "pct_1d": 0.44,
-   "pct_5d": 3.15,
-   "pct_20d": 0.14,
+   "price": 2701.059,
+   "pct_1d": 0.46,
+   "pct_5d": 1.24,
+   "pct_20d": -0.11,
    "high_6mo": 3068.419921875,
-   "drawdown_6mo": 12.37,
-   "ma20": 2700.48,
-   "above_ma20": false,
+   "drawdown_6mo": 11.97,
+   "ma20": 2700.33,
+   "above_ma20": true,
    "high_52w": 3069.71,
    "low_52w": 2404.99,
    "spark": null,
@@ -7410,13 +7422,13 @@
   },
   "GLD": {
    "symbol": "GLD",
-   "price": 331.31,
-   "pct_1d": 0.49,
-   "pct_5d": -1.13,
-   "pct_20d": 1.8,
+   "price": 333.99,
+   "pct_1d": 0.81,
+   "pct_5d": -1.53,
+   "pct_20d": 2.0,
    "high_6mo": 428.07000732421875,
-   "drawdown_6mo": 22.6,
-   "ma20": 337.37,
+   "drawdown_6mo": 21.98,
+   "ma20": 337.7,
    "above_ma20": false,
    "high_52w": 509.7,
    "low_52w": 313.96,
@@ -7676,6 +7688,10 @@
     [
      "2026-12-22",
      90.1
+    ],
+    [
+     "2026-12-24",
+     91.27
     ]
    ],
    "label": "黄金 GLD",
@@ -7684,13 +7700,13 @@
   },
   "BTC-USD": {
    "symbol": "BTC-USD",
-   "price": 48517.15,
-   "pct_1d": 3.23,
-   "pct_5d": 3.13,
-   "pct_20d": 6.96,
+   "price": 49325.76,
+   "pct_1d": 4.95,
+   "pct_5d": 4.84,
+   "pct_20d": 8.75,
    "high_6mo": 86602.9140625,
-   "drawdown_6mo": 43.98,
-   "ma20": 46493.76,
+   "drawdown_6mo": 43.04,
+   "ma20": 46534.19,
    "above_ma20": true,
    "high_52w": 97860.6,
    "low_52w": 40863.93,
@@ -8070,13 +8086,13 @@
   },
   "HG=F": {
    "symbol": "HG=F",
-   "price": 5.505,
-   "pct_1d": 1.74,
-   "pct_5d": 1.73,
-   "pct_20d": 3.23,
+   "price": 5.5305,
+   "pct_1d": 2.21,
+   "pct_5d": 2.2,
+   "pct_20d": 3.71,
    "high_6mo": 6.803500175476074,
-   "drawdown_6mo": 19.09,
-   "ma20": 5.44,
+   "drawdown_6mo": 18.71,
+   "ma20": 5.45,
    "above_ma20": true,
    "high_52w": 6.83,
    "low_52w": 5.191,
@@ -8087,13 +8103,13 @@
   },
   "CL=F": {
    "symbol": "CL=F",
-   "price": 80.87,
-   "pct_1d": -0.52,
-   "pct_5d": -0.79,
-   "pct_20d": -3.36,
+   "price": 80.64,
+   "pct_1d": -0.8,
+   "pct_5d": -1.07,
+   "pct_20d": -3.63,
    "high_6mo": 105.83000183105469,
-   "drawdown_6mo": 23.58,
-   "ma20": 81.73,
+   "drawdown_6mo": 23.8,
+   "ma20": 81.72,
    "above_ma20": false,
    "high_52w": 119.48,
    "low_52w": 55.76,
@@ -8104,14 +8120,14 @@
   },
   "HYG": {
    "symbol": "HYG",
-   "price": 76.2,
-   "pct_1d": 0.11,
-   "pct_5d": 0.16,
-   "pct_20d": -0.3,
+   "price": 76.265,
+   "pct_1d": 0.09,
+   "pct_5d": 0.01,
+   "pct_20d": -0.33,
    "high_6mo": 80.01000213623047,
-   "drawdown_6mo": 4.76,
-   "ma20": 76.24,
-   "above_ma20": false,
+   "drawdown_6mo": 4.68,
+   "ma20": 76.23,
+   "above_ma20": true,
    "high_52w": 81.24,
    "low_52w": 75.84,
    "spark": null,
@@ -8121,13 +8137,13 @@
   },
   "LQD": {
    "symbol": "LQD",
-   "price": 103.03,
-   "pct_1d": 0.11,
-   "pct_5d": -0.6,
-   "pct_20d": -0.73,
+   "price": 103.063,
+   "pct_1d": 0.03,
+   "pct_5d": -0.37,
+   "pct_20d": -1.18,
    "high_6mo": 109.69999694824219,
-   "drawdown_6mo": 6.08,
-   "ma20": 103.46,
+   "drawdown_6mo": 6.05,
+   "ma20": 103.4,
    "above_ma20": false,
    "high_52w": 111.93,
    "low_52w": 101.2,
@@ -8138,13 +8154,13 @@
   },
   "TLT": {
    "symbol": "TLT",
-   "price": 79.89,
-   "pct_1d": 0.01,
-   "pct_5d": -2.14,
-   "pct_20d": -1.96,
+   "price": 79.77,
+   "pct_1d": -0.15,
+   "pct_5d": -1.01,
+   "pct_20d": -3.0,
    "high_6mo": 87.44999694824219,
-   "drawdown_6mo": 8.64,
-   "ma20": 80.87,
+   "drawdown_6mo": 8.78,
+   "ma20": 80.75,
    "above_ma20": false,
    "high_52w": 90.86,
    "low_52w": 76.43,
@@ -8404,6 +8420,10 @@
     [
      "2026-12-22",
      91.42
+    ],
+    [
+     "2026-12-24",
+     91.29
     ]
    ],
    "label": "20+ 年美债 TLT",
@@ -8412,13 +8432,13 @@
   },
   "DX-Y.NYB": {
    "symbol": "DX-Y.NYB",
-   "price": 106.223,
-   "pct_1d": -0.14,
-   "pct_5d": 0.16,
-   "pct_20d": 2.46,
+   "price": 106.058,
+   "pct_1d": -0.29,
+   "pct_5d": 0.01,
+   "pct_20d": 2.3,
    "high_6mo": 106.62000274658203,
-   "drawdown_6mo": 0.37,
-   "ma20": 105.43,
+   "drawdown_6mo": 0.53,
+   "ma20": 105.42,
    "above_ma20": true,
    "high_52w": 106.65,
    "low_52w": 95.55,
@@ -8429,14 +8449,14 @@
   },
   "USDCAD=X": {
    "symbol": "USDCAD=X",
-   "price": 1.4364,
-   "pct_1d": 0.15,
-   "pct_5d": -0.81,
-   "pct_20d": 1.04,
+   "price": 1.4312,
+   "pct_1d": -0.22,
+   "pct_5d": -1.17,
+   "pct_20d": 0.68,
    "high_6mo": 1.4480799436569214,
-   "drawdown_6mo": 0.81,
+   "drawdown_6mo": 1.17,
    "ma20": 1.43,
-   "above_ma20": true,
+   "above_ma20": false,
    "high_52w": 1.4481,
    "low_52w": 1.3484,
    "spark": null,
@@ -8446,13 +8466,13 @@
   },
   "XLU": {
    "symbol": "XLU",
-   "price": 43.35,
-   "pct_1d": 0.6,
-   "pct_5d": 3.31,
-   "pct_20d": -0.12,
+   "price": 43.45,
+   "pct_1d": 0.23,
+   "pct_5d": 1.71,
+   "pct_20d": -0.37,
    "high_6mo": 46.290000915527344,
-   "drawdown_6mo": 6.35,
-   "ma20": 43.28,
+   "drawdown_6mo": 6.14,
+   "ma20": 43.27,
    "above_ma20": true,
    "high_52w": 47.8,
    "low_52w": 39.03,
@@ -8463,13 +8483,13 @@
   },
   "XLY": {
    "symbol": "XLY",
-   "price": 118.39,
-   "pct_1d": 0.26,
-   "pct_5d": 4.46,
-   "pct_20d": 0.57,
+   "price": 119.07,
+   "pct_1d": 0.57,
+   "pct_5d": 3.22,
+   "pct_20d": 1.34,
    "high_6mo": 122.33000183105469,
-   "drawdown_6mo": 3.22,
-   "ma20": 117.58,
+   "drawdown_6mo": 2.66,
+   "ma20": 117.66,
    "above_ma20": true,
    "high_52w": 125.01,
    "low_52w": 105.19,
@@ -8511,10 +8531,16 @@
    "source": "reuters.com"
   },
   {
-   "title": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran - WSJ",
-   "published": "Wed, 23 Dec 2026 20:13:00 GMT",
+   "title": "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore - WSJ",
+   "published": "Thu, 24 Dec 2026 11:19:00 GMT",
    "tier": 2,
    "source": "wsj.com"
+  },
+  {
+   "title": "Gold heads for third straight weekly loss on Fed rate hike concerns - Reuters",
+   "published": "Thu, 24 Dec 2026 13:48:32 GMT",
+   "tier": 2,
+   "source": "reuters.com"
   },
   {
    "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
@@ -8523,8 +8549,8 @@
    "source": "reuters.com"
   },
   {
-   "title": "Gold rises as dollar eases; Fed rate hike concerns linger - Reuters",
-   "published": "Thu, 24 Dec 2026 10:29:30 GMT",
+   "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal - Reuters",
+   "published": "Thu, 24 Dec 2026 09:43:55 GMT",
    "tier": 2,
    "source": "reuters.com"
   },
@@ -8535,32 +8561,14 @@
    "source": "ft.com"
   },
   {
-   "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal - Reuters",
-   "published": "Thu, 24 Dec 2026 09:43:55 GMT",
-   "tier": 2,
-   "source": "reuters.com"
-  },
-  {
-   "title": "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore - WSJ",
-   "published": "Thu, 24 Dec 2026 11:19:00 GMT",
+   "title": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran - WSJ",
+   "published": "Wed, 23 Dec 2026 20:13:00 GMT",
    "tier": 2,
    "source": "wsj.com"
   },
   {
-   "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions - Reuters",
-   "published": "Wed, 23 Dec 2026 17:51:13 GMT",
-   "tier": 2,
-   "source": "reuters.com"
-  },
-  {
    "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker - CNBC",
    "published": "Wed, 23 Dec 2026 06:00:01 GMT",
-   "tier": 2,
-   "source": "cnbc.com"
-  },
-  {
-   "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows - CNBC",
-   "published": "Wed, 23 Dec 2026 13:33:39 GMT",
    "tier": 2,
    "source": "cnbc.com"
   },
@@ -8571,10 +8579,22 @@
    "source": "reuters.com"
   },
   {
-   "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia - CNBC",
-   "published": "Wed, 23 Dec 2026 16:24:03 GMT",
+   "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows - CNBC",
+   "published": "Wed, 23 Dec 2026 13:33:39 GMT",
    "tier": 2,
    "source": "cnbc.com"
+  },
+  {
+   "title": "AI-driven inflation, Fed policy are key 2027 wild cards: Fort Washington Investment Advisors' Carter - CNBC",
+   "published": "Thu, 24 Dec 2026 12:27:38 GMT",
+   "tier": 2,
+   "source": "cnbc.com"
+  },
+  {
+   "title": "4 Reasons Why Nvidia’s Biggest Fan on Wall Street Cut His Stock Target - Barron's",
+   "published": "Thu, 24 Dec 2026 11:33:00 GMT",
+   "tier": 3,
+   "source": "barrons.com"
   },
   {
    "title": "Could a $10,000 Investment in Nvidia Set You Up for Life? - Yahoo Finance",
@@ -8583,10 +8603,10 @@
    "source": "finance.yahoo.com"
   },
   {
-   "title": "Nvidia (NVDA) Has A Reported $250 Billion Order From A Major Customer - Yahoo Finance",
-   "published": "Wed, 23 Dec 2026 22:09:46 GMT",
+   "title": "Costco says it's lowering prices after a $489 million tariff refund. See the list of discounted products — so far. - Business Insider",
+   "published": "Thu, 24 Dec 2026 10:14:00 GMT",
    "tier": 3,
-   "source": "finance.yahoo.com"
+   "source": "businessinsider.com"
   }
  ],
  "charts": [
@@ -8758,7 +8778,7 @@
    "note": "信用风险是否从垃圾级向投资级扩散。"
   },
   "sofr_iorb_bp": {
-   "value": 2.0,
+   "value": 4.0,
    "label": "SOFR − IORB",
    "unit": "bp",
    "note": "银行间融资压力的直接读数。持续 >15bp 才算紧。"
@@ -8770,13 +8790,13 @@
    "note": "名义减通胀预期。>2% 属限制性，压增长。"
   },
   "spx_drawdown": {
-   "value": 5.63,
+   "value": 5.0,
    "label": "标普距半年高点回撤",
    "unit": "%",
    "note": "回撤本身不是信用事件，别混为一谈。"
   },
   "defensive_rotation": {
-   "value": -0.69,
+   "value": -1.71,
    "label": "防御轮动 (XLU−XLY, 20日)",
    "unit": "pp",
    "note": "正值 = 资金在往防御资产躲。"
@@ -8789,7 +8809,7 @@
   "action": "这是估值/仓位事件，不是信用事件。可以建长久期第一档。不要抄股票底，不要碰 CCC/高收益债。",
   "test": "HY OAS 3.5-5.0，CCC 利差走阔，claims4w < 250k，NFCI 仍 < 0",
   "why": [
-   "HY 3.58% 已离开平静区，但 claims 187,000、NFCI -0.438 仍未配合"
+   "HY 3.58% 已离开平静区，但 claims 184,500、NFCI -0.438 仍未配合"
   ],
   "next": {
    "stage": 2,
@@ -8827,7 +8847,7 @@
  },
  "index": {
   "value": 1.9,
-  "mean": 1.68,
+  "mean": 1.74,
   "max_hard": 2.21,
   "band": {
    "from": 0.0,
@@ -8900,14 +8920,14 @@
     "id": "funding",
     "label": "融资管道",
     "weight": 0.1,
-    "score": 0.8,
+    "score": 1.6,
     "manual": false,
     "note": "银行间是否真的缺钱。2008 和 2019 回购事件都先在这里出现。",
     "inputs": [
      {
       "label": "SOFR−IORB",
-      "value": 2.0,
-      "score": 0.8
+      "value": 4.0,
+      "score": 1.6
      }
     ]
    },
@@ -8915,19 +8935,19 @@
     "id": "market",
     "label": "市场应激",
     "weight": 0.15,
-    "score": 0.25,
+    "score": 0.08,
     "manual": false,
     "note": "反应最快、噪音也最大。单独高位只说明在去杠杆，不说明有危机。",
     "inputs": [
      {
       "label": "VIX",
-      "value": 15.62,
-      "score": 0.1771428571428569
+      "value": 15.29,
+      "score": 0.08285714285714262
      },
      {
       "label": "标普回撤",
-      "value": 5.63,
-      "score": 0.25199999999999995
+      "value": 5.0,
+      "score": 0.0
      }
     ]
    },
@@ -8941,14 +8961,14 @@
     "inputs": [
      {
       "label": "初请四周均值",
-      "value": 187000.0,
+      "value": 184500.0,
       "score": 0.0
      }
     ]
    }
   ],
   "driver": "信用",
-  "formula": "0.6×加权平均(1.68) + 0.4×硬数据最大分项(2.21)",
+  "formula": "0.6×加权平均(1.74) + 0.4×硬数据最大分项(2.21)",
   "bands": [
    {
     "from": 0.0,
@@ -9115,11 +9135,11 @@
    "test": "VIX <= 25 连续 3 个交易日",
    "note": "黄金这轮跌是追保强制抛售，不是逻辑破了。但强制抛售会持续到最后一个杠杆账户被清完 - 等去杠杆停了再进，不猜底。",
    "armed": true,
-   "vix": 15.62
+   "vix": 15.29
   }
  },
  "euphoria": {
-  "value": 1.5,
+  "value": 1.6,
   "band": {
    "from": 0.0,
    "to": 2.0,
@@ -9152,18 +9172,18 @@
    {
     "id": "spx_ma200",
     "label": "标普距 200 日均线",
-    "value": -0.13,
+    "value": 0.49,
     "unit": "%",
-    "date": "2026-12-23",
-    "score": 0.0,
+    "date": "2026-12-24",
+    "score": 0.2,
     "note": "价格跑得比趋势线远多少。>10% 是历史上追高最密集的区域。"
    },
    {
     "id": "spec_rel",
     "label": "投机胃口 (ARKK−SPY, 60日)",
-    "value": -10.3,
+    "value": -10.1,
     "unit": "pp",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "score": 0.0,
     "note": "无盈利成长股跑赢大盘的幅度。散户追热门时这个差值先放大。"
    }
@@ -9175,7 +9195,7 @@
   {
    "level": "info",
    "code": "VIX_CALM",
-   "message": "VIX 回到 15.62（≤25.0）",
+   "message": "VIX 回到 15.29（≤25.0）",
    "action": "强制抛售阶段结束的预先约定信号 → 黄金可以开始建仓（需连续 3 日确认）。"
   },
   {
@@ -9516,11 +9536,11 @@
    "index": 1.9,
    "hy": 3.58,
    "ig": 0.97,
-   "claims4w": 187000.0,
+   "claims4w": 184500.0,
    "nfci": -0.438,
    "dgs30": 5.41,
-   "vix": 15.62,
-   "spx_dd": 5.63
+   "vix": 15.29,
+   "spx_dd": 5.0
   }
  ],
  "scenario": {
@@ -9654,8 +9674,8 @@
     ],
     "days_away": -20,
     "status": "past",
-    "probe_value": 187000.0,
-    "probe_date": "2026-12-12"
+    "probe_value": 184500.0,
+    "probe_date": "2026-12-19"
    },
    {
     "id": "fomc-dec",
@@ -9974,8 +9994,8 @@
     "branches": [],
     "days_away": 188,
     "status": "future",
-    "probe_value": 187000.0,
-    "probe_date": "2026-12-12"
+    "probe_value": 184500.0,
+    "probe_date": "2026-12-19"
    },
    {
     "id": "pivot",
@@ -10151,6 +10171,18 @@
    },
    {
     "on": "2026-12-23",
+    "domain": "trade",
+    "what": "美中同意将贸易休战延长六个月,中方暂不恢复对美额外24%关税,但就美国新立法限制中国获取先进AI芯片一事仍在考虑反制措施(Reuters,12/23)",
+    "changed": "F07(1/10到期关税不恢复)概率上调;S02(特朗普/白宫威胁恢复24%关税)概率下调;中国AI芯片反制(F36)风险仍悬而未决,尚未落地",
+    "feeds": [
+     "F07",
+     "S02",
+     "F36"
+    ],
+    "added": "2026-12-24"
+   },
+   {
+    "on": "2026-12-23",
     "domain": "贸易",
     "what": "特朗普政府宣布美中贸易休战延长六个月（Reuters/Bloomberg/PBS三家一级信源同日报道），覆盖原定1月10日到期的对华额外24%关税",
     "changed": "F07(中方24%关税1/10到期不恢复)方向性转为更可能hit；S02(特朗普威胁恢复24%关税)概率下调；贸易分项紧张度下降",
@@ -10283,18 +10315,6 @@
     "feeds": [
      "F25",
      "F28"
-    ],
-    "added": "2026-12-20"
-   },
-   {
-    "on": "2026-12-20",
-    "domain": "贸易",
-    "what": "参议院12/20凌晨以快速通道程序一致通过打包的AI芯片出口管制法案(合并AI Overwatch Act、Chip Security Act、MATCH Act三项法案),针对中国获取先进AI芯片的渠道,已送交众议院,众议院预计12/21(周一)表决",
-    "changed": "这是近年来对华AI芯片出口管制最大规模的立法行动,若众议院通过并经总统签署将直接冲击Nvidia等对华芯片销售,利空AI产业资本开支/营收预期(F13方向偏向hit);同时加剧中美贸易摩擦,提升贸易领域紧张度(F07方向转弱);尚未成法,需看众议院表决结果",
-    "feeds": [
-     "F13",
-     "F07",
-     "S02"
     ],
     "added": "2026-12-20"
    }
