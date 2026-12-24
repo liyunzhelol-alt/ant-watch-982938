@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T15:50:05-05:00",
+ "generated": "2026-12-24T16:00:05-05:00",
  "errors": [],
  "quote": {
   "price": 157.05,
@@ -26,12 +26,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.725,
-    "corroboration": 1.3,
+    "recency": 0.723,
+    "corroboration": 1.15,
     "track": 1.088,
     "track_note": "11/17",
-    "corroborated_by": 2,
-    "effective": 1.0252
+    "corroborated_by": 1,
+    "effective": 0.9047
    },
    "tone": {
     "dir": 1,
@@ -48,12 +48,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.355,
+    "recency": 0.354,
     "corroboration": 1.0,
     "track": 1.214,
     "track_note": "6/7",
     "corroborated_by": 0,
-    "effective": 0.4308
+    "effective": 0.4297
    },
    "tone": {
     "dir": 0,
@@ -66,67 +66,23 @@
    }
   },
   {
-   "title": "Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High - TradingView",
-   "published": "Thu, 24 Dec 2026 16:24:41 GMT",
-   "source": "tradingview.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.938,
-    "corroboration": 1.15,
-    "track": 1.233,
-    "track_note": "8/9",
-    "corroborated_by": 1,
-    "effective": 0.3992
-   },
-   "tone": {
-    "dir": 1,
-    "bull": [
-     "beat"
-    ],
-    "bear": []
-   }
-  },
-  {
    "title": "Anthropic Stock Extends Rebound, Nears Record High - Investor's Business Daily",
    "published": "Thu, 24 Dec 2026 18:07:00 GMT",
    "source": "investors.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.961,
+    "recency": 0.959,
     "corroboration": 1.0,
     "track": 1.21,
     "track_note": "17/20",
     "corroborated_by": 0,
-    "effective": 0.349
+    "effective": 0.3482
    },
    "tone": {
     "dir": 1,
     "bull": [
      "record"
-    ],
-    "bear": []
-   }
-  },
-  {
-   "title": "Why Anthropic Stock Surged Today - Yahoo Finance",
-   "published": "Wed, 23 Dec 2026 22:32:01 GMT",
-   "source": "finance.yahoo.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.725,
-    "corroboration": 1.3,
-    "track": 1.205,
-    "track_note": "53/63",
-    "corroborated_by": 2,
-    "effective": 0.3405
-   },
-   "tone": {
-    "dir": 1,
-    "bull": [
-     "surge"
     ],
     "bear": []
    }
@@ -138,38 +94,16 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.482,
+    "recency": 0.481,
     "corroboration": 1.0,
     "track": 1.129,
     "track_note": "5/7",
     "corroborated_by": 0,
-    "effective": 0.3266
+    "effective": 0.3258
    },
    "tone": {
     "dir": 0,
     "bull": [],
-    "bear": []
-   }
-  },
-  {
-   "title": "Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High - Stocktwits",
-   "published": "Thu, 24 Dec 2026 16:24:00 GMT",
-   "source": "stocktwits.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.938,
-    "corroboration": 1.15,
-    "track": 1.0,
-    "track_note": "n=0 样本不足",
-    "corroborated_by": 1,
-    "effective": 0.3236
-   },
-   "tone": {
-    "dir": 1,
-    "bull": [
-     "beat"
-    ],
     "bear": []
    }
   },
@@ -180,12 +114,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.892,
+    "recency": 0.89,
     "corroboration": 1.0,
-    "track": 1.205,
-    "track_note": "53/63",
+    "track": 1.206,
+    "track_note": "54/64",
     "corroborated_by": 0,
-    "effective": 0.3225
+    "effective": 0.3221
    },
    "tone": {
     "dir": 1,
@@ -202,12 +136,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.876,
+    "recency": 0.873,
     "corroboration": 1.0,
-    "track": 1.205,
-    "track_note": "53/63",
+    "track": 1.206,
+    "track_note": "54/64",
     "corroborated_by": 0,
-    "effective": 0.3165
+    "effective": 0.3161
    },
    "tone": {
     "dir": 1,
@@ -224,16 +158,60 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.96,
+    "recency": 0.958,
     "corroboration": 1.0,
     "track": 1.067,
     "track_note": "11/18",
     "corroborated_by": 0,
-    "effective": 0.3072
+    "effective": 0.3065
    },
    "tone": {
     "dir": 0,
     "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "Why Anthropic Stock Surged Today - Yahoo Finance",
+   "published": "Wed, 23 Dec 2026 22:32:01 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.723,
+    "corroboration": 1.15,
+    "track": 1.206,
+    "track_note": "54/64",
+    "corroborated_by": 1,
+    "effective": 0.3008
+   },
+   "tone": {
+    "dir": 1,
+    "bull": [
+     "surge"
+    ],
+    "bear": []
+   }
+  },
+  {
+   "title": "Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High - Stocktwits",
+   "published": "Thu, 24 Dec 2026 16:24:00 GMT",
+   "source": "stocktwits.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.936,
+    "corroboration": 1.0,
+    "track": 1.0,
+    "track_note": "n=0 样本不足",
+    "corroborated_by": 0,
+    "effective": 0.2807
+   },
+   "tone": {
+    "dir": 1,
+    "bull": [
+     "beat"
+    ],
     "bear": []
    }
   },
@@ -244,12 +222,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.834,
+    "recency": 0.832,
     "corroboration": 1.0,
     "track": 1.067,
     "track_note": "11/18",
     "corroborated_by": 0,
-    "effective": 0.2668
+    "effective": 0.2661
    },
    "tone": {
     "dir": 0,
@@ -264,12 +242,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.68,
+    "recency": 0.679,
     "corroboration": 1.0,
     "track": 1.21,
     "track_note": "17/20",
     "corroborated_by": 0,
-    "effective": 0.247
+    "effective": 0.2464
    },
    "tone": {
     "dir": 1,
@@ -286,12 +264,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.813,
+    "recency": 0.811,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=1 样本不足",
     "corroborated_by": 0,
-    "effective": 0.244
+    "effective": 0.2434
    },
    "tone": {
     "dir": -1,
@@ -302,18 +280,42 @@
    }
   },
   {
+   "title": "Dan Ives Just Set a $200 Bull Case for Anthropic. Today ANT Stock Is Climbing 7% as He Says It Keeps Shipping Product ‘Without Cutting Price’ - Yahoo Finance",
+   "published": "Wed, 23 Dec 2026 14:51:20 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.647,
+    "corroboration": 1.0,
+    "track": 1.206,
+    "track_note": "54/64",
+    "corroborated_by": 0,
+    "effective": 0.2341
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [
+     "climb"
+    ],
+    "bear": [
+     "cut"
+    ]
+   }
+  },
+  {
    "title": "Dan Ives sees Anthropic stock hitting $200, but there's a catch - Yahoo Finance",
    "published": "Wed, 23 Dec 2026 13:09:48 GMT",
    "source": "finance.yahoo.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.633,
+    "recency": 0.631,
     "corroboration": 1.0,
-    "track": 1.205,
-    "track_note": "53/63",
+    "track": 1.206,
+    "track_note": "54/64",
     "corroborated_by": 0,
-    "effective": 0.2288
+    "effective": 0.2285
    },
    "tone": {
     "dir": 0,
@@ -328,12 +330,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.337,
+    "recency": 0.336,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=3 样本不足",
     "corroborated_by": 0,
-    "effective": 0.2021
+    "effective": 0.2016
    },
    "tone": {
     "dir": 0,
@@ -348,12 +350,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.493,
+    "recency": 0.491,
     "corroboration": 1.0,
-    "track": 1.205,
-    "track_note": "53/63",
+    "track": 1.206,
+    "track_note": "54/64",
     "corroborated_by": 0,
-    "effective": 0.178
+    "effective": 0.1778
    },
    "tone": {
     "dir": -1,
@@ -370,12 +372,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.339,
+    "recency": 0.338,
     "corroboration": 1.15,
-    "track": 1.205,
-    "track_note": "53/63",
+    "track": 1.206,
+    "track_note": "54/64",
     "corroborated_by": 1,
-    "effective": 0.1407
+    "effective": 0.1406
    },
    "tone": {
     "dir": 0,
@@ -390,12 +392,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.358,
+    "recency": 0.357,
     "corroboration": 1.0,
-    "track": 1.205,
-    "track_note": "53/63",
+    "track": 1.206,
+    "track_note": "54/64",
     "corroborated_by": 0,
-    "effective": 0.1295
+    "effective": 0.1293
    },
    "tone": {
     "dir": -1,
@@ -406,18 +408,40 @@
    }
   },
   {
+   "title": "Anthropic Stock: Why Nasdaq 100 Boost Could Fade As More Shares Unlock - Investor's Business Daily",
+   "published": "Mon, 21 Dec 2026 15:48:00 GMT",
+   "source": "investors.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.328,
+    "corroboration": 1.0,
+    "track": 1.21,
+    "track_note": "17/20",
+    "corroborated_by": 0,
+    "effective": 0.1191
+   },
+   "tone": {
+    "dir": -1,
+    "bull": [],
+    "bear": [
+     "unlock"
+    ]
+   }
+  },
+  {
    "title": "Anthropic stock sinks 10% on its first day in the Nasdaq-100 - Yahoo Finance",
    "published": "Mon, 21 Dec 2026 15:53:54 GMT",
    "source": "finance.yahoo.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.329,
+    "recency": 0.328,
     "corroboration": 1.0,
-    "track": 1.205,
-    "track_note": "53/63",
+    "track": 1.206,
+    "track_note": "54/64",
     "corroborated_by": 0,
-    "effective": 0.119
+    "effective": 0.1189
    },
    "tone": {
     "dir": -1,
@@ -434,12 +458,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.316,
+    "recency": 0.315,
     "corroboration": 1.0,
     "track": 1.233,
     "track_note": "8/9",
     "corroborated_by": 0,
-    "effective": 0.1168
+    "effective": 0.1165
    },
    "tone": {
     "dir": -1,
@@ -456,12 +480,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.325,
+    "recency": 0.324,
     "corroboration": 1.0,
     "track": 1.067,
     "track_note": "11/18",
     "corroborated_by": 0,
-    "effective": 0.104
+    "effective": 0.1037
    },
    "tone": {
     "dir": -1,
@@ -478,7 +502,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.693,
+    "recency": 0.691,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -492,35 +516,13 @@
    }
   },
   {
-   "title": "Why Anthropic Stock Surged Today - The Motley Fool",
-   "published": "Wed, 23 Dec 2026 22:12:01 GMT",
-   "source": "fool.com",
-   "tier": 4,
-   "weight": {
-    "base": 0.0,
-    "recency": 0.721,
-    "corroboration": 1.3,
-    "track": 1.0,
-    "track_note": "n=0 样本不足",
-    "corroborated_by": 2,
-    "effective": 0.0
-   },
-   "tone": {
-    "dir": 1,
-    "bull": [
-     "surge"
-    ],
-    "bear": []
-   }
-  },
-  {
    "title": "Jim Cramer Called Anthropic 'One of the Top Stocks You Consider for Your Kids.' Today It's Climbing 3% and Is Up 80% in a Month - 24/7 Wall St.",
    "published": "Thu, 24 Dec 2026 14:52:00 GMT",
    "source": "247wallst.com",
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.917,
+    "recency": 0.915,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -542,7 +544,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.714,
+    "recency": 0.712,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -564,7 +566,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.644,
+    "recency": 0.642,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -584,7 +586,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.687,
+    "recency": 0.686,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -606,7 +608,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.316,
+    "recency": 0.315,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -626,7 +628,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.485,
+    "recency": 0.484,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -650,7 +652,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.322,
+    "recency": 0.321,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -697,15 +699,15 @@
    "tier": 3
   },
   {
-   "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters",
-   "published": "Thu, 24 Dec 2026 12:51:53 GMT",
-   "source": "reuters.com",
+   "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ",
+   "published": "Wed, 23 Dec 2026 20:16:41 GMT",
+   "source": "wsj.com",
    "tier": 1
   },
   {
-   "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ",
-   "published": "Wed, 23 Dec 2026 12:58:00 GMT",
-   "source": "wsj.com",
+   "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters",
+   "published": "Wed, 23 Dec 2026 08:40:00 GMT",
+   "source": "reuters.com",
    "tier": 1
   },
   {
@@ -721,6 +723,12 @@
    "tier": 2
   },
   {
+   "title": "Trump says he will sign AI chip export bill that gives US ten years to pursue any export violation - CASRAI",
+   "published": "Thu, 24 Dec 2026 19:06:50 GMT",
+   "source": "casrai.org",
+   "tier": 3
+  },
+  {
    "title": "Chip stocks fall after House passes bill tightening AI export controls - CNBC",
    "published": "Tue, 22 Dec 2026 07:49:33 GMT",
    "source": "cnbc.com",
@@ -733,15 +741,21 @@
    "tier": 1
   },
   {
-   "title": "Trump signals growing willingness to veto AI chip export controls to China - Los Angeles Times",
-   "published": "Wed, 23 Dec 2026 22:03:28 GMT",
-   "source": "latimes.com",
-   "tier": 3
-  },
-  {
    "title": "Congress passes AI chip export controls package - Nextgov/FCW",
    "published": "Mon, 21 Dec 2026 23:33:00 GMT",
    "source": "nextgov.com",
+   "tier": 3
+  },
+  {
+   "title": "Trump says he will sign export controls bill into law - CBS News",
+   "published": "Thu, 24 Dec 2026 18:32:41 GMT",
+   "source": "cbsnews.com",
+   "tier": 2
+  },
+  {
+   "title": "Trump signals growing willingness to veto AI chip export controls to China - Los Angeles Times",
+   "published": "Wed, 23 Dec 2026 22:03:28 GMT",
+   "source": "latimes.com",
    "tier": 3
   },
   {
@@ -751,28 +765,16 @@
    "tier": 1
   },
   {
-   "title": "Trump says he will sign export controls bill into law - CBS News",
-   "published": "Thu, 24 Dec 2026 18:32:41 GMT",
-   "source": "cbsnews.com",
-   "tier": 2
-  },
-  {
    "title": "Trump says he'll sign sweeping AI chips export bill: Report - Yahoo Finance",
    "published": "Thu, 24 Dec 2026 18:33:42 GMT",
    "source": "finance.yahoo.com",
    "tier": 3
   },
   {
-   "title": "Trump to Sign AI Chip Export Controls Bill - CASRAI",
-   "published": "Thu, 24 Dec 2026 19:06:50 GMT",
-   "source": "casrai.org",
-   "tier": 3
-  },
-  {
-   "title": "EU pushes back against new US export controls on AI chips - DW.com",
-   "published": "Wed, 23 Dec 2026 10:28:57 GMT",
-   "source": "dw.com",
-   "tier": 3
+   "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know - WSJ",
+   "published": "Thu, 24 Dec 2026 20:56:17 GMT",
+   "source": "wsj.com",
+   "tier": 1
   }
  ],
  "filings": [
@@ -2993,11 +2995,11 @@
      157.39
     ],
     [
-     "2026-12-24T15:45-05:00",
-     157.13
+     "2026-12-24T15:55-05:00",
+     157.3
     ]
    ],
-   "total": 5529,
+   "total": 5531,
    "persisted": true
   },
   "1h": {
@@ -5700,7 +5702,7 @@
     ],
     [
      "2026-12-24T15:00-05:00",
-     157.13
+     157.3
     ]
    ],
    "total": 1348,
@@ -6172,7 +6174,7 @@
   ],
   "buy_condition_met": false
  },
- "tone_net": 0.3976,
+ "tone_net": 0.2918,
  "signals": {
   "short": {
    "name": "短线",
@@ -6220,7 +6222,7 @@
      "id": "S_ABOVE_MID"
     },
     {
-     "t": "加权新闻口径为正（现 +0.40）",
+     "t": "加权新闻口径为正（现 +0.29）",
      "on": true,
      "live": true,
      "w": 1,
@@ -6270,7 +6272,7 @@
      "id": null
     },
     {
-     "t": "加权新闻口径为负（现 +0.40）",
+     "t": "加权新闻口径为负（现 +0.29）",
      "on": false,
      "live": true,
      "w": 1,
@@ -6458,7 +6460,7 @@
     "id": "S_ABOVE_MID"
    },
    {
-    "t": "加权新闻口径为正（现 +0.40）",
+    "t": "加权新闻口径为正（现 +0.29）",
     "on": true,
     "live": true,
     "w": 1,
@@ -6508,7 +6510,7 @@
     "id": null
    },
    {
-    "t": "加权新闻口径为负（现 +0.40）",
+    "t": "加权新闻口径为负（现 +0.29）",
     "on": false,
     "live": true,
     "w": 1,
@@ -6531,13 +6533,6 @@
   }
  },
  "hourly": [
-  {
-   "h": "2026-12-23 11:00",
-   "price": 150.12,
-   "state": "ABOVE_OPEN",
-   "score": 0,
-   "tone": -0.323
-  },
   {
    "h": "2026-12-23 12:00",
    "price": 152.465,
@@ -6628,12 +6623,19 @@
    "state": "ABOVE_OPEN",
    "score": 0,
    "tone": 0.398
+  },
+  {
+   "h": "2026-12-24 16:00",
+   "price": 157.05,
+   "state": "ABOVE_OPEN",
+   "score": 0,
+   "tone": 0.292
   }
  ],
  "source_records": {
   "finance.yahoo.com": {
-   "n": 63,
-   "hits": 53
+   "n": 64,
+   "hits": 54
   },
   "reuters.com": {
    "n": 12,
@@ -6813,7 +6815,7 @@
   "recency": "0.5 ^ (age_hours / 48)",
   "corroboration": "1 + 0.15 x (independent sources carrying the same story), capped 1.6x",
   "track_record": "0.7..1.3x from hit rate; frozen at 1.0 until n>=5. A 'hit' = this source published an item that was followed within 24h by a move of 4% or more. It measures surfacing market-moving information, not being right.",
-  "pending_observations": 8
+  "pending_observations": 7
  },
  "next_unlock": {
   "date": "2027-01-05",
