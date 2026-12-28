@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-28T12:20:06-05:00",
+ "generated": "2026-12-28T12:30:05-05:00",
  "errors": [],
  "quote": {
-  "price": 155.19,
+  "price": 154.284,
   "prev_close": 157.0500030517578,
-  "pct_vs_prev": -1.18,
-  "pct_vs_ipo": 86.98,
-  "pct_vs_day1_open": 39.18,
+  "pct_vs_prev": -1.76,
+  "pct_vs_ipo": 85.88,
+  "pct_vs_day1_open": 38.37,
   "day_high": 157.685,
   "day_low": 152.41,
   "high_52w": 161.87,
   "low_52w": 73.85,
-  "volume": 48922923,
-  "market_time": 1798478406,
+  "volume": 50359058,
+  "market_time": 1798479005,
   "currency": "USD",
-  "regular_close": 155.19,
+  "regular_close": 154.284,
   "extended": false,
   "day_open": null
  },
@@ -26,12 +26,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.977,
+    "recency": 0.975,
     "corroboration": 1.0,
     "track": 1.208,
     "track_note": "55/65",
     "corroborated_by": 0,
-    "effective": 0.3541
+    "effective": 0.3532
    },
    "tone": {
     "dir": 1,
@@ -48,12 +48,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.831,
+    "recency": 0.829,
     "corroboration": 1.15,
     "track": 1.208,
     "track_note": "55/65",
     "corroborated_by": 1,
-    "effective": 0.3462
+    "effective": 0.3453
    },
    "tone": {
     "dir": 0,
@@ -68,12 +68,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.97,
+    "recency": 0.968,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=3 样本不足",
     "corroborated_by": 0,
-    "effective": 0.291
+    "effective": 0.2903
    },
    "tone": {
     "dir": 0,
@@ -88,12 +88,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.916,
+    "recency": 0.914,
     "corroboration": 1.0,
     "track": 1.043,
     "track_note": "12/21",
     "corroborated_by": 0,
-    "effective": 0.2866
+    "effective": 0.2859
    },
    "tone": {
     "dir": 1,
@@ -110,12 +110,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.951,
+    "recency": 0.949,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
     "corroborated_by": 0,
-    "effective": 0.2854
+    "effective": 0.2847
    },
    "tone": {
     "dir": -1,
@@ -132,12 +132,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.191,
+    "recency": 0.19,
     "corroboration": 1.15,
     "track": 1.088,
     "track_note": "11/17",
     "corroborated_by": 1,
-    "effective": 0.2385
+    "effective": 0.2379
    },
    "tone": {
     "dir": 1,
@@ -154,12 +154,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.447,
+    "recency": 0.446,
     "corroboration": 1.15,
     "track": 1.208,
     "track_note": "55/65",
     "corroborated_by": 1,
-    "effective": 0.1864
+    "effective": 0.186
    },
    "tone": {
     "dir": 0,
@@ -174,12 +174,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.455,
+    "recency": 0.454,
     "corroboration": 1.0,
     "track": 1.208,
     "track_note": "55/65",
     "corroborated_by": 0,
-    "effective": 0.1648
+    "effective": 0.1644
    },
    "tone": {
     "dir": 0,
@@ -194,12 +194,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.472,
+    "recency": 0.471,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=1 样本不足",
     "corroborated_by": 0,
-    "effective": 0.1416
+    "effective": 0.1413
    },
    "tone": {
     "dir": 1,
@@ -221,7 +221,7 @@
     "track": 1.214,
     "track_note": "6/7",
     "corroborated_by": 0,
-    "effective": 0.1133
+    "effective": 0.113
    },
    "tone": {
     "dir": 0,
@@ -240,12 +240,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.373,
+    "recency": 0.372,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=2 样本不足",
     "corroborated_by": 0,
-    "effective": 0.112
+    "effective": 0.1117
    },
    "tone": {
     "dir": 0,
@@ -264,12 +264,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.253,
+    "recency": 0.252,
     "corroboration": 1.0,
     "track": 1.214,
     "track_note": "18/21",
     "corroborated_by": 0,
-    "effective": 0.0921
+    "effective": 0.0919
    },
    "tone": {
     "dir": 1,
@@ -286,12 +286,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.304,
+    "recency": 0.303,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=1 样本不足",
     "corroborated_by": 0,
-    "effective": 0.0912
+    "effective": 0.091
    },
    "tone": {
     "dir": 0,
@@ -315,7 +315,7 @@
     "track": 1.129,
     "track_note": "5/7",
     "corroborated_by": 0,
-    "effective": 0.0859
+    "effective": 0.0857
    },
    "tone": {
     "dir": 0,
@@ -330,12 +330,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.235,
+    "recency": 0.234,
     "corroboration": 1.0,
     "track": 1.208,
     "track_note": "55/65",
     "corroborated_by": 0,
-    "effective": 0.085
+    "effective": 0.0848
    },
    "tone": {
     "dir": 1,
@@ -352,12 +352,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.179,
+    "recency": 0.178,
     "corroboration": 1.0,
     "track": 1.214,
     "track_note": "18/21",
     "corroborated_by": 0,
-    "effective": 0.0652
+    "effective": 0.065
    },
    "tone": {
     "dir": 1,
@@ -379,7 +379,7 @@
     "track": 1.208,
     "track_note": "55/65",
     "corroborated_by": 0,
-    "effective": 0.0603
+    "effective": 0.0602
    },
    "tone": {
     "dir": 0,
@@ -399,7 +399,7 @@
     "track": 1.208,
     "track_note": "55/65",
     "corroborated_by": 0,
-    "effective": 0.0301
+    "effective": 0.03
    },
    "tone": {
     "dir": 0,
@@ -434,7 +434,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.953,
+    "recency": 0.951,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -454,7 +454,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.479,
+    "recency": 0.478,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -474,7 +474,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.755,
+    "recency": 0.753,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -494,7 +494,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.726,
+    "recency": 0.724,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -514,7 +514,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.567,
+    "recency": 0.565,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -534,7 +534,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.445,
+    "recency": 0.444,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -554,7 +554,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.831,
+    "recency": 0.829,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -574,7 +574,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.19,
+    "recency": 0.189,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -596,7 +596,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.642,
+    "recency": 0.641,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -616,7 +616,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.992,
+    "recency": 0.99,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -659,22 +659,22 @@
    "symbol": "^NDX",
    "label": "纳斯达克 100",
    "kind": "sector",
-   "price": 27815.465,
-   "pct": -0.04
+   "price": 27799.0,
+   "pct": -0.1
   },
   {
    "symbol": "NVDA",
    "label": "英伟达（AI 同业）",
    "kind": "peer",
-   "price": 140.32,
-   "pct": -0.64
+   "price": 140.135,
+   "pct": -0.77
   },
   {
    "symbol": "^TNX",
    "label": "美债 10 年期收益率",
    "kind": "rates",
-   "price": 5.028,
-   "pct": 0.36
+   "price": 5.032,
+   "pct": 0.44
   }
  ],
  "policy": [
@@ -3029,11 +3029,15 @@
      155.1169
     ],
     [
-     "2026-12-28T12:20-05:00",
-     155.17
+     "2026-12-28T12:25-05:00",
+     154.22
+    ],
+    [
+     "2026-12-28T12:30-05:00",
+     154.255
     ]
    ],
-   "total": 5664,
+   "total": 5667,
    "persisted": true
   },
   "1h": {
@@ -5784,7 +5788,7 @@
     ],
     [
      "2026-12-28T11:30-05:00",
-     155.21
+     154.22
     ],
     [
      "2026-12-28T11:40-05:00",
@@ -5797,9 +5801,13 @@
     [
      "2026-12-28T12:20-05:00",
      155.17
+    ],
+    [
+     "2026-12-28T12:30-05:00",
+     154.255
     ]
    ],
-   "total": 1379,
+   "total": 1380,
    "persisted": true
   },
   "1d": {
@@ -5906,7 +5914,7 @@
     ],
     [
      "2026-12-28T09:30-05:00",
-     155.19
+     154.24
     ]
    ],
    "total": 26,
@@ -5940,7 +5948,7 @@
     ],
     [
      "2026-12-28T00:00-05:00",
-     155.19
+     154.24
     ]
    ],
    "total": 7,
@@ -5953,8 +5961,8 @@
      157.05
     ],
     [
-     "2026-12-28T12:20-05:00",
-     155.17
+     "2026-12-28T12:30-05:00",
+     154.24
     ]
    ],
    "total": 2,
@@ -6244,7 +6252,7 @@
   "state": "ABOVE_OPEN",
   "headline": "站在首日开盘价上方",
   "evidence": [
-   "现价 $155.19：较发行价 $83 +87.0%，较首日开盘 $111.50 +39.2%",
+   "现价 $154.28：较发行价 $83 +85.9%，较首日开盘 $111.50 +38.4%",
    "一、二级信源基本面消息：无",
    "已解禁 618M 股，为 IPO 流通盘 980M 的 63%"
   ],
@@ -6278,17 +6286,17 @@
    "name": "短线",
    "horizon": "数日内",
    "score": 0,
-   "net": 1,
+   "net": 0,
    "cap": 13,
-   "up": 2,
+   "up": 1,
    "down": 1,
-   "up_n": 2,
+   "up_n": 1,
    "down_n": 1,
-   "raw": 1,
+   "raw": 0,
    "note": "全部以当日开盘为参照，首日也成立。相对强弱把大盘波动和个股问题分开。",
    "positive": [
     {
-     "t": "日内跌幅 ≥4% 且无基本面消息（现 +39.18%，自当日开盘）",
+     "t": "日内跌幅 ≥4% 且无基本面消息（现 +38.37%，自当日开盘）",
      "on": false,
      "live": true,
      "w": 2,
@@ -6296,7 +6304,7 @@
      "id": "S_DROP"
     },
     {
-     "t": "跌幅主要来自大盘而非个股（ANT +39.2% vs 纳指100 -0.0%，相对强弱 +39.2）",
+     "t": "跌幅主要来自大盘而非个股（ANT +38.4% vs 纳指100 -0.1%，相对强弱 +38.5）",
      "on": false,
      "live": true,
      "w": 3,
@@ -6313,7 +6321,7 @@
     },
     {
      "t": "现价站上当日中位价",
-     "on": true,
+     "on": false,
      "live": true,
      "w": 1,
      "why": "纯价格位置，没有任何信息含量，只是方向的粗略读数",
@@ -6330,7 +6338,7 @@
    ],
    "negative": [
     {
-     "t": "日内涨幅 ≥4%（现 +39.18%，短线追高）",
+     "t": "日内涨幅 ≥4%（现 +38.37%，短线追高）",
      "on": true,
      "live": true,
      "w": 1,
@@ -6338,7 +6346,7 @@
      "id": "S_CHASE"
     },
     {
-     "t": "显著跑输大盘（相对强弱 +39.2，个股自身问题）",
+     "t": "显著跑输大盘（相对强弱 +38.5，个股自身问题）",
      "on": false,
      "live": true,
      "w": 3,
@@ -6378,15 +6386,15 @@
      "id": null
     }
    ],
-   "intraday_pct": 39.18,
-   "ndx_pct": -0.04,
-   "rel": 39.22,
-   "tnx": 5.028,
+   "intraday_pct": 38.37,
+   "ndx_pct": -0.1,
+   "rel": 38.47,
+   "tnx": 5.032,
    "live_refs": {
     "ipo": 83.0,
     "open": 111.5,
     "mid": 155.0475,
-    "ndx": -0.04,
+    "ndx": -0.1,
     "small": 4.0,
     "high": 161.87,
     "bad": false
@@ -6503,12 +6511,12 @@
     "rev_annual": 44322666666.666664,
     "cash": 232351000000.0
    },
-   "ps": 46.3,
+   "ps": 46.1,
    "pending_shares": 9897000000,
    "op_margin": -3.8,
    "ocf": 6569,
-   "ev_sales": 41.0,
-   "cash_pct": 11.3,
+   "ev_sales": 40.8,
+   "cash_pct": 11.4,
    "compute_share": 56.6
   }
  },
@@ -6516,17 +6524,17 @@
   "name": "短线",
   "horizon": "数日内",
   "score": 0,
-  "net": 1,
+  "net": 0,
   "cap": 13,
-  "up": 2,
+  "up": 1,
   "down": 1,
-  "up_n": 2,
+  "up_n": 1,
   "down_n": 1,
-  "raw": 1,
+  "raw": 0,
   "note": "全部以当日开盘为参照，首日也成立。相对强弱把大盘波动和个股问题分开。",
   "positive": [
    {
-    "t": "日内跌幅 ≥4% 且无基本面消息（现 +39.18%，自当日开盘）",
+    "t": "日内跌幅 ≥4% 且无基本面消息（现 +38.37%，自当日开盘）",
     "on": false,
     "live": true,
     "w": 2,
@@ -6534,7 +6542,7 @@
     "id": "S_DROP"
    },
    {
-    "t": "跌幅主要来自大盘而非个股（ANT +39.2% vs 纳指100 -0.0%，相对强弱 +39.2）",
+    "t": "跌幅主要来自大盘而非个股（ANT +38.4% vs 纳指100 -0.1%，相对强弱 +38.5）",
     "on": false,
     "live": true,
     "w": 3,
@@ -6551,7 +6559,7 @@
    },
    {
     "t": "现价站上当日中位价",
-    "on": true,
+    "on": false,
     "live": true,
     "w": 1,
     "why": "纯价格位置，没有任何信息含量，只是方向的粗略读数",
@@ -6568,7 +6576,7 @@
   ],
   "negative": [
    {
-    "t": "日内涨幅 ≥4%（现 +39.18%，短线追高）",
+    "t": "日内涨幅 ≥4%（现 +38.37%，短线追高）",
     "on": true,
     "live": true,
     "w": 1,
@@ -6576,7 +6584,7 @@
     "id": "S_CHASE"
    },
    {
-    "t": "显著跑输大盘（相对强弱 +39.2，个股自身问题）",
+    "t": "显著跑输大盘（相对强弱 +38.5，个股自身问题）",
     "on": false,
     "live": true,
     "w": 3,
@@ -6616,15 +6624,15 @@
     "id": null
    }
   ],
-  "intraday_pct": 39.18,
-  "ndx_pct": -0.04,
-  "rel": 39.22,
-  "tnx": 5.028,
+  "intraday_pct": 38.37,
+  "ndx_pct": -0.1,
+  "rel": 38.47,
+  "tnx": 5.032,
   "live_refs": {
    "ipo": 83.0,
    "open": 111.5,
    "mid": 155.0475,
-   "ndx": -0.04,
+   "ndx": -0.1,
    "small": 4.0,
    "high": 161.87,
    "bad": false
@@ -6724,7 +6732,7 @@
   },
   {
    "h": "2026-12-28 12:00",
-   "price": 155.19,
+   "price": 154.284,
    "state": "ABOVE_OPEN",
    "score": 0,
    "tone": 0.322
