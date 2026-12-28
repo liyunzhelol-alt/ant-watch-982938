@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T14:08:11-05:00",
+ "generated": "2026-12-28T18:00:11-05:00",
  "config_created": "2026-11-21",
  "errors": [],
  "series": {
@@ -3825,17 +3825,17 @@
    "group": "rates",
    "key": true,
    "dir": "neutral",
-   "value": 5.41,
-   "date": "2026-12-22",
-   "n": 12458,
-   "pctile_full": 50.0,
-   "pctile_1y": 89.9,
-   "z_1y": 1.31,
+   "value": 5.43,
+   "date": "2026-12-24",
+   "n": 12460,
+   "pctile_full": 50.3,
+   "pctile_1y": 92.8,
+   "z_1y": 1.37,
    "min_1y": 4.64,
    "max_1y": 5.67,
-   "chg_1": 0.0,
-   "chg_5": 0.17,
-   "chg_20": 0.12,
+   "chg_1": 0.01,
+   "chg_5": 0.05,
+   "chg_20": 0.19,
    "hist_min": 0.99,
    "hist_max": 15.21,
    "spark": [
@@ -4584,8 +4584,12 @@
      5.38
     ],
     [
-     "2026-12-22",
-     5.41
+     "2026-12-23",
+     5.42
+    ],
+    [
+     "2026-12-24",
+     5.43
     ]
    ]
   },
@@ -4596,17 +4600,17 @@
    "group": "rates",
    "key": true,
    "dir": "neutral",
-   "value": 5.02,
-   "date": "2026-12-22",
-   "n": 16228,
-   "pctile_full": 46.5,
-   "pctile_1y": 87.9,
-   "z_1y": 1.26,
+   "value": 5.04,
+   "date": "2026-12-24",
+   "n": 16230,
+   "pctile_full": 46.7,
+   "pctile_1y": 88.4,
+   "z_1y": 1.31,
    "min_1y": 3.97,
    "max_1y": 5.31,
-   "chg_1": 0.0,
-   "chg_5": 0.18,
-   "chg_20": 0.1,
+   "chg_1": 0.01,
+   "chg_5": 0.05,
+   "chg_20": 0.19,
    "hist_min": 0.52,
    "hist_max": 15.84,
    "spark": [
@@ -5355,8 +5359,12 @@
      4.99
     ],
     [
-     "2026-12-22",
-     5.02
+     "2026-12-23",
+     5.03
+    ],
+    [
+     "2026-12-24",
+     5.04
     ]
    ]
   },
@@ -5368,16 +5376,16 @@
    "key": false,
    "dir": "neutral",
    "value": 4.85,
-   "date": "2026-12-22",
-   "n": 12636,
+   "date": "2026-12-24",
+   "n": 12638,
    "pctile_full": 53.4,
-   "pctile_1y": 96.4,
-   "z_1y": 1.54,
+   "pctile_1y": 96.0,
+   "z_1y": 1.52,
    "min_1y": 3.38,
    "max_1y": 4.92,
    "chg_1": -0.01,
-   "chg_5": 0.18,
-   "chg_20": 0.22,
+   "chg_5": 0.04,
+   "chg_20": 0.24,
    "hist_min": 0.09,
    "hist_max": 16.95,
    "spark": null
@@ -5390,16 +5398,16 @@
    "key": false,
    "dir": "neutral",
    "value": 0.19,
-   "date": "2026-12-24",
-   "n": 12638,
+   "date": "2026-12-28",
+   "n": 12639,
    "pctile_full": 25.1,
-   "pctile_1y": 5.6,
-   "z_1y": -1.75,
+   "pctile_1y": 6.0,
+   "z_1y": -1.74,
    "min_1y": 0.14,
    "max_1y": 0.74,
-   "chg_1": 0.02,
-   "chg_5": 0.01,
-   "chg_20": -0.05,
+   "chg_1": 0.0,
+   "chg_5": 0.02,
+   "chg_20": -0.06,
    "hist_min": -2.41,
    "hist_max": 2.91,
    "spark": null
@@ -5412,16 +5420,16 @@
    "key": true,
    "dir": "neutral",
    "value": 2.17,
-   "date": "2026-12-24",
-   "n": 5999,
+   "date": "2026-12-28",
+   "n": 6000,
    "pctile_full": 44.6,
-   "pctile_1y": 9.6,
-   "z_1y": -1.55,
+   "pctile_1y": 10.0,
+   "z_1y": -1.54,
    "min_1y": 2.07,
    "max_1y": 2.5,
    "chg_1": 0.0,
-   "chg_5": 0.04,
-   "chg_20": 0.05,
+   "chg_5": 0.03,
+   "chg_20": 0.02,
    "hist_min": 0.04,
    "hist_max": 3.02,
    "spark": [
@@ -6174,7 +6182,7 @@
      2.17
     ],
     [
-     "2026-12-24",
+     "2026-12-28",
      2.17
     ]
    ]
@@ -6186,17 +6194,17 @@
    "group": "inflation",
    "key": false,
    "dir": "neutral",
-   "value": 2.18,
-   "date": "2026-12-24",
-   "n": 5999,
-   "pctile_full": 35.0,
-   "pctile_1y": 37.3,
-   "z_1y": -0.49,
+   "value": 2.17,
+   "date": "2026-12-28",
+   "n": 6000,
+   "pctile_full": 33.7,
+   "pctile_1y": 33.2,
+   "z_1y": -0.61,
    "min_1y": 2.05,
    "max_1y": 2.36,
-   "chg_1": 0.02,
-   "chg_5": 0.03,
-   "chg_20": 0.07,
+   "chg_1": -0.01,
+   "chg_5": 0.02,
+   "chg_20": 0.03,
    "hist_min": 0.43,
    "hist_max": 3.05,
    "spark": null
@@ -6208,17 +6216,17 @@
    "group": "inflation",
    "key": true,
    "dir": "neutral",
-   "value": 2.86,
-   "date": "2026-12-22",
-   "n": 5997,
+   "value": 2.87,
+   "date": "2026-12-24",
+   "n": 5999,
    "pctile_full": 99.3,
-   "pctile_1y": 90.7,
+   "pctile_1y": 91.6,
    "z_1y": 1.56,
    "min_1y": 1.72,
    "max_1y": 2.95,
-   "chg_1": -0.01,
-   "chg_5": 0.09,
-   "chg_20": 0.07,
+   "chg_1": 0.01,
+   "chg_5": 0.01,
+   "chg_20": 0.14,
    "hist_min": -1.19,
    "hist_max": 3.15,
    "spark": [
@@ -6967,8 +6975,12 @@
      2.86
     ],
     [
-     "2026-12-22",
+     "2026-12-23",
      2.86
+    ],
+    [
+     "2026-12-24",
+     2.87
     ]
    ]
   },
@@ -7002,11 +7014,11 @@
    "key": false,
    "dir": "neutral",
    "value": 4.15,
-   "date": "2026-12-28",
-   "n": 1979,
+   "date": "2026-12-29",
+   "n": 1980,
    "pctile_full": 49.1,
    "pctile_1y": 100.0,
-   "z_1y": 2.92,
+   "z_1y": 2.88,
    "min_1y": 3.65,
    "max_1y": 4.15,
    "chg_1": 0.0,
@@ -7024,16 +7036,16 @@
    "key": false,
    "dir": "down_is_stress",
    "value": 0.85,
-   "date": "2026-12-24",
-   "n": 3395,
+   "date": "2026-12-28",
+   "n": 3396,
    "pctile_full": 13.4,
-   "pctile_1y": 52.4,
+   "pctile_1y": 52.6,
    "z_1y": -0.23,
    "min_1y": 0.03,
    "max_1y": 105.993,
-   "chg_1": -0.565,
-   "chg_5": -18.652,
-   "chg_20": 0.55,
+   "chg_1": 0.0,
+   "chg_5": 0.382,
+   "chg_20": 0.5,
    "hist_min": 0.0,
    "hist_max": 2553.716,
    "spark": null
@@ -7045,17 +7057,17 @@
    "group": "funding",
    "key": false,
    "dir": "down_is_stress",
-   "value": 6749679.0,
-   "date": "2026-12-16",
-   "n": 1253,
-   "pctile_full": 79.4,
-   "pctile_1y": 92.2,
-   "z_1y": 0.84,
+   "value": 6758063.0,
+   "date": "2026-12-23",
+   "n": 1254,
+   "pctile_full": 79.7,
+   "pctile_1y": 96.2,
+   "z_1y": 0.97,
    "min_1y": 6573602.0,
    "max_1y": 6759955.0,
-   "chg_1": 6572.0,
-   "chg_5": -9188.0,
-   "chg_20": 11489.0,
+   "chg_1": 8384.0,
+   "chg_5": 16611.0,
+   "chg_20": 9496.0,
    "hist_min": 712809.0,
    "hist_max": 8965487.0,
    "spark": null
@@ -7064,13 +7076,13 @@
  "quotes": {
   "^VIX": {
    "symbol": "^VIX",
-   "price": 15.67,
-   "pct_1d": 5.74,
-   "pct_5d": -9.89,
-   "pct_20d": -34.19,
+   "price": 15.43,
+   "pct_1d": 4.12,
+   "pct_5d": -11.27,
+   "pct_20d": -35.2,
    "high_6mo": 35.88999938964844,
-   "drawdown_6mo": 56.34,
-   "ma20": 20.35,
+   "drawdown_6mo": 57.01,
+   "ma20": 20.34,
    "above_ma20": false,
    "high_52w": 40.03,
    "low_52w": 13.8,
@@ -7081,14 +7093,14 @@
   },
   "^MOVE": {
    "symbol": "^MOVE",
-   "price": 89.6835,
-   "pct_1d": 8.41,
-   "pct_5d": 3.04,
-   "pct_20d": -5.89,
+   "price": 88.688,
+   "pct_1d": 7.2,
+   "pct_5d": 1.89,
+   "pct_20d": -6.94,
    "high_6mo": 113.5999984741211,
-   "drawdown_6mo": 21.05,
-   "ma20": 89.27,
-   "above_ma20": true,
+   "drawdown_6mo": 21.93,
+   "ma20": 89.22,
+   "above_ma20": false,
    "high_52w": 115.02,
    "low_52w": 55.77,
    "spark": null,
@@ -7098,13 +7110,13 @@
   },
   "^GSPC": {
    "symbol": "^GSPC",
-   "price": 7408.39,
-   "pct_1d": -0.3,
-   "pct_5d": 1.47,
-   "pct_20d": 1.52,
+   "price": 7418.97,
+   "pct_1d": -0.16,
+   "pct_5d": 1.61,
+   "pct_20d": 1.66,
    "high_6mo": 7818.93017578125,
-   "drawdown_6mo": 5.25,
-   "ma20": 7246.94,
+   "drawdown_6mo": 5.12,
+   "ma20": 7247.46,
    "above_ma20": true,
    "high_52w": 7844.52,
    "low_52w": 6316.91,
@@ -7363,7 +7375,7 @@
     ],
     [
      "2026-12-28",
-     99.57
+     99.71
     ]
    ],
    "label": "标普 500",
@@ -7372,13 +7384,13 @@
   },
   "^NDX": {
    "symbol": "^NDX",
-   "price": 27842.566,
-   "pct_1d": -0.57,
-   "pct_5d": 0.06,
-   "pct_20d": 4.18,
+   "price": 27924.635,
+   "pct_1d": -0.28,
+   "pct_5d": 0.35,
+   "pct_20d": 4.48,
    "high_6mo": 31224.470703125,
-   "drawdown_6mo": 10.83,
-   "ma20": 27052.86,
+   "drawdown_6mo": 10.57,
+   "ma20": 27056.97,
    "above_ma20": true,
    "high_52w": 31361.37,
    "low_52w": 22841.42,
@@ -7389,13 +7401,13 @@
   },
   "^RUT": {
    "symbol": "^RUT",
-   "price": 2690.5017,
-   "pct_1d": -0.4,
-   "pct_5d": 0.12,
-   "pct_20d": -2.17,
+   "price": 2692.1924,
+   "pct_1d": -0.34,
+   "pct_5d": 0.19,
+   "pct_20d": -2.11,
    "high_6mo": 3068.419921875,
-   "drawdown_6mo": 12.32,
-   "ma20": 2697.36,
+   "drawdown_6mo": 12.26,
+   "ma20": 2697.44,
    "above_ma20": false,
    "high_52w": 3069.71,
    "low_52w": 2404.99,
@@ -7406,13 +7418,13 @@
   },
   "GLD": {
    "symbol": "GLD",
-   "price": 328.79,
-   "pct_1d": -1.1,
-   "pct_5d": -1.56,
-   "pct_20d": -1.68,
+   "price": 329.02,
+   "pct_1d": -1.03,
+   "pct_5d": -1.49,
+   "pct_20d": -1.61,
    "high_6mo": 428.07000732421875,
-   "drawdown_6mo": 23.19,
-   "ma20": 337.34,
+   "drawdown_6mo": 23.14,
+   "ma20": 337.35,
    "above_ma20": false,
    "high_52w": 509.7,
    "low_52w": 313.96,
@@ -7671,7 +7683,7 @@
     ],
     [
      "2026-12-28",
-     89.2
+     89.27
     ]
    ],
    "label": "黄金 GLD",
@@ -7680,13 +7692,13 @@
   },
   "BTC-USD": {
    "symbol": "BTC-USD",
-   "price": 48405.47,
-   "pct_1d": -1.69,
-   "pct_5d": 2.99,
-   "pct_20d": 2.34,
+   "price": 48549.35,
+   "pct_1d": -1.4,
+   "pct_5d": 3.3,
+   "pct_20d": 2.65,
    "high_6mo": 86602.9140625,
-   "drawdown_6mo": 44.11,
-   "ma20": 47160.67,
+   "drawdown_6mo": 43.94,
+   "ma20": 47167.87,
    "above_ma20": true,
    "high_52w": 97860.6,
    "low_52w": 40863.93,
@@ -8066,12 +8078,12 @@
   },
   "HG=F": {
    "symbol": "HG=F",
-   "price": 5.464,
-   "pct_1d": 0.16,
-   "pct_5d": 1.5,
-   "pct_20d": -0.96,
+   "price": 5.477,
+   "pct_1d": 0.4,
+   "pct_5d": 1.75,
+   "pct_20d": -0.73,
    "high_6mo": 6.803500175476074,
-   "drawdown_6mo": 19.69,
+   "drawdown_6mo": 19.5,
    "ma20": 5.44,
    "above_ma20": true,
    "high_52w": 6.83,
@@ -8083,13 +8095,13 @@
   },
   "CL=F": {
    "symbol": "CL=F",
-   "price": 79.88,
-   "pct_1d": -1.3,
-   "pct_5d": -1.69,
-   "pct_20d": -3.85,
+   "price": 80.12,
+   "pct_1d": -1.0,
+   "pct_5d": -1.39,
+   "pct_20d": -3.56,
    "high_6mo": 105.83000183105469,
-   "drawdown_6mo": 24.52,
-   "ma20": 81.57,
+   "drawdown_6mo": 24.29,
+   "ma20": 81.58,
    "above_ma20": false,
    "high_52w": 119.48,
    "low_52w": 55.76,
@@ -8100,12 +8112,12 @@
   },
   "HYG": {
    "symbol": "HYG",
-   "price": 76.295,
+   "price": 76.29,
    "pct_1d": -0.1,
-   "pct_5d": 0.34,
-   "pct_20d": -0.41,
+   "pct_5d": 0.33,
+   "pct_20d": -0.42,
    "high_6mo": 80.01000213623047,
-   "drawdown_6mo": 4.64,
+   "drawdown_6mo": 4.65,
    "ma20": 76.22,
    "above_ma20": true,
    "high_52w": 81.24,
@@ -8117,12 +8129,12 @@
   },
   "LQD": {
    "symbol": "LQD",
-   "price": 102.895,
-   "pct_1d": -0.14,
-   "pct_5d": -0.3,
-   "pct_20d": -1.06,
+   "price": 102.92,
+   "pct_1d": -0.12,
+   "pct_5d": -0.27,
+   "pct_20d": -1.04,
    "high_6mo": 109.69999694824219,
-   "drawdown_6mo": 6.2,
+   "drawdown_6mo": 6.18,
    "ma20": 103.34,
    "above_ma20": false,
    "high_52w": 111.93,
@@ -8134,13 +8146,13 @@
   },
   "TLT": {
    "symbol": "TLT",
-   "price": 79.675,
-   "pct_1d": 0.01,
+   "price": 79.67,
+   "pct_1d": 0.0,
    "pct_5d": -0.83,
-   "pct_20d": -1.96,
+   "pct_20d": -1.97,
    "high_6mo": 87.44999694824219,
-   "drawdown_6mo": 8.89,
-   "ma20": 80.67,
+   "drawdown_6mo": 8.9,
+   "ma20": 80.66,
    "above_ma20": false,
    "high_52w": 90.86,
    "low_52w": 76.43,
@@ -8399,7 +8411,7 @@
     ],
     [
      "2026-12-28",
-     91.11
+     91.1
     ]
    ],
    "label": "20+ 年美债 TLT",
@@ -8408,12 +8420,12 @@
   },
   "DX-Y.NYB": {
    "symbol": "DX-Y.NYB",
-   "price": 106.445,
-   "pct_1d": 0.36,
-   "pct_5d": 0.15,
-   "pct_20d": 2.34,
+   "price": 106.414,
+   "pct_1d": 0.33,
+   "pct_5d": 0.12,
+   "pct_20d": 2.31,
    "high_6mo": 106.62000274658203,
-   "drawdown_6mo": 0.16,
+   "drawdown_6mo": 0.19,
    "ma20": 105.54,
    "above_ma20": true,
    "high_52w": 106.65,
@@ -8425,12 +8437,12 @@
   },
   "USDCAD=X": {
    "symbol": "USDCAD=X",
-   "price": 1.4362,
-   "pct_1d": -0.03,
-   "pct_5d": -0.53,
-   "pct_20d": 0.82,
+   "price": 1.4352,
+   "pct_1d": -0.1,
+   "pct_5d": -0.6,
+   "pct_20d": 0.75,
    "high_6mo": 1.4480799436569214,
-   "drawdown_6mo": 0.82,
+   "drawdown_6mo": 0.89,
    "ma20": 1.43,
    "above_ma20": true,
    "high_52w": 1.4481,
@@ -8442,12 +8454,12 @@
   },
   "XLU": {
    "symbol": "XLU",
-   "price": 43.665,
-   "pct_1d": -0.06,
-   "pct_5d": 1.62,
-   "pct_20d": -0.15,
+   "price": 43.63,
+   "pct_1d": -0.14,
+   "pct_5d": 1.54,
+   "pct_20d": -0.23,
    "high_6mo": 46.290000915527344,
-   "drawdown_6mo": 5.67,
+   "drawdown_6mo": 5.75,
    "ma20": 43.28,
    "above_ma20": true,
    "high_52w": 47.8,
@@ -8459,12 +8471,12 @@
   },
   "XLY": {
    "symbol": "XLY",
-   "price": 118.45,
-   "pct_1d": -0.47,
-   "pct_5d": 0.66,
-   "pct_20d": -1.27,
+   "price": 118.51,
+   "pct_1d": -0.42,
+   "pct_5d": 0.71,
+   "pct_20d": -1.22,
    "high_6mo": 122.33000183105469,
-   "drawdown_6mo": 3.17,
+   "drawdown_6mo": 3.12,
    "ma20": 117.58,
    "above_ma20": true,
    "high_52w": 125.01,
@@ -8501,26 +8513,26 @@
    "source": "reuters.com"
   },
   {
+   "title": "Oil prices settle lower, shaking off US strike on Cuba - Reuters",
+   "published": "Mon, 28 Dec 2026 20:40:17 GMT",
+   "tier": 2,
+   "source": "reuters.com"
+  },
+  {
    "title": "US asked Iran for direct talks, says senior Iranian official - Reuters",
    "published": "Mon, 28 Dec 2026 02:42:00 GMT",
    "tier": 2,
    "source": "reuters.com"
   },
   {
-   "title": "Oil falls as U.S. push for direct talks with Iran reduces Middle East tensions - CNBC",
-   "published": "Mon, 28 Dec 2026 05:55:31 GMT",
+   "title": "The biggest winners of the data center backlash are hyperscalers. Here's why - CNBC",
+   "published": "Mon, 28 Dec 2026 18:09:53 GMT",
    "tier": 2,
    "source": "cnbc.com"
   },
   {
-   "title": "Oil prices edge lower, shaking off US strike on Cuba - Reuters",
-   "published": "Mon, 28 Dec 2026 17:24:42 GMT",
-   "tier": 2,
-   "source": "reuters.com"
-  },
-  {
-   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
-   "published": "Mon, 28 Dec 2026 02:28:00 GMT",
+   "title": "Oil falls as U.S. push for direct talks with Iran reduces Middle East tensions - CNBC",
+   "published": "Mon, 28 Dec 2026 05:55:31 GMT",
    "tier": 2,
    "source": "cnbc.com"
   },
@@ -8537,8 +8549,8 @@
    "source": "reuters.com"
   },
   {
-   "title": "The biggest winners of the data center backlash are hyperscalers. Here's why - CNBC",
-   "published": "Mon, 28 Dec 2026 18:09:53 GMT",
+   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
+   "published": "Mon, 28 Dec 2026 02:28:00 GMT",
    "tier": 2,
    "source": "cnbc.com"
   },
@@ -8547,18 +8559,6 @@
    "published": "Sun, 27 Dec 2026 13:42:06 GMT",
    "tier": 2,
    "source": "cnbc.com"
-  },
-  {
-   "title": "Iran says it will continue nuclear activities 'stronger than before' - Reuters",
-   "published": "Sun, 27 Dec 2026 14:09:41 GMT",
-   "tier": 2,
-   "source": "reuters.com"
-  },
-  {
-   "title": "Ares Curbs Private Credit Fund Redemptions as 11.9% Request Exit - Bloomberg.com",
-   "published": "Mon, 28 Dec 2026 14:19:51 GMT",
-   "tier": 2,
-   "source": "bloomberg.com"
   },
   {
    "title": "Elon Musk is getting the Nvidia treatment that most companies can only dream of - Yahoo Finance",
@@ -8573,16 +8573,28 @@
    "source": "finance.yahoo.com"
   },
   {
+   "title": "NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally - Yahoo Finance",
+   "published": "Mon, 28 Dec 2026 19:33:17 GMT",
+   "tier": 3,
+   "source": "finance.yahoo.com"
+  },
+  {
+   "title": "Nvidia, Critical Metals, Moderna, Coinbase, Carnival, and More Stocks That Explain Today’s Market - Barron's",
+   "published": "Mon, 28 Dec 2026 21:16:00 GMT",
+   "tier": 3,
+   "source": "barrons.com"
+  },
+  {
    "title": "Nvidia Stock Hobbles Into New Year on Perfect Storm of Bad Omens - Barron's",
    "published": "Mon, 28 Dec 2026 15:06:00 GMT",
    "tier": 3,
    "source": "barrons.com"
   },
   {
-   "title": "Nvidia, Critical Metals, Moderna, Coinbase, Carnival, and More Stocks That Explain Today’s Market - Barron's",
-   "published": "Mon, 28 Dec 2026 17:25:00 GMT",
+   "title": "Nvidia's Biggest Threat: When Customers Become Competitors (Rating Upgrade) (NASDAQ:NVDA) - Seeking Alpha",
+   "published": "Mon, 28 Dec 2026 20:16:37 GMT",
    "tier": 3,
-   "source": "barrons.com"
+   "source": "seekingalpha.com"
   }
  ],
  "charts": [
@@ -8760,19 +8772,19 @@
    "note": "银行间融资压力的直接读数。持续 >15bp 才算紧。"
   },
   "real_10y_implied": {
-   "value": 2.85,
+   "value": 2.87,
    "label": "10 年隐含实际利率",
    "unit": "%",
    "note": "名义减通胀预期。>2% 属限制性，压增长。"
   },
   "spx_drawdown": {
-   "value": 5.25,
+   "value": 5.12,
    "label": "标普距半年高点回撤",
    "unit": "%",
    "note": "回撤本身不是信用事件，别混为一谈。"
   },
   "defensive_rotation": {
-   "value": 1.12,
+   "value": 0.99,
    "label": "防御轮动 (XLU−XLY, 20日)",
    "unit": "pp",
    "note": "正值 = 资金在往防御资产躲。"
@@ -8823,7 +8835,7 @@
  },
  "index": {
   "value": 2.0,
-  "mean": 1.81,
+  "mean": 1.8,
   "max_hard": 2.4,
   "band": {
    "from": 2.0,
@@ -8911,19 +8923,19 @@
     "id": "market",
     "label": "市场应激",
     "weight": 0.15,
-    "score": 0.19,
+    "score": 0.12,
     "manual": false,
     "note": "反应最快、噪音也最大。单独高位只说明在去杠杆，不说明有危机。",
     "inputs": [
      {
       "label": "VIX",
-      "value": 15.67,
-      "score": 0.19142857142857142
+      "value": 15.43,
+      "score": 0.12285714285714278
      },
      {
       "label": "标普回撤",
-      "value": 5.25,
-      "score": 0.1
+      "value": 5.12,
+      "score": 0.04800000000000004
      }
     ]
    },
@@ -8944,7 +8956,7 @@
    }
   ],
   "driver": "信用",
-  "formula": "0.6×加权平均(1.81) + 0.4×硬数据最大分项(2.4)",
+  "formula": "0.6×加权平均(1.8) + 0.4×硬数据最大分项(2.4)",
   "bands": [
    {
     "from": 0.0,
@@ -9070,7 +9082,7 @@
     "level": 5.3,
     "note": "基础档。已在区间内。",
     "armed": true,
-    "distance_bp": -11
+    "distance_bp": -13
    },
    {
     "id": "T2",
@@ -9078,7 +9090,7 @@
     "level": 5.75,
     "note": "加第二档。利率更高只是让同一笔赌注更便宜。",
     "armed": false,
-    "distance_bp": 34
+    "distance_bp": 32
    },
    {
     "id": "T3",
@@ -9086,7 +9098,7 @@
     "level": 6.1,
     "note": "最后一档。此后不再加。",
     "armed": false,
-    "distance_bp": 69
+    "distance_bp": 67
    }
   ],
   "never": [
@@ -9111,7 +9123,7 @@
    "test": "VIX <= 25 连续 3 个交易日",
    "note": "黄金这轮跌是追保强制抛售，不是逻辑破了。但强制抛售会持续到最后一个杠杆账户被清完 - 等去杠杆停了再进，不猜底。",
    "armed": true,
-   "vix": 15.67
+   "vix": 15.43
   }
  },
  "euphoria": {
@@ -9148,7 +9160,7 @@
    {
     "id": "spx_ma200",
     "label": "标普距 200 日均线",
-    "value": 0.18,
+    "value": 0.32,
     "unit": "%",
     "date": "2026-12-28",
     "score": 0.1,
@@ -9157,7 +9169,7 @@
    {
     "id": "spec_rel",
     "label": "投机胃口 (ARKK−SPY, 60日)",
-    "value": -11.2,
+    "value": -10.9,
     "unit": "pp",
     "date": "2026-12-28",
     "score": 0.0,
@@ -9171,7 +9183,7 @@
   {
    "level": "info",
    "code": "VIX_CALM",
-   "message": "VIX 回到 15.67（≤25.0）",
+   "message": "VIX 回到 15.43（≤25.0）",
    "action": "强制抛售阶段结束的预先约定信号 → 黄金可以开始建仓（需连续 3 日确认）。"
   },
   {
@@ -9538,9 +9550,9 @@
    "ig": 0.96,
    "claims4w": 184500.0,
    "nfci": -0.438,
-   "dgs30": 5.41,
-   "vix": 15.67,
-   "spx_dd": 5.25
+   "dgs30": 5.43,
+   "vix": 15.43,
+   "spx_dd": 5.12
   }
  ],
  "scenario": {
@@ -9730,10 +9742,10 @@
     ],
     "days_away": -19,
     "status": "past",
-    "probe_value": 5.41,
-    "probe_date": "2026-12-22",
+    "probe_value": 5.43,
+    "probe_date": "2026-12-24",
     "resolved": {
-     "value": 5.41,
+     "value": 5.43,
      "text": "符合预期 → 无动作，继续等"
     }
    },
@@ -9786,7 +9798,7 @@
     "days_away": -18,
     "status": "past",
     "probe_value": 2.17,
-    "probe_date": "2026-12-24",
+    "probe_date": "2026-12-28",
     "resolved": {
      "value": 2.17,
      "text": "通胀预期仍低 → 长久期论点未受损"
@@ -9809,8 +9821,8 @@
     "branches": [],
     "days_away": -5,
     "status": "past",
-    "probe_value": 2.86,
-    "probe_date": "2026-12-22"
+    "probe_value": 2.87,
+    "probe_date": "2026-12-24"
    },
    {
     "id": "tariff-expiry",
@@ -9858,8 +9870,8 @@
     "branches": [],
     "days_away": 30,
     "status": "future",
-    "probe_value": 5.41,
-    "probe_date": "2026-12-22"
+    "probe_value": 5.43,
+    "probe_date": "2026-12-24"
    },
    {
     "id": "capex-guide",
@@ -9914,8 +9926,8 @@
     "branches": [],
     "days_away": 79,
     "status": "future",
-    "probe_value": 5.41,
-    "probe_date": "2026-12-22"
+    "probe_value": 5.43,
+    "probe_date": "2026-12-24"
    },
    {
     "id": "credit-window",
@@ -10014,8 +10026,8 @@
     "branches": [],
     "days_away": 261,
     "status": "future",
-    "probe_value": 5.41,
-    "probe_date": "2026-12-22"
+    "probe_value": 5.43,
+    "probe_date": "2026-12-24"
    }
   ],
   "blind_spots": [
