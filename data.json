@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T16:30:06-05:00",
+ "generated": "2026-12-28T16:40:05-05:00",
  "errors": [],
  "quote": {
   "price": 154.16,
@@ -20,18 +20,38 @@
  },
  "news": [
   {
+   "title": "Anthropic Stock Just Blew Past Barclays’ Target at 61 Times Sales - Yahoo Finance",
+   "published": "Mon, 28 Dec 2026 14:57:14 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.908,
+    "corroboration": 1.15,
+    "track": 1.208,
+    "track_note": "55/65",
+    "corroborated_by": 1,
+    "effective": 0.3781
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
    "title": "Anthropic stock has been soaring, while OpenAI has a $20 billion problem - Yahoo Finance",
    "published": "Mon, 28 Dec 2026 15:44:36 GMT",
    "source": "finance.yahoo.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.92,
+    "recency": 0.918,
     "corroboration": 1.0,
     "track": 1.208,
     "track_note": "55/65",
     "corroborated_by": 0,
-    "effective": 0.3334
+    "effective": 0.3326
    },
    "tone": {
     "dir": 1,
@@ -48,12 +68,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.987,
+    "recency": 0.985,
     "corroboration": 1.0,
     "track": 1.043,
     "track_note": "4/7",
     "corroborated_by": 0,
-    "effective": 0.3088
+    "effective": 0.3081
    },
    "tone": {
     "dir": 1,
@@ -70,12 +90,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.943,
+    "recency": 0.941,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=3 样本不足",
     "corroborated_by": 0,
-    "effective": 0.2829
+    "effective": 0.2822
    },
    "tone": {
     "dir": 1,
@@ -92,12 +112,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.934,
+    "recency": 0.932,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
     "corroborated_by": 0,
-    "effective": 0.2803
+    "effective": 0.2796
    },
    "tone": {
     "dir": 1,
@@ -114,12 +134,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.862,
+    "recency": 0.86,
     "corroboration": 1.0,
     "track": 1.043,
     "track_note": "12/21",
     "corroborated_by": 0,
-    "effective": 0.2698
+    "effective": 0.2692
    },
    "tone": {
     "dir": 1,
@@ -136,12 +156,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.896,
+    "recency": 0.894,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
     "corroborated_by": 0,
-    "effective": 0.2688
+    "effective": 0.2681
    },
    "tone": {
     "dir": -1,
@@ -158,12 +178,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.428,
+    "recency": 0.427,
     "corroboration": 1.3,
     "track": 1.208,
     "track_note": "55/65",
     "corroborated_by": 2,
-    "effective": 0.2018
+    "effective": 0.2013
    },
    "tone": {
     "dir": 0,
@@ -183,7 +203,7 @@
     "track": 1.088,
     "track_note": "11/17",
     "corroborated_by": 0,
-    "effective": 0.1953
+    "effective": 0.1948
    },
    "tone": {
     "dir": 1,
@@ -200,12 +220,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.421,
+    "recency": 0.42,
     "corroboration": 1.15,
     "track": 1.208,
     "track_note": "55/65",
     "corroborated_by": 1,
-    "effective": 0.1756
+    "effective": 0.1751
    },
    "tone": {
     "dir": 0,
@@ -220,12 +240,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.444,
+    "recency": 0.443,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=1 样本不足",
     "corroborated_by": 0,
-    "effective": 0.1333
+    "effective": 0.133
    },
    "tone": {
     "dir": 1,
@@ -247,7 +267,7 @@
     "track": 1.0,
     "track_note": "n=2 样本不足",
     "corroborated_by": 0,
-    "effective": 0.1054
+    "effective": 0.1052
    },
    "tone": {
     "dir": 0,
@@ -266,12 +286,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.297,
+    "recency": 0.296,
     "corroboration": 1.0,
     "track": 1.18,
     "track_note": "8/10",
     "corroborated_by": 0,
-    "effective": 0.105
+    "effective": 0.1047
    },
    "tone": {
     "dir": 1,
@@ -293,7 +313,7 @@
     "track": 1.0,
     "track_note": "n=1 样本不足",
     "corroborated_by": 0,
-    "effective": 0.0859
+    "effective": 0.0857
    },
    "tone": {
     "dir": 0,
@@ -303,26 +323,6 @@
     "bear": [
      "unlock"
     ]
-   }
-  },
-  {
-   "title": "Anthropic Stock $157: Worth More Than Meta on 15% of Sales - FinanceFeeds",
-   "published": "Fri, 25 Dec 2026 06:53:56 GMT",
-   "source": "financefeeds.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.286,
-    "corroboration": 1.0,
-    "track": 1.0,
-    "track_note": "n=1 样本不足",
-    "corroborated_by": 0,
-    "effective": 0.0859
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
    }
   },
   {
@@ -337,7 +337,7 @@
     "track": 1.129,
     "track_note": "5/7",
     "corroborated_by": 0,
-    "effective": 0.0809
+    "effective": 0.0807
    },
    "tone": {
     "dir": 0,
@@ -357,7 +357,7 @@
     "track": 1.214,
     "track_note": "18/21",
     "corroborated_by": 0,
-    "effective": 0.0614
+    "effective": 0.0612
    },
    "tone": {
     "dir": 1,
@@ -379,7 +379,7 @@
     "track": 1.088,
     "track_note": "11/17",
     "corroborated_by": 2,
-    "effective": 0.0364
+    "effective": 0.0363
    },
    "tone": {
     "dir": 0,
@@ -399,7 +399,7 @@
     "track": 1.208,
     "track_note": "55/65",
     "corroborated_by": 0,
-    "effective": 0.0284
+    "effective": 0.0283
    },
    "tone": {
     "dir": 0,
@@ -434,7 +434,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.897,
+    "recency": 0.895,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -454,7 +454,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.711,
+    "recency": 0.709,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -474,7 +474,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.451,
+    "recency": 0.45,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -494,7 +494,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.782,
+    "recency": 0.78,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -514,7 +514,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.534,
+    "recency": 0.532,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -534,7 +534,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.683,
+    "recency": 0.682,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -554,11 +554,11 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.91,
-    "corroboration": 1.0,
+    "recency": 0.908,
+    "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
-    "corroborated_by": 0,
+    "corroborated_by": 1,
     "effective": 0.0
    },
    "tone": {
@@ -574,7 +574,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.419,
+    "recency": 0.418,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -594,7 +594,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.605,
+    "recency": 0.603,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -614,7 +614,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.426,
+    "recency": 0.425,
     "corroboration": 1.3,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -681,6 +681,18 @@
    "tier": 1
   },
   {
+   "title": "Exclusive: Trump warns chip bill could lead to World War III - Axios",
+   "published": "Sun, 27 Dec 2026 21:38:23 GMT",
+   "source": "axios.com",
+   "tier": 2
+  },
+  {
+   "title": "U.S. Congress passes the Export Controls Modernization Act of 2026 codifying and expanding advanced semiconductor and remote access restrictions - Hogan Lovells Cadwalader",
+   "published": "Mon, 28 Dec 2026 20:49:21 GMT",
+   "source": "hlc.com",
+   "tier": 3
+  },
+  {
    "title": "Chip stocks fall as Trump lets AI chip export limits on China become law - Yahoo Finance",
    "published": "Mon, 28 Dec 2026 15:21:01 GMT",
    "source": "finance.yahoo.com",
@@ -745,18 +757,6 @@
    "published": "Mon, 28 Dec 2026 13:39:52 GMT",
    "source": "dig.watch",
    "tier": 3
-  },
-  {
-   "title": "Congress passes AI chip export controls package - Nextgov/FCW",
-   "published": "Mon, 21 Dec 2026 23:33:00 GMT",
-   "source": "nextgov.com",
-   "tier": 3
-  },
-  {
-   "title": "Trump says he won't sign chip export control bill, but will allow it to move forward - CBS News",
-   "published": "Sun, 27 Dec 2026 22:22:00 GMT",
-   "source": "cbsnews.com",
-   "tier": 2
   }
  ],
  "filings": [
@@ -3053,11 +3053,11 @@
      154.2666
     ],
     [
-     "2026-12-28T16:29-05:00",
-     154.49
+     "2026-12-28T16:40-05:00",
+     154.4102
     ]
    ],
-   "total": 5738,
+   "total": 5741,
    "persisted": true
   },
   "1h": {
@@ -5872,18 +5872,18 @@
     ],
     [
      "2026-12-28T16:00-05:00",
-     154.5105
+     154.4
     ],
     [
      "2026-12-28T16:19-05:00",
      154.48
     ],
     [
-     "2026-12-28T16:29-05:00",
-     154.49
+     "2026-12-28T16:40-05:00",
+     154.4102
     ]
    ],
-   "total": 1408,
+   "total": 1409,
    "persisted": true
   },
   "1d": {
@@ -6356,7 +6356,7 @@
   ],
   "buy_condition_met": false
  },
- "tone_net": 0.5586,
+ "tone_net": 0.5096,
  "signals": {
   "short": {
    "name": "短线",
@@ -6404,7 +6404,7 @@
      "id": "S_ABOVE_MID"
     },
     {
-     "t": "加权新闻口径为正（现 +0.56）",
+     "t": "加权新闻口径为正（现 +0.51）",
      "on": true,
      "live": true,
      "w": 1,
@@ -6454,7 +6454,7 @@
      "id": null
     },
     {
-     "t": "加权新闻口径为负（现 +0.56）",
+     "t": "加权新闻口径为负（现 +0.51）",
      "on": false,
      "live": true,
      "w": 1,
@@ -6642,7 +6642,7 @@
     "id": "S_ABOVE_MID"
    },
    {
-    "t": "加权新闻口径为正（现 +0.56）",
+    "t": "加权新闻口径为正（现 +0.51）",
     "on": true,
     "live": true,
     "w": 1,
@@ -6692,7 +6692,7 @@
     "id": null
    },
    {
-    "t": "加权新闻口径为负（现 +0.56）",
+    "t": "加权新闻口径为负（现 +0.51）",
     "on": false,
     "live": true,
     "w": 1,
@@ -6811,7 +6811,7 @@
    "price": 154.16,
    "state": "ABOVE_OPEN",
    "score": 0,
-   "tone": 0.559
+   "tone": 0.51
   }
  ],
  "source_records": {
