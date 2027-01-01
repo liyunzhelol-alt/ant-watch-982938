@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:40:25-05:00",
+ "generated": "2027-01-01T13:40:46-05:00",
  "errors": [],
  "quote": {
   "price": 144.7,
@@ -51,7 +51,7 @@
     "track": 1.067,
     "track_note": "11/18",
     "corroborated_by": 1,
-    "effective": 0.4319
+    "effective": 0.4318
    },
    "tone": {
     "dir": 0,
@@ -71,7 +71,7 @@
     "track": 1.129,
     "track_note": "5/7",
     "corroborated_by": 0,
-    "effective": 0.326
+    "effective": 0.3259
    },
    "tone": {
     "dir": 1,
@@ -93,7 +93,7 @@
     "track": 1.0,
     "track_note": "n=1 样本不足",
     "corroborated_by": 0,
-    "effective": 0.294
+    "effective": 0.2939
    },
    "tone": {
     "dir": 0,
@@ -288,26 +288,6 @@
    }
   },
   {
-   "title": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, Rare Earths And Chips’ - Yahoo Finance",
-   "published": "Thu, 31 Dec 2026 04:31:40 GMT",
-   "source": "finance.yahoo.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.576,
-    "corroboration": 1.0,
-    "track": 1.185,
-    "track_note": "55/68",
-    "corroborated_by": 0,
-    "effective": 0.205
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
    "title": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - Nasdaq",
    "published": "Sun, 27 Dec 2026 02:20:00 GMT",
    "source": "nasdaq.com",
@@ -319,7 +299,7 @@
     "track": 1.067,
     "track_note": "11/18",
     "corroborated_by": 1,
-    "effective": 0.1713
+    "effective": 0.1712
    },
    "tone": {
     "dir": 0,
@@ -339,7 +319,7 @@
     "track": 1.185,
     "track_note": "55/68",
     "corroborated_by": 0,
-    "effective": 0.1407
+    "effective": 0.1406
    },
    "tone": {
     "dir": 1,
@@ -381,7 +361,7 @@
     "track": 1.0,
     "track_note": "n=3 样本不足",
     "corroborated_by": 0,
-    "effective": 0.1039
+    "effective": 0.1038
    },
    "tone": {
     "dir": -1,
@@ -549,7 +529,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.452,
+    "recency": 0.451,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -621,6 +601,26 @@
     "bull": [
      "soar"
     ],
+    "bear": []
+   }
+  },
+  {
+   "title": "Could Investing $5,000 in Anthropic Help Make You a Millionaire? - The Motley Fool",
+   "published": "Tue, 29 Dec 2026 13:16:01 GMT",
+   "source": "fool.com",
+   "tier": 4,
+   "weight": {
+    "base": 0.0,
+    "recency": 0.327,
+    "corroboration": 1.0,
+    "track": 1.0,
+    "track_note": "n=0 样本不足",
+    "corroborated_by": 0,
+    "effective": 0.0
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
     "bear": []
    }
   },
@@ -726,16 +726,16 @@
    "tier": 3
   },
   {
-   "title": "In a reversal, Trump says he will not sign export control bill but will allow it to become law - NBC News",
-   "published": "Sun, 27 Dec 2026 22:03:34 GMT",
-   "source": "nbcnews.com",
-   "tier": 3
-  },
-  {
    "title": "Trump says he will let export control bill become law without his signature - CNBC",
    "published": "Sun, 27 Dec 2026 22:40:57 GMT",
    "source": "cnbc.com",
    "tier": 2
+  },
+  {
+   "title": "In a reversal, Trump says he will not sign export control bill but will allow it to become law - NBC News",
+   "published": "Sun, 27 Dec 2026 22:03:34 GMT",
+   "source": "nbcnews.com",
+   "tier": 3
   },
   {
    "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings - AP News",
@@ -5609,7 +5609,7 @@
   ],
   "buy_condition_met": false
  },
- "tone_net": -0.0721,
+ "tone_net": -0.0753,
  "signals": {
   "short": {
    "name": "短线",
@@ -5657,7 +5657,7 @@
      "id": "S_ABOVE_MID"
     },
     {
-     "t": "加权新闻口径为正（现 -0.07）",
+     "t": "加权新闻口径为正（现 -0.08）",
      "on": false,
      "live": true,
      "w": 1,
@@ -5707,7 +5707,7 @@
      "id": null
     },
     {
-     "t": "加权新闻口径为负（现 -0.07）",
+     "t": "加权新闻口径为负（现 -0.08）",
      "on": false,
      "live": true,
      "w": 1,
@@ -5895,7 +5895,7 @@
     "id": "S_ABOVE_MID"
    },
    {
-    "t": "加权新闻口径为正（现 -0.07）",
+    "t": "加权新闻口径为正（现 -0.08）",
     "on": false,
     "live": true,
     "w": 1,
@@ -5945,7 +5945,7 @@
     "id": null
    },
    {
-    "t": "加权新闻口径为负（现 -0.07）",
+    "t": "加权新闻口径为负（现 -0.08）",
     "on": false,
     "live": true,
     "w": 1,
@@ -6064,7 +6064,7 @@
    "price": 144.7,
    "state": "STORY_RISK",
    "score": -2,
-   "tone": -0.072
+   "tone": -0.075
   }
  ],
  "source_records": {
