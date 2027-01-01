@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T09:30:05-05:00",
+ "generated": "2027-01-01T09:30:43-05:00",
  "errors": [],
  "quote": {
   "price": 144.7,
@@ -31,11 +31,33 @@
     "track": 1.067,
     "track_note": "11/18",
     "corroborated_by": 1,
-    "effective": 0.4587
+    "effective": 0.4586
    },
    "tone": {
     "dir": 0,
     "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "Amazon Stock Looks Set to Soar in 2027. How Anthropic’s Earnings Could Be an Issue. - Barron's",
+   "published": "Wed, 30 Dec 2026 16:03:00 GMT",
+   "source": "barrons.com",
+   "tier": 2,
+   "weight": {
+    "base": 0.6,
+    "recency": 0.511,
+    "corroboration": 1.0,
+    "track": 1.129,
+    "track_note": "5/7",
+    "corroborated_by": 0,
+    "effective": 0.3462
+   },
+   "tone": {
+    "dir": 1,
+    "bull": [
+     "soar"
+    ],
     "bear": []
    }
   },
@@ -88,7 +110,7 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.735,
+    "recency": 0.734,
     "corroboration": 1.0,
     "track": 1.185,
     "track_note": "55/68",
@@ -113,7 +135,7 @@
     "track": 1.185,
     "track_note": "55/68",
     "corroborated_by": 0,
-    "effective": 0.2564
+    "effective": 0.2563
    },
    "tone": {
     "dir": -1,
@@ -228,6 +250,26 @@
    }
   },
   {
+   "title": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, Rare Earths And Chips’ - Yahoo Finance",
+   "published": "Thu, 31 Dec 2026 04:31:40 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.612,
+    "corroboration": 1.0,
+    "track": 1.185,
+    "track_note": "55/68",
+    "corroborated_by": 0,
+    "effective": 0.2177
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
    "title": "Why is Anthropic stock sliding today? - Investing.com",
    "published": "Thu, 31 Dec 2026 14:42:14 GMT",
    "source": "investing.com",
@@ -268,33 +310,13 @@
    }
   },
   {
-   "title": "Anthropic Just Joined Nasdaq-100: Implications For 2027 - Seeking Alpha",
-   "published": "Wed, 30 Dec 2026 20:19:32 GMT",
-   "source": "seekingalpha.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.544,
-    "corroboration": 1.0,
-    "track": 1.013,
-    "track_note": "12/23",
-    "corroborated_by": 0,
-    "effective": 0.1653
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
    "title": "Anthropic (ANT) Stock Fair Value Rises As Analysts Back Enterprise AI Growth - Yahoo Finance",
    "published": "Wed, 30 Dec 2026 02:11:00 GMT",
    "source": "finance.yahoo.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.419,
+    "recency": 0.418,
     "corroboration": 1.0,
     "track": 1.185,
     "track_note": "55/68",
@@ -358,7 +380,7 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.255,
+    "recency": 0.254,
     "corroboration": 1.0,
     "track": 1.185,
     "track_note": "55/68",
@@ -539,28 +561,6 @@
    "tone": {
     "dir": 0,
     "bull": [],
-    "bear": []
-   }
-  },
-  {
-   "title": "Cathie Wood and Jim Cramer Are Both Buying Anthropic. The Stock Has Soared 69% in a Month. Should You Follow Them In? - 24/7 Wall St.",
-   "published": "Tue, 29 Dec 2026 17:52:00 GMT",
-   "source": "247wallst.com",
-   "tier": 4,
-   "weight": {
-    "base": 0.0,
-    "recency": 0.371,
-    "corroboration": 1.0,
-    "track": 1.0,
-    "track_note": "n=0 样本不足",
-    "corroborated_by": 0,
-    "effective": 0.0
-   },
-   "tone": {
-    "dir": 1,
-    "bull": [
-     "soar"
-    ],
     "bear": []
    }
   },
@@ -5575,12 +5575,12 @@
   }
  ],
  "read": {
-  "state": "MECHANICAL",
-  "headline": "高位回落，暂无基本面坏消息",
+  "state": "STORY_RISK",
+  "headline": "出现基本面消息，先看清再说",
   "evidence": [
    "现价 $144.70：较发行价 $83 +74.3%，较首日开盘 $111.50 +29.8%",
    "较上市后最高 $161.87 回撤 10.6%",
-   "一、二级信源基本面消息：无",
+   "一、二级信源基本面消息：有 — Amazon Stock Looks Set to Soar in 2027. How Anthropic’s Earnings Could Be an Issue. - Barron's",
    "已解禁 618M 股，为 IPO 流通盘 980M 的 63%"
   ],
   "would_change": [
@@ -5607,16 +5607,16 @@
   ],
   "buy_condition_met": false
  },
- "tone_net": -0.2509,
+ "tone_net": -0.1449,
  "signals": {
   "short": {
    "name": "短线",
    "horizon": "数日内",
-   "score": -1,
-   "net": -2,
+   "score": -2,
+   "net": -4,
    "cap": 13,
    "up": 0,
-   "down": 2,
+   "down": 4,
    "up_n": 0,
    "down_n": 2,
    "raw": -2,
@@ -5655,7 +5655,7 @@
      "id": "S_ABOVE_MID"
     },
     {
-     "t": "加权新闻口径为正（现 -0.25）",
+     "t": "加权新闻口径为正（现 -0.14）",
      "on": false,
      "live": true,
      "w": 1,
@@ -5698,15 +5698,15 @@
     },
     {
      "t": "一、二级信源出现基本面负面消息",
-     "on": false,
+     "on": true,
      "live": true,
      "w": 3,
      "why": "通过了信源分级和基本面关键词双重过滤",
      "id": null
     },
     {
-     "t": "加权新闻口径为负（现 -0.25）",
-     "on": true,
+     "t": "加权新闻口径为负（现 -0.14）",
+     "on": false,
      "live": true,
      "w": 1,
      "why": "同上，关键词启发式",
@@ -5724,7 +5724,7 @@
     "ndx": -2.16,
     "small": 4.0,
     "high": 161.87,
-    "bad": false
+    "bad": true
    }
   },
   "long": {
@@ -5850,11 +5850,11 @@
  "signal": {
   "name": "短线",
   "horizon": "数日内",
-  "score": -1,
-  "net": -2,
+  "score": -2,
+  "net": -4,
   "cap": 13,
   "up": 0,
-  "down": 2,
+  "down": 4,
   "up_n": 0,
   "down_n": 2,
   "raw": -2,
@@ -5893,7 +5893,7 @@
     "id": "S_ABOVE_MID"
    },
    {
-    "t": "加权新闻口径为正（现 -0.25）",
+    "t": "加权新闻口径为正（现 -0.14）",
     "on": false,
     "live": true,
     "w": 1,
@@ -5936,15 +5936,15 @@
    },
    {
     "t": "一、二级信源出现基本面负面消息",
-    "on": false,
+    "on": true,
     "live": true,
     "w": 3,
     "why": "通过了信源分级和基本面关键词双重过滤",
     "id": null
    },
    {
-    "t": "加权新闻口径为负（现 -0.25）",
-    "on": true,
+    "t": "加权新闻口径为负（现 -0.14）",
+    "on": false,
     "live": true,
     "w": 1,
     "why": "同上，关键词启发式",
@@ -5962,7 +5962,7 @@
    "ndx": -2.16,
    "small": 4.0,
    "high": 161.87,
-   "bad": false
+   "bad": true
   }
  },
  "hourly": [
@@ -6060,9 +6060,9 @@
   {
    "h": "2027-01-01 09:00",
    "price": 144.7,
-   "state": "MECHANICAL",
-   "score": -1,
-   "tone": -0.251
+   "state": "STORY_RISK",
+   "score": -2,
+   "tone": -0.145
   }
  ],
  "source_records": {
