@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T18:00:13-05:00",
+ "generated": "2027-01-01T18:00:43-05:00",
  "config_created": "2026-11-21",
  "errors": [],
  "series": {
@@ -7672,13 +7672,13 @@
   },
   "BTC-USD": {
    "symbol": "BTC-USD",
-   "price": 47440.01,
-   "pct_1d": -3.82,
-   "pct_5d": -3.65,
-   "pct_20d": -0.34,
+   "price": 47414.14,
+   "pct_1d": -3.87,
+   "pct_5d": -3.7,
+   "pct_20d": -0.39,
    "high_6mo": 86602.9140625,
-   "drawdown_6mo": 45.22,
-   "ma20": 47333.91,
+   "drawdown_6mo": 45.25,
+   "ma20": 47332.62,
    "above_ma20": true,
    "high_52w": 97860.6,
    "low_52w": 40863.93,
@@ -8053,7 +8053,7 @@
     ],
     [
      "2027-01-01",
-     79.06
+     79.02
     ]
    ],
    "label": "比特币",
@@ -9165,13 +9165,13 @@
  },
  "alerts": [
   {
-   "level": "high",
+   "level": "info",
    "code": "VIX_CALM",
    "message": "VIX 回到 17.69（≤25.0）",
    "action": "强制抛售阶段结束的预先约定信号 → 黄金可以开始建仓（需连续 3 日确认）。"
   },
   {
-   "level": "high",
+   "level": "info",
    "code": "POLICY_STALE",
    "message": "政策与人为分项已 41 天未复核（上次 2026-11-21）",
    "action": "这一项是主观判断，过期就失效。复核后把新分数和理由写回 config.json。"
