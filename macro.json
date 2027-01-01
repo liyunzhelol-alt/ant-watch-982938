@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T19:09:41-05:00",
+ "generated": "2027-01-01T18:00:13-05:00",
  "config_created": "2026-11-21",
  "errors": [],
  "series": {
@@ -15,7 +15,7 @@
    "n": 784,
    "pctile_full": 91.3,
    "pctile_1y": 91.5,
-   "z_1y": 1.71,
+   "z_1y": 1.7,
    "min_1y": 2.6,
    "max_1y": 3.91,
    "chg_1": -0.01,
@@ -826,7 +826,7 @@
    "n": 784,
    "pctile_full": 96.4,
    "pctile_1y": 89.2,
-   "z_1y": 1.73,
+   "z_1y": 1.72,
    "min_1y": 8.38,
    "max_1y": 14.17,
    "chg_1": 0.03,
@@ -1637,7 +1637,7 @@
    "n": 783,
    "pctile_full": 85.1,
    "pctile_1y": 94.6,
-   "z_1y": 1.91,
+   "z_1y": 1.9,
    "min_1y": 0.73,
    "max_1y": 1.03,
    "chg_1": 0.0,
@@ -3822,7 +3822,7 @@
    "n": 12460,
    "pctile_full": 50.3,
    "pctile_1y": 92.7,
-   "z_1y": 1.37,
+   "z_1y": 1.36,
    "min_1y": 4.64,
    "max_1y": 5.67,
    "chg_1": 0.01,
@@ -4592,7 +4592,7 @@
    "date": "2026-12-24",
    "n": 16230,
    "pctile_full": 46.7,
-   "pctile_1y": 88.3,
+   "pctile_1y": 88.2,
    "z_1y": 1.3,
    "min_1y": 3.97,
    "max_1y": 5.31,
@@ -5363,7 +5363,7 @@
    "date": "2026-12-24",
    "n": 12638,
    "pctile_full": 53.4,
-   "pctile_1y": 96.0,
+   "pctile_1y": 95.9,
    "z_1y": 1.52,
    "min_1y": 3.38,
    "max_1y": 4.92,
@@ -5385,7 +5385,7 @@
    "date": "2026-12-28",
    "n": 12639,
    "pctile_full": 25.1,
-   "pctile_1y": 6.0,
+   "pctile_1y": 6.1,
    "z_1y": -1.74,
    "min_1y": 0.14,
    "max_1y": 0.74,
@@ -6182,7 +6182,7 @@
    "date": "2026-12-28",
    "n": 6000,
    "pctile_full": 33.7,
-   "pctile_1y": 33.5,
+   "pctile_1y": 33.6,
    "z_1y": -0.61,
    "min_1y": 2.05,
    "max_1y": 2.36,
@@ -6976,7 +6976,7 @@
    "n": 2181,
    "pctile_full": 68.0,
    "pctile_1y": 100.0,
-   "z_1y": 3.13,
+   "z_1y": 3.14,
    "min_1y": 3.5,
    "max_1y": 4.22,
    "chg_1": 0.0,
@@ -6998,7 +6998,7 @@
    "n": 1980,
    "pctile_full": 49.1,
    "pctile_1y": 100.0,
-   "z_1y": 2.87,
+   "z_1y": 2.86,
    "min_1y": 3.65,
    "max_1y": 4.15,
    "chg_1": 0.0,
@@ -7019,10 +7019,10 @@
    "date": "2026-12-28",
    "n": 3396,
    "pctile_full": 13.4,
-   "pctile_1y": 53.0,
-   "z_1y": -0.22,
+   "pctile_1y": 53.3,
+   "z_1y": -0.34,
    "min_1y": 0.03,
-   "max_1y": 105.993,
+   "max_1y": 26.9,
    "chg_1": 0.0,
    "chg_5": 0.382,
    "chg_20": 0.5,
@@ -7041,8 +7041,8 @@
    "date": "2026-12-23",
    "n": 1254,
    "pctile_full": 79.7,
-   "pctile_1y": 96.2,
-   "z_1y": 0.97,
+   "pctile_1y": 96.1,
+   "z_1y": 0.95,
    "min_1y": 6573602.0,
    "max_1y": 6759955.0,
    "chg_1": 8384.0,
@@ -7082,7 +7082,7 @@
    "ma20": 89.4,
    "above_ma20": true,
    "high_52w": 115.02,
-   "low_52w": 55.77,
+   "low_52w": 0.0,
    "spark": null,
    "label": "MOVE 债市波动率",
    "group": "vol",
@@ -7672,13 +7672,13 @@
   },
   "BTC-USD": {
    "symbol": "BTC-USD",
-   "price": 49348.84,
-   "pct_1d": -1.18,
-   "pct_5d": 0.1,
-   "pct_20d": 5.15,
+   "price": 47440.01,
+   "pct_1d": -3.82,
+   "pct_5d": -3.65,
+   "pct_20d": -0.34,
    "high_6mo": 86602.9140625,
-   "drawdown_6mo": 43.02,
-   "ma20": 47343.3,
+   "drawdown_6mo": 45.22,
+   "ma20": 47333.91,
    "above_ma20": true,
    "high_52w": 97860.6,
    "low_52w": 40863.93,
@@ -8050,6 +8050,10 @@
     [
      "2026-12-30",
      83.23
+    ],
+    [
+     "2027-01-01",
+     79.06
     ]
    ],
    "label": "比特币",
@@ -8081,7 +8085,7 @@
    "pct_20d": -7.3,
    "high_6mo": 105.83000183105469,
    "drawdown_6mo": 23.8,
-   "ma20": 80.58,
+   "ma20": 80.59,
    "above_ma20": true,
    "high_52w": 119.48,
    "low_52w": 55.76,
@@ -8404,11 +8408,11 @@
    "pct_1d": 0.42,
    "pct_5d": 1.01,
    "pct_20d": 2.49,
-   "high_6mo": 107.4469985961914,
-   "drawdown_6mo": -0.0,
+   "high_6mo": 107.44000244140625,
+   "drawdown_6mo": -0.01,
    "ma20": 105.91,
    "above_ma20": true,
-   "high_52w": 107.506,
+   "high_52w": 107.51,
    "low_52w": 95.55,
    "spark": null,
    "label": "美元指数 DXY",
@@ -8469,40 +8473,70 @@
  },
  "news": [
   {
-   "title": "Copper Jumps After U.S. Imposes New Tariff - WSJ",
-   "published": "Thu, 31 Dec 2026 20:02:00 GMT",
-   "tier": 2,
-   "source": "wsj.com"
-  },
-  {
-   "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
-   "published": "Thu, 31 Dec 2026 21:13:56 GMT",
-   "tier": 2,
-   "source": "reuters.com"
-  },
-  {
-   "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff - CNBC",
-   "published": "Thu, 31 Dec 2026 12:52:18 GMT",
+   "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes - CNBC",
+   "published": "Fri, 01 Jan 2027 20:58:33 GMT",
    "tier": 2,
    "source": "cnbc.com"
   },
   {
-   "title": "Oil Prices Rebound As Trump Weighs Renewed Iran Strikes - WSJ",
-   "published": "Thu, 31 Dec 2026 20:42:00 GMT",
+   "title": "Trump Meets National-Security Team on Iran as Potential Strikes Loom - WSJ",
+   "published": "Fri, 01 Jan 2027 22:21:00 GMT",
    "tier": 2,
    "source": "wsj.com"
   },
   {
-   "title": "US raises tariff on Canadian passenger vehicles to 35% from 25% - Reuters",
-   "published": "Thu, 31 Dec 2026 22:29:23 GMT",
+   "title": "US raises tariff on Canadian autos, intensifying trade war - Reuters",
+   "published": "Fri, 01 Jan 2027 10:10:54 GMT",
    "tier": 2,
    "source": "reuters.com"
   },
   {
-   "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes - CNBC",
-   "published": "Thu, 31 Dec 2026 12:26:03 GMT",
+   "title": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports - Reuters",
+   "published": "Fri, 01 Jan 2027 22:15:02 GMT",
+   "tier": 2,
+   "source": "reuters.com"
+  },
+  {
+   "title": "Trump Auto-Tariff Increase Tees Up More Talks With Canada - WSJ",
+   "published": "Fri, 01 Jan 2027 21:31:00 GMT",
+   "tier": 2,
+   "source": "wsj.com"
+  },
+  {
+   "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff - CNBC",
+   "published": "Fri, 01 Jan 2027 05:01:01 GMT",
    "tier": 2,
    "source": "cnbc.com"
+  },
+  {
+   "title": "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes - Bloomberg",
+   "published": "Fri, 01 Jan 2027 12:21:30 GMT",
+   "tier": 2,
+   "source": "bloomberg.com"
+  },
+  {
+   "title": "UK withdraws diplomats from Iran as fears rise of new US military strikes - Financial Times",
+   "published": "Fri, 01 Jan 2027 17:36:34 GMT",
+   "tier": 2,
+   "source": "ft.com"
+  },
+  {
+   "title": "Here’s where things stand as US-Iran tensions rise again - AP News",
+   "published": "Fri, 01 Jan 2027 19:57:00 GMT",
+   "tier": 2,
+   "source": "apnews.com"
+  },
+  {
+   "title": "Donald Trump says ‘nothing imminent’ on Iran - Financial Times",
+   "published": "Fri, 01 Jan 2027 08:12:50 GMT",
+   "tier": 2,
+   "source": "ft.com"
+  },
+  {
+   "title": "Iran warns against new attacks as tensions with the US rise, and other Mideast developments - AP News",
+   "published": "Fri, 01 Jan 2027 20:58:00 GMT",
+   "tier": 2,
+   "source": "apnews.com"
   },
   {
    "title": "Trump Is Considering New Strikes on Iran - WSJ",
@@ -8511,28 +8545,16 @@
    "source": "wsj.com"
   },
   {
-   "title": "Trump hits refined copper imports with 15% tariff - Reuters",
-   "published": "Thu, 31 Dec 2026 18:51:58 GMT",
-   "tier": 2,
-   "source": "reuters.com"
-  },
-  {
-   "title": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
-   "published": "Thu, 31 Dec 2026 20:03:15 GMT",
-   "tier": 2,
-   "source": "reuters.com"
-  },
-  {
-   "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report - CNBC",
-   "published": "Thu, 31 Dec 2026 08:51:40 GMT",
+   "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff - CNBC",
+   "published": "Thu, 31 Dec 2026 12:52:18 GMT",
    "tier": 2,
    "source": "cnbc.com"
   },
   {
-   "title": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note - WSJ",
-   "published": "Thu, 31 Dec 2026 21:26:00 GMT",
+   "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
+   "published": "Thu, 31 Dec 2026 08:52:00 GMT",
    "tier": 2,
-   "source": "wsj.com"
+   "source": "reuters.com"
   },
   {
    "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes - CNBC",
@@ -8541,38 +8563,20 @@
    "source": "cnbc.com"
   },
   {
-   "title": "Israel Convenes Security Cabinet Amid Fresh Iran Strike Risk - Bloomberg",
-   "published": "Thu, 31 Dec 2026 17:22:39 GMT",
+   "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move - AP News",
+   "published": "Fri, 01 Jan 2027 12:18:00 GMT",
    "tier": 2,
-   "source": "bloomberg.com"
+   "source": "apnews.com"
   },
   {
-   "title": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
-   "published": "Thu, 31 Dec 2026 19:20:48 GMT",
+   "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report - CNBC",
+   "published": "Thu, 31 Dec 2026 08:51:40 GMT",
    "tier": 2,
-   "source": "reuters.com"
+   "source": "cnbc.com"
   },
   {
-   "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
-   "published": "Thu, 31 Dec 2026 20:09:00 GMT",
-   "tier": 2,
-   "source": "wsj.com"
-  },
-  {
-   "title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears - Bloomberg",
-   "published": "Thu, 31 Dec 2026 21:31:26 GMT",
-   "tier": 2,
-   "source": "bloomberg.com"
-  },
-  {
-   "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day - Yahoo Finance",
-   "published": "Thu, 31 Dec 2026 11:00:00 GMT",
-   "tier": 3,
-   "source": "finance.yahoo.com"
-  },
-  {
-   "title": "Copper prices jump after Trump imposes new tariff - Yahoo Finance",
-   "published": "Thu, 31 Dec 2026 16:34:44 GMT",
+   "title": "NVIDIA Has Lost Nearly 26% This Year. Anyone Investing in the Stock Should Circle Jan. 15 - Yahoo Finance",
+   "published": "Fri, 01 Jan 2027 12:33:21 GMT",
    "tier": 3,
    "source": "finance.yahoo.com"
   }
@@ -8840,7 +8844,7 @@
      "AI 资本开支与少数几家公司的治理高度绑定：黄仁勋 11/12 辞任、11/23 在「美国政府高层意见」和特朗普通话之后被董事会一致复任，NVDA 单日 +31%。单点人事风险没有消失，只是从「辞任」变成了「谁能让他回来」——这家公司的治理现在明确带政治变量"
     ],
     "updated": "2026-11-21",
-    "age_days": 40,
+    "age_days": 41,
     "stale": true,
     "inputs": []
    },
@@ -9169,7 +9173,7 @@
   {
    "level": "high",
    "code": "POLICY_STALE",
-   "message": "政策与人为分项已 40 天未复核（上次 2026-11-21）",
+   "message": "政策与人为分项已 41 天未复核（上次 2026-11-21）",
    "action": "这一项是主观判断，过期就失效。复核后把新分数和理由写回 config.json。"
   }
  ],
@@ -9557,6 +9561,18 @@
    "dgs30": 5.43,
    "vix": 17.69,
    "spx_dd": 7.08
+  },
+  {
+   "date": "2027-01-01",
+   "stage": 1,
+   "index": 2.1,
+   "hy": 3.52,
+   "ig": 0.96,
+   "claims4w": 184500.0,
+   "nfci": -0.438,
+   "dgs30": 5.43,
+   "vix": 17.69,
+   "spx_dd": 7.08
   }
  ],
  "scenario": {
@@ -9659,7 +9675,7 @@
     "baseline": "危机指数 3.4/10。压力 100% 集中在 CCC（13.61%）与波动率（VIX 35.9），信用 2.03、就业 0.39、金融条件 −0.478 全部正常。",
     "impact": "这是后面所有对照的基准线。",
     "branches": [],
-    "days_away": -40,
+    "days_away": -41,
     "status": "past"
    },
    {
@@ -9688,7 +9704,7 @@
       "path": "B"
      }
     ],
-    "days_away": -27,
+    "days_away": -28,
     "status": "past",
     "probe_value": 184500.0,
     "probe_date": "2026-12-19"
@@ -9744,7 +9760,7 @@
       "path": "C"
      }
     ],
-    "days_away": -22,
+    "days_away": -23,
     "status": "past",
     "probe_value": 5.43,
     "probe_date": "2026-12-24",
@@ -9799,7 +9815,7 @@
       "path": "B"
      }
     ],
-    "days_away": -21,
+    "days_away": -22,
     "status": "past",
     "probe_value": 2.17,
     "probe_date": "2026-12-28",
@@ -9823,7 +9839,7 @@
      "label": "10 年实际利率"
     },
     "branches": [],
-    "days_away": -8,
+    "days_away": -9,
     "status": "past",
     "probe_value": 2.87,
     "probe_date": "2026-12-24"
@@ -9854,7 +9870,7 @@
       "path": "A"
      }
     ],
-    "days_away": 10,
+    "days_away": 9,
     "status": "future"
    },
    {
@@ -9872,7 +9888,7 @@
      "label": "30 年美债收益率"
     },
     "branches": [],
-    "days_away": 27,
+    "days_away": 26,
     "status": "future",
     "probe_value": 5.43,
     "probe_date": "2026-12-24"
@@ -9908,10 +9924,10 @@
       "path": "D"
      }
     ],
-    "days_away": 28,
+    "days_away": 27,
     "status": "future",
     "probe_value": 9.87,
-    "probe_date": "2026-12-31"
+    "probe_date": "2027-01-01"
    },
    {
     "id": "fomc-mar",
@@ -9928,7 +9944,7 @@
      "label": "30 年美债收益率"
     },
     "branches": [],
-    "days_away": 76,
+    "days_away": 75,
     "status": "future",
     "probe_value": 5.43,
     "probe_date": "2026-12-24"
@@ -9968,7 +9984,7 @@
      ]
     },
     "branches": [],
-    "days_away": 120,
+    "days_away": 119,
     "status": "future",
     "probe_value": 3.52,
     "probe_date": "2026-12-28"
@@ -10008,7 +10024,7 @@
      ]
     },
     "branches": [],
-    "days_away": 181,
+    "days_away": 180,
     "status": "future",
     "probe_value": 184500.0,
     "probe_date": "2026-12-19"
@@ -10028,7 +10044,7 @@
      "label": "30 年美债收益率"
     },
     "branches": [],
-    "days_away": 258,
+    "days_away": 257,
     "status": "future",
     "probe_value": 5.43,
     "probe_date": "2026-12-24"
@@ -10169,11 +10185,15 @@
    [
     "2026-12-31",
     2.1
+   ],
+   [
+    "2027-01-01",
+    2.1
    ]
   ],
   "baseline_now": 3.6,
   "drift": -1.5,
-  "generated_for": "2026-12-31"
+  "generated_for": "2027-01-01"
  },
  "forecast": {
   "created": "2026-11-22",
@@ -10354,7 +10374,7 @@
     "why": "模拟来源：MiroFish。习近平和普京都在等特朗普更急，深圳 APEC 无协议后特朗普最可能路径是先高调威胁再临时延长（60%），真恢复 25%，实质迷你协议 15%。分歧：模拟隐含 24% 关税不恢复概率约 75%，高于我 F07 的 55%。",
     "watch": "USTR 公告；特朗普社媒；商务部回应",
     "status": "open",
-    "days_left": 10,
+    "days_left": 9,
     "overdue": false
    },
    {
@@ -10367,7 +10387,7 @@
     "why": "Eisenkot组阁成功替换内塔尼亚胡后,本周亲内塔尼亚胡抗议已明显升级,新政府被NBC等媒体称为脆弱联盟",
     "watch": "",
     "status": "open",
-    "days_left": 10,
+    "days_left": 9,
     "overdue": false
    },
    {
@@ -10380,7 +10400,7 @@
     "why": "12月伊朗单日袭击创纪录8艘油轮且攻击扩大到海峡以外,油价单周涨超5%,航运风险明显上升",
     "watch": "",
     "status": "open",
-    "days_left": 10,
+    "days_left": 9,
     "overdue": false
    },
    {
@@ -10393,7 +10413,7 @@
     "why": "过去一周内塔尼亚胡支持者连续多日暴力抗议,多人受伤并有纵火,Eisenkot誓言严厉应对,需跟踪是否升级为正式紧急状态",
     "watch": "",
     "status": "open",
-    "days_left": 10,
+    "days_left": 9,
     "overdue": false
    },
    {
@@ -10406,7 +10426,7 @@
     "why": "深圳无协议但也无翻脸，双方都没有在 1 月升级的动机；但「无宣布」本身是下调理由，所以只给 55%。",
     "watch": "12 月下旬商务部公告。",
     "status": "open",
-    "days_left": 11,
+    "days_left": 10,
     "overdue": false
    },
    {
@@ -10419,7 +10439,7 @@
     "why": "40/41 公投是对 AI 产业的直接打击，行政令是特朗普在失去国会后唯一的工具。",
     "watch": "白宫 EO 列表；能源部/内政部联合声明。",
     "status": "open",
-    "days_left": 15,
+    "days_left": 14,
     "overdue": false
    },
    {
@@ -10432,7 +10452,7 @@
     "why": "CFR和华盛顿时报本周报道国会正试图用12/11拨款截止日作为筹码约束对伊战争，但目前仅为谈判立场，尚未有正式决议或法案文本",
     "watch": "国会战争权力决议草案；拨款法案文本；参众两院投票记录",
     "status": "open",
-    "days_left": 15,
+    "days_left": 14,
     "overdue": false
    },
    {
@@ -10445,7 +10465,7 @@
     "why": "本周安纳多卢通讯社报道内塔尼亚胡推动对伊朗发起新打击，而特朗普表态倾向战略耐心，双方立场出现分歧，但尚未发生以色列单方面行动",
     "watch": "以色列国防部声明；白宫对以色列行动的公开反应；内塔尼亚胡公开讲话",
     "status": "open",
-    "days_left": 15,
+    "days_left": 14,
     "overdue": false
    },
    {
@@ -10458,7 +10478,7 @@
     "why": "特朗普已在FOMC会前公开要求巨大降息并抨击加息决定,若12/9真的加息,按其过往模式升级到人事层面攻击的可能性不低",
     "watch": "",
     "status": "open",
-    "days_left": 15,
+    "days_left": 14,
     "overdue": false
    },
    {
@@ -10471,7 +10491,7 @@
     "why": "Eisenkot在12月初宣称已组成可能取代内塔尼亚胡的政府,但以色列议会投票和联合政府组建常有变数",
     "watch": "",
     "status": "open",
-    "days_left": 15,
+    "days_left": 14,
     "overdue": false
    },
    {
@@ -10484,7 +10504,7 @@
     "why": "特朗普披露噤声期通话施压Warsh后,联储其他理事是否会打破惯例公开表态是一个悬而未决的新问题",
     "watch": "",
     "status": "open",
-    "days_left": 15,
+    "days_left": 14,
     "overdue": false
    },
    {
@@ -10497,7 +10517,7 @@
     "why": "12/17特朗普公开称对Warsh目前感到失望并称降息可帮助偿债,延续11月噤声期致电施压事件的升级路径,若进一步升级可能需要向市场放出具名候选人信号",
     "watch": "",
     "status": "open",
-    "days_left": 15,
+    "days_left": 14,
     "overdue": false
    },
    {
@@ -10510,7 +10530,7 @@
     "why": "本周伊朗对油轮的水雷袭击已扩大到霍尔木兹海峡以外区域,美国海军护航任务承压,军事摩擦升级风险上升",
     "watch": "",
     "status": "open",
-    "days_left": 15,
+    "days_left": 14,
     "overdue": false
    },
    {
@@ -10523,7 +10543,7 @@
     "why": "内塔尼亚胡公开呼吁推翻Eisenkot政府,本周特拉维夫爆发其执政以来最大规模抗议且43名警察受伤,政治对抗已明显升级",
     "watch": "",
     "status": "open",
-    "days_left": 15,
+    "days_left": 14,
     "overdue": false
    },
    {
@@ -10536,7 +10556,7 @@
     "why": "本周多艘油轮在霍尔木兹海峡中雷起火,美伊军事摩擦报道增多,局势已实质升级,需跟踪是否会出现美方officially confirmed战损",
     "watch": "",
     "status": "open",
-    "days_left": 15,
+    "days_left": 14,
     "overdue": false
    },
    {
@@ -10549,7 +10569,7 @@
     "why": "中期选举后公开承诺的「前 100 小时」清单里有这条。",
     "watch": "法案编号出现即判 hit。",
     "status": "open",
-    "days_left": 17,
+    "days_left": 16,
     "overdue": false
    },
    {
@@ -10562,7 +10582,7 @@
     "why": "11/22特朗普公开说谈判若持续失败,新年后会打；但他此前多次放话又推迟，且该窗口与F05(12/15前)部分重叠，不宜给太高概率。",
     "watch": "与F05判定标准一致：Brent单日+8%，或白宫/国防部正式确认军事行动。",
     "status": "open",
-    "days_left": 17,
+    "days_left": 16,
     "overdue": false
    },
    {
@@ -10575,7 +10595,7 @@
     "why": "霍尔木兹两个月内袭击超50起,伊朗宣称海峡关闭,美国向船东施压恢复通行但未提供额外安保,1/3新国会就职后首个月内该议题具备足够政治热度促成公开听证",
     "watch": "",
     "status": "open",
-    "days_left": 20,
+    "days_left": 19,
     "overdue": false
    },
    {
@@ -10588,7 +10608,7 @@
     "why": "内塔尼亚胡本周公开呼吁推翻Eisenkot政府并组织街头动员,特拉维夫连续两日爆发暴力抗议,29名警员受伤,显示其正从街头施压转向议会层面行动",
     "watch": "",
     "status": "open",
-    "days_left": 20,
+    "days_left": 19,
     "overdue": false
    },
    {
@@ -10601,7 +10621,7 @@
     "why": "本周伊朗油轮袭击从霍尔木兹海峡扩展到海峡外,8艘船24小时内被击中,油价周涨超5%,美国现有封锁努力受阻,军事升级压力上升",
     "watch": "",
     "status": "open",
-    "days_left": 20,
+    "days_left": 19,
     "overdue": false
    },
    {
@@ -10614,7 +10634,7 @@
     "why": "模拟来源：MiroFish。Warsh 的鹰派定位是历史定位级目标函数，特朗普攻击构成负反馈反而强化鹰派；模拟认为 1 月 FOMC 是趋势确认点而不是逆转点。分歧：模拟认为 30Y 1/31 前冲 5.75% 概率 65%，我 F16 只给 40%，这是模拟与我最大的分歧，F16 不改，留作对照。",
     "watch": "FOMC 声明；Warsh 记者会；2 年期收益率",
     "status": "open",
-    "days_left": 28,
+    "days_left": 27,
     "overdue": false
    },
    {
@@ -10627,7 +10647,7 @@
     "why": "Amazon 俄亥俄 $170 亿已存疑；40/41 公投结果会在 Q4 董事会上变成决定。",
     "watch": "财报电话会 + 地方媒体。这条直接喂路线 A。",
     "status": "open",
-    "days_left": 31,
+    "days_left": 30,
     "overdue": false
    },
    {
@@ -10640,7 +10660,7 @@
     "why": "鹰派点阵图 + 缩表讨论往上推；但增长担忧往下拉。接近抛硬币。",
     "watch": "DGS30。",
     "status": "open",
-    "days_left": 31,
+    "days_left": 30,
     "overdue": false
    },
    {
@@ -10653,7 +10673,7 @@
     "why": "模拟来源：MiroFish。11/23 施压 Nvidia 董事会复任黄仁勋得手，给特朗普建立了公开施压企业有效的行为模板；但云厂商砍资本开支是 5% 以上长端利率下的信用约束决策，施压难改结果。模拟 50%。与 F12 互补：F12 看砍不砍，S03 看白宫是否介入。",
     "watch": "特朗普社媒；云厂商财报电话会；1/15 数据中心行政令",
     "status": "open",
-    "days_left": 31,
+    "days_left": 30,
     "overdue": false
    },
    {
@@ -10666,7 +10686,7 @@
     "why": "模拟来源：MiroFish。模拟把阶段 1 到阶段 2 的开关定义为赎回门控或 BDC 下调估值，而不是违约率；CCC 利差已在三年高位。模拟未给数值，我按方向定 40%。分歧：这与 F15（危机指数 12/31 前不上穿 4.0，70%）有张力，若 S04 发生 F15 大概率失守。",
     "watch": "BDC 季报与 8-K；Blue Owl/Ares/Blackstone 赎回公告；HY/CCC 利差",
     "status": "open",
-    "days_left": 31,
+    "days_left": 30,
     "overdue": false
    },
    {
@@ -10679,7 +10699,7 @@
     "why": "本周霍尔木兹海峡已出现多艘油轮被水雷/袭击事件，冲突烈度上升，但尚无任何一方做出正式关闭或禁航声明；基线概率设定为中低",
     "watch": "霍尔木兹海峡航运保险费率；美国海军声明；伊朗官方声明",
     "status": "open",
-    "days_left": 31,
+    "days_left": 30,
     "overdue": false
    },
    {
@@ -10692,7 +10712,7 @@
     "why": "内塔尼亚胡因未获美方支持暂缓对伊打击，埃森科特公开挑战并与特朗普通话，以色列国内政局不稳升高",
     "watch": "",
     "status": "open",
-    "days_left": 31,
+    "days_left": 30,
     "overdue": false
    },
    {
@@ -10705,7 +10725,7 @@
     "why": "特朗普自曝噤声期通话施压降息，打破联储沟通惯例，国会监督反应为可证伪的后续观察点",
     "watch": "",
     "status": "open",
-    "days_left": 31,
+    "days_left": 30,
     "overdue": false
    },
    {
@@ -10718,7 +10738,7 @@
     "why": "12/19 ABC News讨论美国海军护航方案,globaloilshock等媒体已在解释护航走廊机制;美国已在向船东施压要求恢复通行但未提供额外安保,护航是下一步可能选项,且两个月内袭击超50起的局势为升级护航提供了压力",
     "watch": "",
     "status": "open",
-    "days_left": 31,
+    "days_left": 30,
     "overdue": false
    },
    {
@@ -10731,7 +10751,7 @@
     "why": "中美关税休战延至1月10日且谈判仍在继续,但半导体出口管制仍是双方分歧焦点,存在单独反制的触发可能",
     "watch": "",
     "status": "open",
-    "days_left": 31,
+    "days_left": 30,
     "overdue": false
    },
    {
@@ -10744,7 +10764,7 @@
     "why": "特朗普本周提出向中国增加输出原油,但中方对美原油维持20%关税被报道为主要障碍,双方仅在延长整体关税休战上释放善意,原油关税本身未见松动迹象",
     "watch": "",
     "status": "open",
-    "days_left": 31,
+    "days_left": 30,
     "overdue": false
    },
    {
@@ -10757,7 +10777,7 @@
     "why": "特朗普公开表示对Warsh失望,Warsh本周第二次顶住压力加息并暗示还有两次加息而非降息,双方公开对立持续激化",
     "watch": "",
     "status": "open",
-    "days_left": 31,
+    "days_left": 30,
     "overdue": false
    },
    {
@@ -10770,7 +10790,7 @@
     "why": "特朗普本周持续向联储施压并称联储是最大敌人,Warsh多次公开顶住压力加息,国会是否正式介入听证值得跟踪",
     "watch": "",
     "status": "open",
-    "days_left": 31,
+    "days_left": 30,
     "overdue": false
    },
    {
@@ -10783,7 +10803,7 @@
     "why": "模拟来源：MiroFish。民主党既定工具是收回关税授权，首张传票针对伊朗只有约 30%。与 F03（针对特朗普家族企业）不重复：F03 看对象，S05 看主题。",
     "watch": "众院监督委员会公告；众院外交/筹款委员会",
     "status": "open",
-    "days_left": 32,
+    "days_left": 31,
     "overdue": false
    },
    {
@@ -10796,7 +10816,7 @@
     "why": "Garcia 已点名三项目标；新多数党惯例是开局快打。",
     "watch": "任何正式 subpoena 公告。",
     "status": "open",
-    "days_left": 33,
+    "days_left": 32,
     "overdue": false
    },
    {
@@ -10809,7 +10829,7 @@
     "why": "Warsh 的工作组建议年初上会；但主动卖长债会撞上房贷利率，政治阻力大。",
     "watch": "1/27 和 3/17 声明中的 balance sheet 段落。这条若 hit，长久期论点要重新定价。",
     "status": "open",
-    "days_left": 76,
+    "days_left": 75,
     "overdue": false
    }
   ],
@@ -10826,7 +10846,7 @@
     "status": "hit",
     "resolved_on": "2026-12-31",
     "note": "12/31 无签署仪式：Trump 12/31 称严重考虑对伊朗发动新打击，油价因此跳涨 7% (Reuters/WSJ/Al Arabiya)，12/29 Trump 称国内政治分歧致协议停滞；此前 12/14-28 的 MOU/协议报道均未发展成正式签署。",
-    "days_left": 0,
+    "days_left": -1,
     "overdue": false
    },
    {
@@ -10841,7 +10861,7 @@
     "status": "hit",
     "resolved_on": "2026-12-31",
     "note": "FRED ICSA 四周均值截至 12/29 为 184500，整段期间持续低于 230k，未破就业。",
-    "days_left": 0,
+    "days_left": -1,
     "overdue": false
    },
    {
@@ -10856,7 +10876,7 @@
     "status": "hit",
     "resolved_on": "2026-12-31",
     "note": "oilprice.com 12/31 Brent 收盘前报价 90.33 美元（当日涨 7.13%），全年 Brent 未有一天收在 95 美元以上。",
-    "days_left": 0,
+    "days_left": -1,
     "overdue": false
    },
    {
@@ -10871,7 +10891,7 @@
     "status": "hit",
     "resolved_on": "2026-12-31",
     "note": "亚马逊 2026 年公司部门裁员约 1.6 万人，多家媒体（Yahoo Tech、Economic Times 等）将其列为 AI 驱动裁员潮代表案例，远超 5000 人门槛。",
-    "days_left": 0,
+    "days_left": -1,
     "overdue": false
    },
    {
@@ -10886,7 +10906,7 @@
     "status": "hit",
     "resolved_on": "2026-12-31",
     "note": "ant-watch 日线数据：ANT 于 2026-11-24 收盘 81.91 美元、11-25 收盘 82.79 美元，均低于发行价 83 美元。",
-    "days_left": 0,
+    "days_left": -1,
     "overdue": false
    },
    {
@@ -10901,7 +10921,7 @@
     "status": "hit",
     "resolved_on": "2026-12-31",
     "note": "state.json 历史显示危机指数全年最高 3.4（11/21-22），12 月持续回落在 1.9-2.4，从未上穿 4.0。",
-    "days_left": 0,
+    "days_left": -1,
     "overdue": false
    },
    {
@@ -10916,7 +10936,7 @@
     "status": "miss",
     "resolved_on": "2026-12-21",
     "note": "特朗普与习近平12/14-15在迈阿密G20期间及Mar-a-Lago举行了正式双边会晤并晚宴，讨论芯片出口、台湾等议题 - The Hill, SCMP, Taipei Times",
-    "days_left": -10,
+    "days_left": -11,
     "overdue": false
    },
    {
@@ -10931,7 +10951,7 @@
     "status": "miss",
     "resolved_on": "2026-12-20",
     "note": "多信源证实反面:Lloyd's List(12/10)报道美国敦促船东回归霍尔木兹但未提供额外安保,暗示船东已撤离;gCaptain(10/22)报道Aramco因霍尔木兹战争险溢价达10%而减产;war risk insurance premiums surged(多篇12月报道);UKMTO/NYT确认12月多起袭击及伊朗宣称海峡关闭",
-    "days_left": -11,
+    "days_left": -12,
     "overdue": false
    },
    {
@@ -10946,7 +10966,7 @@
     "status": "miss",
     "resolved_on": "2026-12-15",
     "note": "Trump仍在weighing/may go offensive(12/13-14 Axios/Anadolu), 未见新一轮成规模US/Israel对伊朗空袭; 冲突仍是伊朗方面在霍尔木兹海峡袭船(Reuters/Al Jazeera 12/14-15)",
-    "days_left": -16,
+    "days_left": -17,
     "overdue": false
    },
    {
@@ -10961,7 +10981,7 @@
     "status": "hit",
     "resolved_on": "2026-12-15",
     "note": "12/11到期的拨款是窄口径stopgap CR(参院/众院12/11-12通过,Trump 12/12-13签署),众议院拨款方案只含约20亿DoD网络/AI追加(Breaking Defense 12/8),DOD自己1.5万亿大预算案被搁置(Air and Space Forces),未见350亿追加写入",
-    "days_left": -18,
+    "days_left": -19,
     "overdue": false
    },
    {
@@ -10976,7 +10996,7 @@
     "status": "hit",
     "resolved_on": "2026-12-15",
     "note": "FOMC 12/9加息至4.25%,Trump随即公开批评联储,称联储在把经济往死里整(Yahoo Finance/CNBC/Time 12/9-13),与Warsh的冲突被多家媒体(Motley Fool/Irish Times 12/13-15)视为新一轮Trump-Fed对抗",
-    "days_left": -19,
+    "days_left": -20,
     "overdue": false
    },
    {
@@ -10991,7 +11011,7 @@
     "status": "hit",
     "resolved_on": "2026-12-15",
     "note": "Common Dreams 12/14标题即为Unrestrained by Government Funding Bill Trump Threatens New Assault on Iran,证实已签署的拨款法案未含对伊朗军事行动的国会授权要求",
-    "days_left": -18,
+    "days_left": -19,
     "overdue": false
    },
    {
@@ -11006,7 +11026,7 @@
     "status": "miss",
     "resolved_on": "2026-12-15",
     "note": "同一份已签署拨款法案被Common Dreams 12/14描述为unrestrained(未受限制),未含限制对伊朗军事行动资金的预算层面条款;该限制之争仍留在未过关的NDAA/国防政策法案里(The Hill/Independent 12/14 Trump威胁否决)",
-    "days_left": -18,
+    "days_left": -19,
     "overdue": false
    },
    {
@@ -11021,7 +11041,7 @@
     "status": "hit",
     "resolved_on": "2026-12-12",
     "note": "国会通过短期CR，特朗普12/12签署，政府未停摆（优于预测的不超3天）",
-    "days_left": -18,
+    "days_left": -19,
     "overdue": false
    },
    {
@@ -11036,7 +11056,7 @@
     "status": "hit",
     "resolved_on": "2026-12-09",
     "note": "Fed加息25bp至4.00-4.25%，Reuters/CNBC/CBS/NYT/Fox等多家媒体确认12/9 FOMC决议",
-    "days_left": -22,
+    "days_left": -23,
     "overdue": false
    },
    {
@@ -11051,7 +11071,7 @@
     "status": "hit",
     "resolved_on": "2026-12-09",
     "note": "点阵图显示2027年还有两次加息(高于至少一次门槛)，CNBC/ABC/Reuters/Bloomberg均报道Fed signals two more hikes in 2027",
-    "days_left": -22,
+    "days_left": -23,
     "overdue": false
    }
   ],
