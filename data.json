@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T15:20:43-05:00",
+ "generated": "2027-01-01T15:30:05-05:00",
  "errors": [],
  "quote": {
   "price": 144.7,
@@ -26,12 +26,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.5,
+    "recency": 0.499,
     "corroboration": 1.3,
     "track": 1.067,
     "track_note": "11/18",
     "corroborated_by": 2,
-    "effective": 0.6932
+    "effective": 0.6916
    },
    "tone": {
     "dir": 0,
@@ -46,12 +46,32 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.344,
+    "recency": 0.343,
     "corroboration": 1.15,
     "track": 1.067,
     "track_note": "11/18",
     "corroborated_by": 1,
-    "effective": 0.4216
+    "effective": 0.4206
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "Anthropic (ANT) Stock May Trade At A Discount After Privacy Breach - Yahoo Finance",
+   "published": "Fri, 01 Jan 2027 20:07:29 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.995,
+    "corroboration": 1.0,
+    "track": 1.185,
+    "track_note": "55/68",
+    "corroborated_by": 0,
+    "effective": 0.3536
    },
    "tone": {
     "dir": 0,
@@ -66,12 +86,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.94,
+    "recency": 0.938,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=2 样本不足",
     "corroborated_by": 1,
-    "effective": 0.3243
+    "effective": 0.3235
    },
    "tone": {
     "dir": 0,
@@ -86,12 +106,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.47,
+    "recency": 0.469,
     "corroboration": 1.0,
     "track": 1.129,
     "track_note": "5/7",
     "corroborated_by": 0,
-    "effective": 0.3182
+    "effective": 0.3175
    },
    "tone": {
     "dir": 1,
@@ -108,12 +128,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.956,
+    "recency": 0.954,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=1 样本不足",
     "corroborated_by": 0,
-    "effective": 0.2869
+    "effective": 0.2863
    },
    "tone": {
     "dir": 0,
@@ -128,12 +148,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.701,
+    "recency": 0.699,
     "corroboration": 1.15,
     "track": 1.185,
     "track_note": "55/68",
     "corroborated_by": 1,
-    "effective": 0.2865
+    "effective": 0.2858
    },
    "tone": {
     "dir": 0,
@@ -148,12 +168,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.688,
+    "recency": 0.687,
     "corroboration": 1.15,
     "track": 1.185,
     "track_note": "55/68",
     "corroborated_by": 1,
-    "effective": 0.2814
+    "effective": 0.2808
    },
    "tone": {
     "dir": 0,
@@ -168,12 +188,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.87,
+    "recency": 0.868,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "4/8",
     "corroborated_by": 0,
-    "effective": 0.261
+    "effective": 0.2604
    },
    "tone": {
     "dir": -1,
@@ -190,12 +210,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.675,
+    "recency": 0.674,
     "corroboration": 1.0,
     "track": 1.185,
     "track_note": "55/68",
     "corroborated_by": 0,
-    "effective": 0.2401
+    "effective": 0.2395
    },
    "tone": {
     "dir": 0,
@@ -204,24 +224,25 @@
    }
   },
   {
-   "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta - Yahoo Finance",
-   "published": "Thu, 31 Dec 2026 15:51:17 GMT",
-   "source": "finance.yahoo.com",
+   "title": "Anthropic Stock Falls Below Wall Street's Average Target: What's Going On? - Benzinga",
+   "published": "Thu, 31 Dec 2026 17:02:27 GMT",
+   "source": "benzinga.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.663,
+    "recency": 0.673,
     "corroboration": 1.0,
-    "track": 1.185,
-    "track_note": "55/68",
+    "track": 1.06,
+    "track_note": "12/20",
     "corroborated_by": 0,
-    "effective": 0.2356
+    "effective": 0.2139
    },
    "tone": {
     "dir": -1,
     "bull": [],
     "bear": [
-     "sink"
+     "below",
+     "fall"
     ]
    }
   },
@@ -237,7 +258,7 @@
     "track": 1.067,
     "track_note": "11/18",
     "corroborated_by": 1,
-    "effective": 0.2141
+    "effective": 0.2136
    },
    "tone": {
     "dir": 0,
@@ -252,12 +273,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.462,
+    "recency": 0.461,
     "corroboration": 1.3,
     "track": 1.185,
     "track_note": "55/68",
     "corroborated_by": 2,
-    "effective": 0.2135
+    "effective": 0.213
    },
    "tone": {
     "dir": 0,
@@ -272,12 +293,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.593,
+    "recency": 0.591,
     "corroboration": 1.0,
     "track": 1.185,
     "track_note": "55/68",
     "corroborated_by": 0,
-    "effective": 0.2107
+    "effective": 0.2102
    },
    "tone": {
     "dir": -1,
@@ -294,12 +315,32 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.677,
+    "recency": 0.676,
     "corroboration": 1.0,
     "track": 1.013,
     "track_note": "12/23",
     "corroborated_by": 0,
-    "effective": 0.2059
+    "effective": 0.2054
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, Rare Earths And Chips’ - Yahoo Finance",
+   "published": "Thu, 31 Dec 2026 04:31:40 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.561,
+    "corroboration": 1.0,
+    "track": 1.185,
+    "track_note": "55/68",
+    "corroborated_by": 0,
+    "effective": 0.1996
    },
    "tone": {
     "dir": 0,
@@ -319,7 +360,7 @@
     "track": 1.067,
     "track_note": "11/18",
     "corroborated_by": 1,
-    "effective": 0.1672
+    "effective": 0.1668
    },
    "tone": {
     "dir": 0,
@@ -334,12 +375,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.386,
+    "recency": 0.385,
     "corroboration": 1.0,
     "track": 1.185,
     "track_note": "55/68",
     "corroborated_by": 0,
-    "effective": 0.1373
+    "effective": 0.137
    },
    "tone": {
     "dir": 1,
@@ -350,38 +391,18 @@
    }
   },
   {
-   "title": "What's Going On With Anthropic Stock Tuesday? - Benzinga",
-   "published": "Tue, 29 Dec 2026 15:19:51 GMT",
-   "source": "benzinga.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.329,
-    "corroboration": 1.0,
-    "track": 1.06,
-    "track_note": "12/20",
-    "corroborated_by": 0,
-    "effective": 0.1046
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
    "title": "Jim Cramer drops stunning verdict on SpaceX, Anthropic stocks - TheStreet",
    "published": "Tue, 29 Dec 2026 17:13:00 GMT",
    "source": "thestreet.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.338,
+    "recency": 0.337,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=3 样本不足",
     "corroborated_by": 0,
-    "effective": 0.1014
+    "effective": 0.1011
    },
    "tone": {
     "dir": -1,
@@ -398,12 +419,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.234,
+    "recency": 0.233,
     "corroboration": 1.0,
     "track": 1.185,
     "track_note": "55/68",
     "corroborated_by": 0,
-    "effective": 0.0832
+    "effective": 0.083
    },
    "tone": {
     "dir": 1,
@@ -420,12 +441,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.228,
+    "recency": 0.227,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=1 样本不足",
     "corroborated_by": 0,
-    "effective": 0.0683
+    "effective": 0.0682
    },
    "tone": {
     "dir": -1,
@@ -442,7 +463,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.342,
+    "recency": 0.341,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -456,38 +477,13 @@
    }
   },
   {
-   "title": "Cathie Wood's ARK Owns About 1.6 Million Anthropic Shares. Today the Stock Is Falling 7%, Cutting Into Its 34% One-Month Rally - 24/7 Wall St.",
-   "published": "Thu, 31 Dec 2026 17:54:00 GMT",
-   "source": "247wallst.com",
-   "tier": 4,
-   "weight": {
-    "base": 0.0,
-    "recency": 0.683,
-    "corroboration": 1.0,
-    "track": 1.0,
-    "track_note": "n=0 样本不足",
-    "corroborated_by": 0,
-    "effective": 0.0
-   },
-   "tone": {
-    "dir": -1,
-    "bull": [
-     "rally"
-    ],
-    "bear": [
-     "cut",
-     "fall"
-    ]
-   }
-  },
-  {
    "title": "ANT Stock Alert: What to Know as Dario Amodei Says Anthropic Just Defeated Hacking Attempts - Barchart.com",
    "published": "Thu, 31 Dec 2026 18:28:33 GMT",
    "source": "barchart.com",
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.688,
+    "recency": 0.687,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -507,7 +503,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.499,
+    "recency": 0.498,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -521,35 +517,13 @@
    }
   },
   {
-   "title": "Anthropic Fell 6% in 2026's Final Session, Closing Below Where Jim Cramer's Trust Bought In. Can ANT Stock Hit $175 in 2027? - 24/7 Wall St.",
-   "published": "Fri, 01 Jan 2027 17:07:00 GMT",
-   "source": "247wallst.com",
-   "tier": 4,
-   "weight": {
-    "base": 0.0,
-    "recency": 0.954,
-    "corroboration": 1.0,
-    "track": 1.0,
-    "track_note": "n=0 样本不足",
-    "corroborated_by": 0,
-    "effective": 0.0
-   },
-   "tone": {
-    "dir": -1,
-    "bull": [],
-    "bear": [
-     "below"
-    ]
-   }
-  },
-  {
    "title": "Should You Buy Anthropic Stock Before Jan. 5? - The Motley Fool",
    "published": "Wed, 30 Dec 2026 11:37:01 GMT",
    "source": "fool.com",
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.441,
+    "recency": 0.44,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -563,13 +537,38 @@
    }
   },
   {
+   "title": "Cathie Wood's ARK Owns About 1.6 Million Anthropic Shares. Today the Stock Is Falling 7%, Cutting Into Its 34% One-Month Rally - 24/7 Wall St.",
+   "published": "Thu, 31 Dec 2026 17:54:00 GMT",
+   "source": "247wallst.com",
+   "tier": 4,
+   "weight": {
+    "base": 0.0,
+    "recency": 0.681,
+    "corroboration": 1.0,
+    "track": 1.0,
+    "track_note": "n=0 样本不足",
+    "corroborated_by": 0,
+    "effective": 0.0
+   },
+   "tone": {
+    "dir": -1,
+    "bull": [
+     "rally"
+    ],
+    "bear": [
+     "cut",
+     "fall"
+    ]
+   }
+  },
+  {
    "title": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much in the Next 12 Months - The Motley Fool",
    "published": "Wed, 30 Dec 2026 14:31:01 GMT",
    "source": "fool.com",
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.46,
+    "recency": 0.459,
     "corroboration": 1.3,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -589,7 +588,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.899,
+    "recency": 0.897,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -609,7 +608,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.341,
+    "recency": 0.34,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -631,7 +630,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.85,
+    "recency": 0.848,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -684,16 +683,16 @@
    "tier": 3
   },
   {
-   "title": "US chip curbs on China set to become law, risking renewed trade tensions - Reuters",
-   "published": "Fri, 01 Jan 2027 15:01:02 GMT",
-   "source": "reuters.com",
-   "tier": 1
-  },
-  {
    "title": "What's in the chip bill that Trump says he won't sign? - CBS News",
    "published": "Wed, 30 Dec 2026 21:40:00 GMT",
    "source": "cbsnews.com",
    "tier": 2
+  },
+  {
+   "title": "US chip curbs on China set to become law, risking renewed trade tensions - Reuters",
+   "published": "Fri, 01 Jan 2027 15:01:02 GMT",
+   "source": "reuters.com",
+   "tier": 1
   },
   {
    "title": "The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements and More - Global Sanctions and Export Controls Blog",
@@ -714,16 +713,16 @@
    "tier": 3
   },
   {
-   "title": "Trump says he will let export control bill become law without his signature - CNBC",
-   "published": "Sun, 27 Dec 2026 22:40:57 GMT",
-   "source": "cnbc.com",
-   "tier": 2
-  },
-  {
    "title": "In a reversal, Trump says he will not sign export control bill but will allow it to become law - NBC News",
    "published": "Sun, 27 Dec 2026 22:03:34 GMT",
    "source": "nbcnews.com",
    "tier": 3
+  },
+  {
+   "title": "Trump says he will let export control bill become law without his signature - CNBC",
+   "published": "Sun, 27 Dec 2026 22:40:57 GMT",
+   "source": "cnbc.com",
+   "tier": 2
   },
   {
    "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings - AP News",
@@ -738,15 +737,15 @@
    "tier": 3
   },
   {
-   "title": "Elon Musk, Sam Altman, and Mark Zuckerberg are headed to Congress over AI regulation - Mashable",
-   "published": "Fri, 01 Jan 2027 05:31:56 GMT",
-   "source": "mashable.com",
+   "title": "U.S. AI chip export crackdown bill set to become law, risking renewed trade tensions with China - The Globe and Mail",
+   "published": "Fri, 01 Jan 2027 17:08:43 GMT",
+   "source": "theglobeandmail.com",
    "tier": 3
   },
   {
-   "title": "Musk, Altman among AI bosses to face Congress as Democrats seek regulation - Lee News Central",
-   "published": "Wed, 30 Dec 2026 13:30:00 GMT",
-   "source": "news.lee.net",
+   "title": "Elon Musk, Sam Altman, and Mark Zuckerberg are headed to Congress over AI regulation - Mashable",
+   "published": "Fri, 01 Jan 2027 05:31:56 GMT",
+   "source": "mashable.com",
    "tier": 3
   },
   {
@@ -5609,7 +5608,7 @@
   ],
   "buy_condition_met": false
  },
- "tone_net": -0.0697,
+ "tone_net": -0.06,
  "signals": {
   "short": {
    "name": "短线",
@@ -5657,7 +5656,7 @@
      "id": "S_ABOVE_MID"
     },
     {
-     "t": "加权新闻口径为正（现 -0.07）",
+     "t": "加权新闻口径为正（现 -0.06）",
      "on": false,
      "live": true,
      "w": 1,
@@ -5707,7 +5706,7 @@
      "id": null
     },
     {
-     "t": "加权新闻口径为负（现 -0.07）",
+     "t": "加权新闻口径为负（现 -0.06）",
      "on": false,
      "live": true,
      "w": 1,
@@ -5895,7 +5894,7 @@
     "id": "S_ABOVE_MID"
    },
    {
-    "t": "加权新闻口径为正（现 -0.07）",
+    "t": "加权新闻口径为正（现 -0.06）",
     "on": false,
     "live": true,
     "w": 1,
@@ -5945,7 +5944,7 @@
     "id": null
    },
    {
-    "t": "加权新闻口径为负（现 -0.07）",
+    "t": "加权新闻口径为负（现 -0.06）",
     "on": false,
     "live": true,
     "w": 1,
@@ -6064,7 +6063,7 @@
    "price": 144.7,
    "state": "STORY_RISK",
    "score": -2,
-   "tone": -0.07
+   "tone": -0.06
   }
  ],
  "source_records": {
@@ -6254,7 +6253,7 @@
   "recency": "0.5 ^ (age_hours / 48)",
   "corroboration": "1 + 0.15 x (independent sources carrying the same story), capped 1.6x",
   "track_record": "0.7..1.3x from hit rate; frozen at 1.0 until n>=5. A 'hit' = this source published an item that was followed within 24h by a move of 4% or more. It measures surfacing market-moving information, not being right.",
-  "pending_observations": 1
+  "pending_observations": 2
  },
  "next_unlock": {
   "date": "2027-01-05",
