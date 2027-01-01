@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T10:40:05-05:00",
+ "generated": "2027-01-01T10:50:05-05:00",
  "errors": [],
  "quote": {
   "price": 144.7,
@@ -26,12 +26,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.368,
+    "recency": 0.367,
     "corroboration": 1.15,
     "track": 1.067,
     "track_note": "11/18",
     "corroborated_by": 1,
-    "effective": 0.451
+    "effective": 0.4499
    },
    "tone": {
     "dir": 0,
@@ -46,12 +46,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.503,
+    "recency": 0.502,
     "corroboration": 1.0,
     "track": 1.129,
     "track_note": "5/7",
     "corroborated_by": 0,
-    "effective": 0.3404
+    "effective": 0.3396
    },
    "tone": {
     "dir": 1,
@@ -68,12 +68,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.736,
+    "recency": 0.735,
     "corroboration": 1.15,
     "track": 1.185,
     "track_note": "55/68",
     "corroborated_by": 1,
-    "effective": 0.3011
+    "effective": 0.3004
    },
    "tone": {
     "dir": 0,
@@ -88,12 +88,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.931,
+    "recency": 0.928,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "4/8",
     "corroborated_by": 0,
-    "effective": 0.2792
+    "effective": 0.2785
    },
    "tone": {
     "dir": -1,
@@ -110,12 +110,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.722,
+    "recency": 0.721,
     "corroboration": 1.0,
     "track": 1.185,
     "track_note": "55/68",
     "corroborated_by": 0,
-    "effective": 0.2568
+    "effective": 0.2562
    },
    "tone": {
     "dir": 0,
@@ -130,12 +130,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.709,
+    "recency": 0.707,
     "corroboration": 1.0,
     "track": 1.185,
     "track_note": "55/68",
     "corroborated_by": 0,
-    "effective": 0.2521
+    "effective": 0.2515
    },
    "tone": {
     "dir": -1,
@@ -152,12 +152,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.919,
+    "recency": 0.917,
     "corroboration": 1.0,
     "track": 0.871,
     "track_note": "2/7",
     "corroborated_by": 0,
-    "effective": 0.2403
+    "effective": 0.2397
    },
    "tone": {
     "dir": -1,
@@ -174,12 +174,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.187,
+    "recency": 0.186,
     "corroboration": 1.15,
     "track": 1.067,
     "track_note": "11/18",
     "corroborated_by": 1,
-    "effective": 0.229
+    "effective": 0.2285
    },
    "tone": {
     "dir": 0,
@@ -194,12 +194,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.725,
+    "recency": 0.723,
     "corroboration": 1.0,
     "track": 1.013,
     "track_note": "12/23",
     "corroborated_by": 0,
-    "effective": 0.2203
+    "effective": 0.2197
    },
    "tone": {
     "dir": 0,
@@ -214,12 +214,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.721,
+    "recency": 0.719,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
     "corroborated_by": 0,
-    "effective": 0.2164
+    "effective": 0.2158
    },
    "tone": {
     "dir": 0,
@@ -234,12 +234,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.602,
+    "recency": 0.601,
     "corroboration": 1.0,
     "track": 1.185,
     "track_note": "55/68",
     "corroborated_by": 0,
-    "effective": 0.2141
+    "effective": 0.2135
    },
    "tone": {
     "dir": 0,
@@ -254,12 +254,32 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.697,
+    "recency": 0.696,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=4 样本不足",
     "corroborated_by": 0,
-    "effective": 0.2092
+    "effective": 0.2087
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much in the Next 12 Months - Yahoo Finance",
+   "published": "Wed, 30 Dec 2026 14:51:01 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.493,
+    "corroboration": 1.15,
+    "track": 1.185,
+    "track_note": "55/68",
+    "corroborated_by": 1,
+    "effective": 0.2016
    },
    "tone": {
     "dir": 0,
@@ -274,12 +294,12 @@
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.146,
+    "recency": 0.145,
     "corroboration": 1.15,
     "track": 1.067,
     "track_note": "11/18",
     "corroborated_by": 1,
-    "effective": 0.1789
+    "effective": 0.1784
    },
    "tone": {
     "dir": 0,
@@ -294,12 +314,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.412,
+    "recency": 0.411,
     "corroboration": 1.0,
     "track": 1.185,
     "track_note": "55/68",
     "corroborated_by": 0,
-    "effective": 0.1463
+    "effective": 0.146
    },
    "tone": {
     "dir": 1,
@@ -316,12 +336,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.352,
+    "recency": 0.351,
     "corroboration": 1.0,
     "track": 1.06,
     "track_note": "12/20",
     "corroborated_by": 0,
-    "effective": 0.1119
+    "effective": 0.1116
    },
    "tone": {
     "dir": 0,
@@ -336,12 +356,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.362,
+    "recency": 0.361,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=3 样本不足",
     "corroborated_by": 0,
-    "effective": 0.1085
+    "effective": 0.1082
    },
    "tone": {
     "dir": -1,
@@ -363,7 +383,7 @@
     "track": 1.185,
     "track_note": "55/68",
     "corroborated_by": 0,
-    "effective": 0.089
+    "effective": 0.0888
    },
    "tone": {
     "dir": 1,
@@ -380,12 +400,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.244,
+    "recency": 0.243,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=1 样本不足",
     "corroborated_by": 0,
-    "effective": 0.0731
+    "effective": 0.0729
    },
    "tone": {
     "dir": -1,
@@ -396,13 +416,33 @@
    }
   },
   {
+   "title": "Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows - The Motley Fool",
+   "published": "Tue, 29 Dec 2026 18:03:02 GMT",
+   "source": "fool.com",
+   "tier": 4,
+   "weight": {
+    "base": 0.0,
+    "recency": 0.365,
+    "corroboration": 1.15,
+    "track": 1.0,
+    "track_note": "n=0 样本不足",
+    "corroborated_by": 1,
+    "effective": 0.0
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
    "title": "'I Cut Them Off,' Says Elon Musk. Anthropic Stock Is Up 43% in a Month. Here's What It Means for a 62-Year-Old With $150,000 in Anthropic - 24/7 Wall St.",
    "published": "Thu, 31 Dec 2026 14:11:00 GMT",
    "source": "247wallst.com",
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.692,
+    "recency": 0.69,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -418,33 +458,13 @@
    }
   },
   {
-   "title": "Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows - The Motley Fool",
-   "published": "Tue, 29 Dec 2026 18:03:02 GMT",
-   "source": "fool.com",
-   "tier": 4,
-   "weight": {
-    "base": 0.0,
-    "recency": 0.366,
-    "corroboration": 1.15,
-    "track": 1.0,
-    "track_note": "n=0 样本不足",
-    "corroborated_by": 1,
-    "effective": 0.0
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
    "title": "ANT Stock Alert: What to Know as Dario Amodei Says Anthropic Just Defeated Hacking Attempts - Barchart.com",
    "published": "Thu, 31 Dec 2026 18:28:33 GMT",
    "source": "barchart.com",
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.736,
+    "recency": 0.735,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -464,7 +484,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.73,
+    "recency": 0.728,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -489,7 +509,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.472,
+    "recency": 0.47,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -509,7 +529,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.962,
+    "recency": 0.959,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -529,53 +549,11 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.492,
-    "corroboration": 1.0,
+    "recency": 0.491,
+    "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
-    "corroborated_by": 0,
-    "effective": 0.0
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
-   "title": "Cathie Wood and Jim Cramer Are Both Buying Anthropic. The Stock Has Soared 69% in a Month. Should You Follow Them In? - 24/7 Wall St.",
-   "published": "Tue, 29 Dec 2026 17:52:00 GMT",
-   "source": "247wallst.com",
-   "tier": 4,
-   "weight": {
-    "base": 0.0,
-    "recency": 0.365,
-    "corroboration": 1.0,
-    "track": 1.0,
-    "track_note": "n=0 样本不足",
-    "corroborated_by": 0,
-    "effective": 0.0
-   },
-   "tone": {
-    "dir": 1,
-    "bull": [
-     "soar"
-    ],
-    "bear": []
-   }
-  },
-  {
-   "title": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario - The Motley Fool",
-   "published": "Wed, 30 Dec 2026 20:00:02 GMT",
-   "source": "fool.com",
-   "tier": 4,
-   "weight": {
-    "base": 0.0,
-    "recency": 0.532,
-    "corroboration": 1.0,
-    "track": 1.0,
-    "track_note": "n=0 样本不足",
-    "corroborated_by": 0,
+    "corroborated_by": 1,
     "effective": 0.0
    },
    "tone": {
@@ -605,13 +583,33 @@
    }
   },
   {
+   "title": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario - The Motley Fool",
+   "published": "Wed, 30 Dec 2026 20:00:02 GMT",
+   "source": "fool.com",
+   "tier": 4,
+   "weight": {
+    "base": 0.0,
+    "recency": 0.531,
+    "corroboration": 1.15,
+    "track": 1.0,
+    "track_note": "n=0 样本不足",
+    "corroborated_by": 1,
+    "effective": 0.0
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
    "title": "Should You Forget Anthropic and Buy Nvidia Instead? - The Motley Fool",
    "published": "Wed, 30 Dec 2026 20:14:02 GMT",
    "source": "fool.com",
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.534,
+    "recency": 0.533,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -631,7 +629,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.781,
+    "recency": 0.779,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -688,15 +686,15 @@
    "tier": 2
   },
   {
-   "title": "Elon Musk, Sam Altman, and Mark Zuckerberg are headed to Congress over AI regulation - Mashable",
-   "published": "Fri, 01 Jan 2027 05:31:56 GMT",
-   "source": "mashable.com",
-   "tier": 3
-  },
-  {
    "title": "The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements and More - Global Sanctions and Export Controls Blog",
    "published": "Thu, 24 Dec 2026 11:40:07 GMT",
    "source": "sanctionsnews.bakermckenzie.com",
+   "tier": 3
+  },
+  {
+   "title": "Elon Musk, Sam Altman, and Mark Zuckerberg are headed to Congress over AI regulation - Mashable",
+   "published": "Fri, 01 Jan 2027 05:31:56 GMT",
+   "source": "mashable.com",
    "tier": 3
   },
   {
@@ -712,16 +710,16 @@
    "tier": 3
   },
   {
-   "title": "Trump says he will let export control bill become law without his signature - CNBC",
-   "published": "Sun, 27 Dec 2026 22:40:57 GMT",
-   "source": "cnbc.com",
-   "tier": 2
-  },
-  {
    "title": "In a reversal, Trump says he will not sign export control bill but will allow it to become law - NBC News",
    "published": "Sun, 27 Dec 2026 22:03:34 GMT",
    "source": "nbcnews.com",
    "tier": 3
+  },
+  {
+   "title": "Trump says he will let export control bill become law without his signature - CNBC",
+   "published": "Sun, 27 Dec 2026 22:40:57 GMT",
+   "source": "cnbc.com",
+   "tier": 2
   },
   {
    "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings - AP News",
@@ -742,9 +740,9 @@
    "tier": 3
   },
   {
-   "title": "Heads of AI companies to face U.S. Congress in February as Democrats seek regulation - CBC",
-   "published": "Wed, 30 Dec 2026 13:59:04 GMT",
-   "source": "cbc.ca",
+   "title": "Musk, Altman among AI bosses to face Congress as Democrats seek regulation - Lee News Central",
+   "published": "Wed, 30 Dec 2026 13:30:00 GMT",
+   "source": "news.lee.net",
    "tier": 3
   },
   {
@@ -5607,7 +5605,7 @@
   ],
   "buy_condition_met": false
  },
- "tone_net": -0.0964,
+ "tone_net": -0.0916,
  "signals": {
   "short": {
    "name": "短线",
@@ -5655,7 +5653,7 @@
      "id": "S_ABOVE_MID"
     },
     {
-     "t": "加权新闻口径为正（现 -0.10）",
+     "t": "加权新闻口径为正（现 -0.09）",
      "on": false,
      "live": true,
      "w": 1,
@@ -5705,7 +5703,7 @@
      "id": null
     },
     {
-     "t": "加权新闻口径为负（现 -0.10）",
+     "t": "加权新闻口径为负（现 -0.09）",
      "on": false,
      "live": true,
      "w": 1,
@@ -5893,7 +5891,7 @@
     "id": "S_ABOVE_MID"
    },
    {
-    "t": "加权新闻口径为正（现 -0.10）",
+    "t": "加权新闻口径为正（现 -0.09）",
     "on": false,
     "live": true,
     "w": 1,
@@ -5943,7 +5941,7 @@
     "id": null
    },
    {
-    "t": "加权新闻口径为负（现 -0.10）",
+    "t": "加权新闻口径为负（现 -0.09）",
     "on": false,
     "live": true,
     "w": 1,
@@ -6062,7 +6060,7 @@
    "price": 144.7,
    "state": "STORY_RISK",
    "score": -2,
-   "tone": -0.096
+   "tone": -0.092
   }
  ],
  "source_records": {
