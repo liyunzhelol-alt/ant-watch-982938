@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:10:05-05:00",
+ "generated": "2027-01-01T13:10:31-05:00",
  "errors": [],
  "quote": {
   "price": 144.7,
@@ -31,7 +31,7 @@
     "track": 1.067,
     "track_note": "11/18",
     "corroborated_by": 2,
-    "effective": 0.7153
+    "effective": 0.7152
    },
    "tone": {
     "dir": 0,
@@ -71,7 +71,7 @@
     "track": 1.129,
     "track_note": "5/7",
     "corroborated_by": 0,
-    "effective": 0.3284
+    "effective": 0.3283
    },
    "tone": {
     "dir": 1,
@@ -195,7 +195,7 @@
     "track": 1.185,
     "track_note": "55/68",
     "corroborated_by": 0,
-    "effective": 0.2432
+    "effective": 0.2431
    },
    "tone": {
     "dir": -1,
@@ -280,6 +280,26 @@
     "track_note": "12/23",
     "corroborated_by": 0,
     "effective": 0.2124
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, Rare Earths And Chips’ - Yahoo Finance",
+   "published": "Thu, 31 Dec 2026 04:31:40 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.581,
+    "corroboration": 1.0,
+    "track": 1.185,
+    "track_note": "55/68",
+    "corroborated_by": 0,
+    "effective": 0.2065
    },
    "tone": {
     "dir": 0,
@@ -543,26 +563,6 @@
    }
   },
   {
-   "title": "The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500 - 24/7 Wall St.",
-   "published": "Fri, 01 Jan 2027 12:58:00 GMT",
-   "source": "247wallst.com",
-   "tier": 4,
-   "weight": {
-    "base": 0.0,
-    "recency": 0.928,
-    "corroboration": 1.0,
-    "track": 1.0,
-    "track_note": "n=0 样本不足",
-    "corroborated_by": 0,
-    "effective": 0.0
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
    "title": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much in the Next 12 Months - The Motley Fool",
    "published": "Wed, 30 Dec 2026 14:31:01 GMT",
    "source": "fool.com",
@@ -574,6 +574,26 @@
     "track": 1.0,
     "track_note": "n=0 样本不足",
     "corroborated_by": 2,
+    "effective": 0.0
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500 - 24/7 Wall St.",
+   "published": "Fri, 01 Jan 2027 12:58:00 GMT",
+   "source": "247wallst.com",
+   "tier": 4,
+   "weight": {
+    "base": 0.0,
+    "recency": 0.927,
+    "corroboration": 1.0,
+    "track": 1.0,
+    "track_note": "n=0 样本不足",
+    "corroborated_by": 0,
     "effective": 0.0
    },
    "tone": {
@@ -601,26 +621,6 @@
     "bull": [
      "soar"
     ],
-    "bear": []
-   }
-  },
-  {
-   "title": "Could Investing $5,000 in Anthropic Help Make You a Millionaire? - The Motley Fool",
-   "published": "Tue, 29 Dec 2026 13:16:01 GMT",
-   "source": "fool.com",
-   "tier": 4,
-   "weight": {
-    "base": 0.0,
-    "recency": 0.329,
-    "corroboration": 1.0,
-    "track": 1.0,
-    "track_note": "n=0 样本不足",
-    "corroborated_by": 0,
-    "effective": 0.0
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
     "bear": []
    }
   },
@@ -676,6 +676,12 @@
    "published": "Mon, 28 Dec 2026 22:56:48 GMT",
    "source": "pbs.org",
    "tier": 3
+  },
+  {
+   "title": "Exclusive: Trump warns chip bill could lead to World War III - Axios",
+   "published": "Sun, 27 Dec 2026 21:59:04 GMT",
+   "source": "axios.com",
+   "tier": 2
   },
   {
    "title": "U.S. Congress passes the Export Controls Modernization Act of 2026 codifying and expanding advanced semiconductor and remote access restrictions - Hogan Lovells Cadwalader",
@@ -747,12 +753,6 @@
    "title": "Congress' Chip Crackdown Is Just Getting Started - Yahoo Finance",
    "published": "Fri, 01 Jan 2027 11:30:52 GMT",
    "source": "finance.yahoo.com",
-   "tier": 3
-  },
-  {
-   "title": "Heads of AI companies to face U.S. Congress in February as Democrats seek regulation - CBC",
-   "published": "Wed, 30 Dec 2026 13:59:04 GMT",
-   "source": "cbc.ca",
    "tier": 3
   }
  ],
@@ -5609,7 +5609,7 @@
   ],
   "buy_condition_met": false
  },
- "tone_net": -0.0753,
+ "tone_net": -0.0721,
  "signals": {
   "short": {
    "name": "短线",
@@ -5657,7 +5657,7 @@
      "id": "S_ABOVE_MID"
     },
     {
-     "t": "加权新闻口径为正（现 -0.08）",
+     "t": "加权新闻口径为正（现 -0.07）",
      "on": false,
      "live": true,
      "w": 1,
@@ -5707,7 +5707,7 @@
      "id": null
     },
     {
-     "t": "加权新闻口径为负（现 -0.08）",
+     "t": "加权新闻口径为负（现 -0.07）",
      "on": false,
      "live": true,
      "w": 1,
@@ -5895,7 +5895,7 @@
     "id": "S_ABOVE_MID"
    },
    {
-    "t": "加权新闻口径为正（现 -0.08）",
+    "t": "加权新闻口径为正（现 -0.07）",
     "on": false,
     "live": true,
     "w": 1,
@@ -5945,7 +5945,7 @@
     "id": null
    },
    {
-    "t": "加权新闻口径为负（现 -0.08）",
+    "t": "加权新闻口径为负（现 -0.07）",
     "on": false,
     "live": true,
     "w": 1,
@@ -6064,7 +6064,7 @@
    "price": 144.7,
    "state": "STORY_RISK",
    "score": -2,
-   "tone": -0.075
+   "tone": -0.072
   }
  ],
  "source_records": {
