@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T12:30:05-05:00",
+ "generated": "2027-01-01T12:40:05-05:00",
  "errors": [],
  "quote": {
   "price": 144.7,
@@ -20,18 +20,38 @@
  },
  "news": [
   {
+   "title": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario - Nasdaq",
+   "published": "Wed, 30 Dec 2026 20:20:00 GMT",
+   "source": "nasdaq.com",
+   "tier": 1,
+   "weight": {
+    "base": 1.0,
+    "recency": 0.52,
+    "corroboration": 1.3,
+    "track": 1.067,
+    "track_note": "11/18",
+    "corroborated_by": 2,
+    "effective": 0.7205
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
    "title": "Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows - Nasdaq",
    "published": "Tue, 29 Dec 2026 18:23:00 GMT",
    "source": "nasdaq.com",
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.358,
+    "recency": 0.357,
     "corroboration": 1.15,
     "track": 1.067,
     "track_note": "11/18",
     "corroborated_by": 1,
-    "effective": 0.4392
+    "effective": 0.4382
    },
    "tone": {
     "dir": 0,
@@ -46,12 +66,12 @@
    "tier": 2,
    "weight": {
     "base": 0.6,
-    "recency": 0.49,
+    "recency": 0.488,
     "corroboration": 1.0,
     "track": 1.129,
     "track_note": "5/7",
     "corroborated_by": 0,
-    "effective": 0.3315
+    "effective": 0.3307
    },
    "tone": {
     "dir": 1,
@@ -62,18 +82,38 @@
    }
   },
   {
+   "title": "What does 2027 hold for the Anthropic share price? - Yahoo Finance UK",
+   "published": "Fri, 01 Jan 2027 17:16:00 GMT",
+   "source": "uk.finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.994,
+    "corroboration": 1.0,
+    "track": 1.0,
+    "track_note": "n=1 样本不足",
+    "corroborated_by": 0,
+    "effective": 0.2982
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
    "title": "ANT Stock Alert: What to Know as Dario Amodei Says Anthropic Just Defeated Hacking Attempts - Yahoo Finance",
    "published": "Thu, 31 Dec 2026 18:28:33 GMT",
    "source": "finance.yahoo.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.717,
+    "recency": 0.715,
     "corroboration": 1.15,
     "track": 1.185,
     "track_note": "55/68",
     "corroborated_by": 1,
-    "effective": 0.2932
+    "effective": 0.2925
    },
    "tone": {
     "dir": 0,
@@ -88,12 +128,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.906,
+    "recency": 0.904,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "4/8",
     "corroborated_by": 0,
-    "effective": 0.2719
+    "effective": 0.2712
    },
    "tone": {
     "dir": -1,
@@ -104,18 +144,38 @@
    }
   },
   {
+   "title": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal - Yahoo Finance",
+   "published": "Thu, 31 Dec 2026 19:42:31 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.728,
+    "corroboration": 1.0,
+    "track": 1.185,
+    "track_note": "55/68",
+    "corroborated_by": 0,
+    "effective": 0.2589
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
    "title": "Anthropic stock is off to the best start of any giant US IPO since 1999 - Yahoo Finance",
    "published": "Thu, 31 Dec 2026 17:08:41 GMT",
    "source": "finance.yahoo.com",
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.703,
+    "recency": 0.702,
     "corroboration": 1.0,
     "track": 1.185,
     "track_note": "55/68",
     "corroborated_by": 0,
-    "effective": 0.2501
+    "effective": 0.2495
    },
    "tone": {
     "dir": 0,
@@ -130,12 +190,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.69,
+    "recency": 0.689,
     "corroboration": 1.0,
     "track": 1.185,
     "track_note": "55/68",
     "corroborated_by": 0,
-    "effective": 0.2455
+    "effective": 0.2449
    },
    "tone": {
     "dir": -1,
@@ -146,100 +206,18 @@
    }
   },
   {
-   "title": "Is Anthropic Stock a Buy Below 170? - The Globe and Mail",
-   "published": "Fri, 01 Jan 2027 09:50:15 GMT",
-   "source": "theglobeandmail.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.895,
-    "corroboration": 1.0,
-    "track": 0.871,
-    "track_note": "2/7",
-    "corroborated_by": 0,
-    "effective": 0.234
-   },
-   "tone": {
-    "dir": -1,
-    "bull": [],
-    "bear": [
-     "below"
-    ]
-   }
-  },
-  {
    "title": "Is Anthropic Stock a Buy Before 2027? - Nasdaq",
    "published": "Sun, 27 Dec 2026 19:27:00 GMT",
    "source": "nasdaq.com",
    "tier": 1,
    "weight": {
     "base": 1.0,
-    "recency": 0.182,
+    "recency": 0.181,
     "corroboration": 1.15,
     "track": 1.067,
     "track_note": "11/18",
     "corroborated_by": 1,
-    "effective": 0.223
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
-   "title": "Anthropic Is Crushing OpenAI (NASDAQ:ANT) - Seeking Alpha",
-   "published": "Thu, 31 Dec 2026 17:22:32 GMT",
-   "source": "seekingalpha.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.706,
-    "corroboration": 1.0,
-    "track": 1.013,
-    "track_note": "12/23",
-    "corroborated_by": 0,
-    "effective": 0.2145
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
-   "title": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, Rare Earths And Chips’ - Yahoo Finance",
-   "published": "Thu, 31 Dec 2026 04:31:40 GMT",
-   "source": "finance.yahoo.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.586,
-    "corroboration": 1.0,
-    "track": 1.185,
-    "track_note": "55/68",
-    "corroborated_by": 0,
-    "effective": 0.2085
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
-   "title": "Why is Anthropic stock sliding today? - Investing.com",
-   "published": "Thu, 31 Dec 2026 14:42:14 GMT",
-   "source": "investing.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.679,
-    "corroboration": 1.0,
-    "track": 1.0,
-    "track_note": "n=4 样本不足",
-    "corroborated_by": 0,
-    "effective": 0.2037
+    "effective": 0.2225
    },
    "tone": {
     "dir": 0,
@@ -254,12 +232,54 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.481,
-    "corroboration": 1.15,
+    "recency": 0.48,
+    "corroboration": 1.3,
     "track": 1.185,
     "track_note": "55/68",
-    "corroborated_by": 1,
-    "effective": 0.1968
+    "corroborated_by": 2,
+    "effective": 0.2219
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "Anthropic PBC (ANT) Could Be 94% Overvalued After Everli Partnership News - Yahoo Finance",
+   "published": "Thu, 31 Dec 2026 08:06:13 GMT",
+   "source": "finance.yahoo.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.616,
+    "corroboration": 1.0,
+    "track": 1.185,
+    "track_note": "55/68",
+    "corroborated_by": 0,
+    "effective": 0.219
+   },
+   "tone": {
+    "dir": -1,
+    "bull": [],
+    "bear": [
+     "overvalu"
+    ]
+   }
+  },
+  {
+   "title": "Anthropic Is Crushing OpenAI (NASDAQ:ANT) - Seeking Alpha",
+   "published": "Thu, 31 Dec 2026 17:22:32 GMT",
+   "source": "seekingalpha.com",
+   "tier": 3,
+   "weight": {
+    "base": 0.3,
+    "recency": 0.704,
+    "corroboration": 1.0,
+    "track": 1.013,
+    "track_note": "12/23",
+    "corroborated_by": 0,
+    "effective": 0.214
    },
    "tone": {
     "dir": 0,
@@ -279,7 +299,7 @@
     "track": 1.067,
     "track_note": "11/18",
     "corroborated_by": 1,
-    "effective": 0.1742
+    "effective": 0.1738
    },
    "tone": {
     "dir": 0,
@@ -289,7 +309,7 @@
   },
   {
    "title": "Anthropic (ANT) Stock Fair Value Rises As Analysts Back Enterprise AI Growth - Yahoo Finance",
-   "published": "Wed, 30 Dec 2026 02:11:00 GMT",
+   "published": "Wed, 30 Dec 2026 02:26:53 GMT",
    "source": "finance.yahoo.com",
    "tier": 3,
    "weight": {
@@ -299,7 +319,7 @@
     "track": 1.185,
     "track_note": "55/68",
     "corroborated_by": 0,
-    "effective": 0.1425
+    "effective": 0.1427
    },
    "tone": {
     "dir": 1,
@@ -316,12 +336,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.343,
+    "recency": 0.342,
     "corroboration": 1.0,
     "track": 1.06,
     "track_note": "12/20",
     "corroborated_by": 0,
-    "effective": 0.109
+    "effective": 0.1087
    },
    "tone": {
     "dir": 0,
@@ -336,12 +356,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.352,
+    "recency": 0.351,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=3 样本不足",
     "corroborated_by": 0,
-    "effective": 0.1056
+    "effective": 0.1054
    },
    "tone": {
     "dir": -1,
@@ -358,12 +378,12 @@
    "tier": 3,
    "weight": {
     "base": 0.3,
-    "recency": 0.244,
+    "recency": 0.243,
     "corroboration": 1.0,
     "track": 1.185,
     "track_note": "55/68",
     "corroborated_by": 0,
-    "effective": 0.0867
+    "effective": 0.0865
    },
    "tone": {
     "dir": 1,
@@ -385,7 +405,7 @@
     "track": 1.0,
     "track_note": "n=1 样本不足",
     "corroborated_by": 0,
-    "effective": 0.0712
+    "effective": 0.071
    },
    "tone": {
     "dir": -1,
@@ -396,95 +416,13 @@
    }
   },
   {
-   "title": "Anthropic Stockholders: Circle January 5 if You Own ANT Stock - Yahoo Finance",
-   "published": "Mon, 21 Dec 2026 08:00:00 GMT",
-   "source": "finance.yahoo.com",
-   "tier": 3,
-   "weight": {
-    "base": 0.3,
-    "recency": 0.019,
-    "corroboration": 1.0,
-    "track": 1.185,
-    "track_note": "55/68",
-    "corroborated_by": 0,
-    "effective": 0.0068
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
    "title": "Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows - The Motley Fool",
    "published": "Tue, 29 Dec 2026 18:03:02 GMT",
    "source": "fool.com",
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.356,
-    "corroboration": 1.15,
-    "track": 1.0,
-    "track_note": "n=0 样本不足",
-    "corroborated_by": 1,
-    "effective": 0.0
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
-   "title": "'I Cut Them Off,' Says Elon Musk. Anthropic Stock Is Up 43% in a Month. Here's What It Means for a 62-Year-Old With $150,000 in Anthropic - 24/7 Wall St.",
-   "published": "Thu, 31 Dec 2026 14:11:00 GMT",
-   "source": "247wallst.com",
-   "tier": 4,
-   "weight": {
-    "base": 0.0,
-    "recency": 0.674,
-    "corroboration": 1.0,
-    "track": 1.0,
-    "track_note": "n=0 样本不足",
-    "corroborated_by": 0,
-    "effective": 0.0
-   },
-   "tone": {
-    "dir": -1,
-    "bull": [],
-    "bear": [
-     "cut"
-    ]
-   }
-  },
-  {
-   "title": "ANT Stock Alert: What to Know as Dario Amodei Says Anthropic Just Defeated Hacking Attempts - Barchart.com",
-   "published": "Thu, 31 Dec 2026 18:28:33 GMT",
-   "source": "barchart.com",
-   "tier": 4,
-   "weight": {
-    "base": 0.0,
-    "recency": 0.717,
-    "corroboration": 1.15,
-    "track": 1.0,
-    "track_note": "n=0 样本不足",
-    "corroborated_by": 1,
-    "effective": 0.0
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
-   }
-  },
-  {
-   "title": "Should You Buy Anthropic Stock Before Jan. 5? - The Motley Fool",
-   "published": "Wed, 30 Dec 2026 11:37:01 GMT",
-   "source": "fool.com",
-   "tier": 4,
-   "weight": {
-    "base": 0.0,
-    "recency": 0.459,
+    "recency": 0.355,
     "corroboration": 1.15,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -504,7 +442,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.711,
+    "recency": 0.709,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -523,13 +461,95 @@
    }
   },
   {
+   "title": "ANT Stock Alert: What to Know as Dario Amodei Says Anthropic Just Defeated Hacking Attempts - Barchart.com",
+   "published": "Thu, 31 Dec 2026 18:28:33 GMT",
+   "source": "barchart.com",
+   "tier": 4,
+   "weight": {
+    "base": 0.0,
+    "recency": 0.715,
+    "corroboration": 1.15,
+    "track": 1.0,
+    "track_note": "n=0 样本不足",
+    "corroborated_by": 1,
+    "effective": 0.0
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "Should You Forget Anthropic and Buy Nvidia Instead? - The Motley Fool",
+   "published": "Wed, 30 Dec 2026 20:14:02 GMT",
+   "source": "fool.com",
+   "tier": 4,
+   "weight": {
+    "base": 0.0,
+    "recency": 0.519,
+    "corroboration": 1.0,
+    "track": 1.0,
+    "track_note": "n=0 样本不足",
+    "corroborated_by": 0,
+    "effective": 0.0
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
+   "title": "Anthropic Fell 6% in 2026's Final Session, Closing Below Where Jim Cramer's Trust Bought In. Can ANT Stock Hit $175 in 2027? - 24/7 Wall St.",
+   "published": "Fri, 01 Jan 2027 17:07:00 GMT",
+   "source": "247wallst.com",
+   "tier": 4,
+   "weight": {
+    "base": 0.0,
+    "recency": 0.992,
+    "corroboration": 1.0,
+    "track": 1.0,
+    "track_note": "n=0 样本不足",
+    "corroborated_by": 0,
+    "effective": 0.0
+   },
+   "tone": {
+    "dir": -1,
+    "bull": [],
+    "bear": [
+     "below"
+    ]
+   }
+  },
+  {
+   "title": "Should You Buy Anthropic Stock Before Jan. 5? - The Motley Fool",
+   "published": "Wed, 30 Dec 2026 11:37:01 GMT",
+   "source": "fool.com",
+   "tier": 4,
+   "weight": {
+    "base": 0.0,
+    "recency": 0.458,
+    "corroboration": 1.15,
+    "track": 1.0,
+    "track_note": "n=0 样本不足",
+    "corroborated_by": 1,
+    "effective": 0.0
+   },
+   "tone": {
+    "dir": 0,
+    "bull": [],
+    "bear": []
+   }
+  },
+  {
    "title": "The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500 - 24/7 Wall St.",
    "published": "Fri, 01 Jan 2027 12:58:00 GMT",
    "source": "247wallst.com",
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.937,
+    "recency": 0.934,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -549,11 +569,11 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.479,
-    "corroboration": 1.15,
+    "recency": 0.478,
+    "corroboration": 1.3,
     "track": 1.0,
     "track_note": "n=0 样本不足",
-    "corroborated_by": 1,
+    "corroborated_by": 2,
     "effective": 0.0
    },
    "tone": {
@@ -563,22 +583,24 @@
    }
   },
   {
-   "title": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario - The Motley Fool",
-   "published": "Wed, 30 Dec 2026 20:00:02 GMT",
-   "source": "fool.com",
+   "title": "Cathie Wood and Jim Cramer Are Both Buying Anthropic. The Stock Has Soared 69% in a Month. Should You Follow Them In? - 24/7 Wall St.",
+   "published": "Tue, 29 Dec 2026 17:52:00 GMT",
+   "source": "247wallst.com",
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.518,
-    "corroboration": 1.15,
+    "recency": 0.355,
+    "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
-    "corroborated_by": 1,
+    "corroborated_by": 0,
     "effective": 0.0
    },
    "tone": {
-    "dir": 0,
-    "bull": [],
+    "dir": 1,
+    "bull": [
+     "soar"
+    ],
     "bear": []
    }
   },
@@ -589,7 +611,7 @@
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.333,
+    "recency": 0.332,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -603,13 +625,13 @@
    }
   },
   {
-   "title": "Should You Forget Anthropic and Buy Nvidia Instead? - The Motley Fool",
-   "published": "Wed, 30 Dec 2026 20:14:02 GMT",
+   "title": "Is Anthropic Stock a Buy Below 170? - The Motley Fool",
+   "published": "Fri, 01 Jan 2027 09:06:02 GMT",
    "source": "fool.com",
    "tier": 4,
    "weight": {
     "base": 0.0,
-    "recency": 0.52,
+    "recency": 0.884,
     "corroboration": 1.0,
     "track": 1.0,
     "track_note": "n=0 样本不足",
@@ -617,29 +639,11 @@
     "effective": 0.0
    },
    "tone": {
-    "dir": 0,
+    "dir": -1,
     "bull": [],
-    "bear": []
-   }
-  },
-  {
-   "title": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000. - The Motley Fool",
-   "published": "Thu, 31 Dec 2026 22:33:01 GMT",
-   "source": "fool.com",
-   "tier": 4,
-   "weight": {
-    "base": 0.0,
-    "recency": 0.761,
-    "corroboration": 1.0,
-    "track": 1.0,
-    "track_note": "n=0 样本不足",
-    "corroborated_by": 0,
-    "effective": 0.0
-   },
-   "tone": {
-    "dir": 0,
-    "bull": [],
-    "bear": []
+    "bear": [
+     "below"
+    ]
    }
   }
  ],
@@ -680,6 +684,12 @@
    "tier": 3
   },
   {
+   "title": "US chip curbs on China set to become law, risking renewed trade tensions - Reuters",
+   "published": "Fri, 01 Jan 2027 15:01:02 GMT",
+   "source": "reuters.com",
+   "tier": 1
+  },
+  {
    "title": "What's in the chip bill that Trump says he won't sign? - CBS News",
    "published": "Wed, 30 Dec 2026 21:40:00 GMT",
    "source": "cbsnews.com",
@@ -710,16 +720,16 @@
    "tier": 3
   },
   {
-   "title": "Trump says he will let export control bill become law without his signature - CNBC",
-   "published": "Sun, 27 Dec 2026 22:40:57 GMT",
-   "source": "cnbc.com",
-   "tier": 2
-  },
-  {
    "title": "In a reversal, Trump says he will not sign export control bill but will allow it to become law - NBC News",
    "published": "Sun, 27 Dec 2026 22:03:34 GMT",
    "source": "nbcnews.com",
    "tier": 3
+  },
+  {
+   "title": "Trump says he will let export control bill become law without his signature - CNBC",
+   "published": "Sun, 27 Dec 2026 22:40:57 GMT",
+   "source": "cnbc.com",
+   "tier": 2
   },
   {
    "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings - AP News",
@@ -743,12 +753,6 @@
    "title": "Heads of AI companies to face U.S. Congress in February as Democrats seek regulation - CBC",
    "published": "Wed, 30 Dec 2026 13:59:04 GMT",
    "source": "cbc.ca",
-   "tier": 3
-  },
-  {
-   "title": "Musk, Altman among AI bosses to face Congress as Democrats seek regulation - Lee News Central",
-   "published": "Wed, 30 Dec 2026 13:30:00 GMT",
-   "source": "news.lee.net",
    "tier": 3
   }
  ],
@@ -5605,7 +5609,7 @@
   ],
   "buy_condition_met": false
  },
- "tone_net": -0.0965,
+ "tone_net": -0.0753,
  "signals": {
   "short": {
    "name": "短线",
@@ -5653,7 +5657,7 @@
      "id": "S_ABOVE_MID"
     },
     {
-     "t": "加权新闻口径为正（现 -0.10）",
+     "t": "加权新闻口径为正（现 -0.08）",
      "on": false,
      "live": true,
      "w": 1,
@@ -5703,7 +5707,7 @@
      "id": null
     },
     {
-     "t": "加权新闻口径为负（现 -0.10）",
+     "t": "加权新闻口径为负（现 -0.08）",
      "on": false,
      "live": true,
      "w": 1,
@@ -5891,7 +5895,7 @@
     "id": "S_ABOVE_MID"
    },
    {
-    "t": "加权新闻口径为正（现 -0.10）",
+    "t": "加权新闻口径为正（现 -0.08）",
     "on": false,
     "live": true,
     "w": 1,
@@ -5941,7 +5945,7 @@
     "id": null
    },
    {
-    "t": "加权新闻口径为负（现 -0.10）",
+    "t": "加权新闻口径为负（现 -0.08）",
     "on": false,
     "live": true,
     "w": 1,
@@ -6060,7 +6064,7 @@
    "price": 144.7,
    "state": "STORY_RISK",
    "score": -2,
-   "tone": -0.097
+   "tone": -0.075
   }
  ],
  "source_records": {
@@ -6250,7 +6254,7 @@
   "recency": "0.5 ^ (age_hours / 48)",
   "corroboration": "1 + 0.15 x (independent sources carrying the same story), capped 1.6x",
   "track_record": "0.7..1.3x from hit rate; frozen at 1.0 until n>=5. A 'hit' = this source published an item that was followed within 24h by a move of 4% or more. It measures surfacing market-moving information, not being right.",
-  "pending_observations": 0
+  "pending_observations": 1
  },
  "next_unlock": {
   "date": "2027-01-05",
